@@ -218,6 +218,11 @@ El panel **Contributors** muestra los commits acumulados por integrante: Wuux1 (
     - [8.3.2. To-Be Product Backlog](#832-to-be-product-backlog)
     - [8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle](#833-pipeline-supported-experiment-driven-to-be-software-platform-lifecycle)
       - [8.3.3.1. To-Be Sprint Backlogs](#8331-to-be-sprint-backlogs)
+      - [8.3.3.2. Implemented To-Be Landing Page Evidence](#8332-implemented-to-be-landing-page-evidence)
+      - [8.3.3.3. Implemented To-Be Frontend-Web Application Evidence](#8333-implemented-to-be-frontend-web-application-evidence)
+      - [8.3.3.4. Implemented To-Be Native-Mobile Application Evidence](#8334-implemented-to-be-native-mobile-application-evidence)
+      - [8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence](#8335-implemented-to-be-restful-api-andor-serverless-backend-evidence)
+      - [8.3.3.6. Team Collaboration Insights](#8336-team-collaboration-insights)
 - [Conclusiones](#conclusiones)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
@@ -8819,6 +8824,69 @@ EXP-T10 define el caso y los antecedentes que consumirán las vistas de EXP-T11 
 | Revisión del incremento | El equipo demuestra el recorrido y registra defectos o ajustes antes de programar las sesiones experimentales. |
 
 Las tareas del primer sprint suman **52 horas** y las del segundo **48 horas**, para un total de **100 horas estimadas**. Los **21 SP** representan la complejidad relativa de las historias. Las horas detallan el esfuerzo de las tareas y se revisarán con la disponibilidad del equipo.
+
+#### 8.3.3.2. Implemented To-Be Landing Page Evidence
+
+La Landing Page de ElectroLink ([https://g2-diseno-de-experimentos.github.io/Landing-Page/](https://g2-diseno-de-experimentos.github.io/Landing-Page/)) integra el script de seguimiento de **Matomo Cloud** (`https://electrolinkexp.matomo.cloud/`, `siteId: 1`) para registrar vistas de página y eventos de interacción en los botones de acceso (`login-btn` y enlaces a producción).
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| `G2-Diseno-de-Experimentos/Landing-Page` | `main` | `3c1fde9` | `feat: integrate Matomo analytics tracking` | Configura `_paq` y `matomo.js` en `index.html`. | 12/11/2026 |
+| `G2-Diseno-de-Experimentos/Landing-Page` | `main` | `505eb45` | `feat: Implement tracking for login button interactions` | Registra evento `trackEvent` al pulsar el acceso. | 12/11/2026 |
+| `G2-Diseno-de-Experimentos/Landing-Page` | `main` | `47015c1` | `feat: update sign-in and sign-up links to production` | Actualiza enlaces públicos hacia la aplicación web. | 12/11/2026 |
+
+![Landing Page de ElectroLink desplegada en GitHub Pages con seguimiento Matomo](assets/img/cap8/tb2/landing-tobe.png)
+
+#### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
+
+En `Electrolink-Frontend` (Angular 19) se integró el cliente JavaScript de **Matomo Cloud** en `src/index.html`, junto con `MatomoTrackingService` (`src/app/experiments/matomo-tracking.service.ts`) y la vista `/experiments` (`ExperimentsLabComponent`), que implementa las variantes **Control** y **Experimental** para `EC-01` (`EXP-US-001`), `EC-05` (`EXP-US-002`), `EC-08` (`EXP-US-003`) y `EC-12` (`EXP-US-004`) respetando el contrato de eventos de la sección 8.2.7 (`experiment_exposed`, `variation_answer_submitted`, `alert_feedback_submitted`, `assessment_submitted`, `request_started` y `request_completed`).
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| `G2-Diseno-de-Experimentos/Electrolink-Frontend` | `develop` / `main` | `fd74534` / `980c54a` | `feat(experiments): integrate Matomo tracking and A/B views for EC-01, EC-05, EC-08, EC-12` | Agrega `MatomoTrackingService`, `ExperimentsLabComponent`, ruta `/experiments` y script Matomo en `index.html`. | 30/11/2026 |
+
+**Variante Experimental (gráfico comparativo, alerta contextualizada, historial estructurado y acceso directo) con eventos enviados a Matomo:**
+
+![Vista Experimental en Angular con eventos registrados en Matomo](assets/img/cap8/tb2/frontend-experimental.png)
+
+**Variante Control (tabla numérica, alerta genérica, caso sin historial y navegación estándar):**
+
+![Vista Control en Angular con asignación de variante en Matomo](assets/img/cap8/tb2/frontend-control.png)
+
+#### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
+
+En `ElectroLink-Mobile` (Flutter) se implementó el adaptador HTTP hacia la API de seguimiento de Matomo (`lib/features/experiments/matomo_tracking_service.dart`) y la pantalla `ExperimentsLabScreen` (`lib/features/experiments/experiments_lab_screen.dart`), replicando las variantes **Control** y **Experimental** de `EC-01`, `EC-05`, `EC-08` y `EC-12` con `platform: android` y el mismo contrato de `attempt_id` y nombres de eventos definido en la sección 8.2.7.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| `G2-Diseno-de-Experimentos/ElectroLink-Mobile` | `develop` / `main` | `e5dc07e` / `e3c66be` | `feat(experiments): add Matomo HTTP tracking adapter and A/B experiments screen` | Implementa `MatomoTrackingService` (HTTP Tracking API) y `ExperimentsLabScreen` para `EC-01`, `EC-05`, `EC-08` y `EC-12`. | 30/11/2026 |
+
+#### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
+
+En `ElectroLink-Backend` (Spring Boot 3.5, Java 21) se actualizó el pipeline de integración y entrega continua en `Jenkinsfile` para alinearlo con **SonarQube LTS** (`sonarqube:lts-community` con webhook `Jenkins-CI-Webhook` y `waitForQualityGate()`), construcción de imagen Docker para `linux/amd64` y publicación automática en Docker Hub (`jwd3t/electrolink-backend:4` y `:latest`) tras la aprobación manual en **Approve Delivery**. Además, se resolvieron los hallazgos de SonarQube sobre `@CrossOrigin` redundante en `ProfilesController` (`java:S5122`) y la expresión regular en `AssetsApiSupport` (`java:S8786`).
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| `G2-Diseno-de-Experimentos/ElectroLink-Backend` | `develop` / `main` | `8790184` | `fix: resolve SonarQube CORS and regex backtracking issues` | Elimina `@CrossOrigin` redundante en `ProfilesController` y reemplaza regex en `AssetsApiSupport`. | 30/11/2026 |
+| `G2-Diseno-de-Experimentos/ElectroLink-Backend` | `develop` / `main` | `f086677` | `ci: align Jenkinsfile and docs with LTS SonarQube webhook and amd64 Docker build` | Configura `MiSonarServer`, `waitForQualityGate()`, `buildx --platform linux/amd64` y `docs/JENKINS.md`. | 30/11/2026 |
+| `G2-Diseno-de-Experimentos/ElectroLink-Backend` | `develop` / `main` | `097e0d1` | `ci: use JDK_26 configured in jenkins-master` | Ajusta herramienta `JDK_26` en `Jenkinsfile`. | 30/11/2026 |
+| `G2-Diseno-de-Experimentos/ElectroLink-Backend` | `main` | `8f19098` | `Merge branch 'develop' into main` | Integra pipeline completo con Docker Hub y correcciones de SonarQube en `main`. | 30/11/2026 |
+
+**Ejecución del pipeline en Jenkins (Build #4 en verde con publicación en Docker Hub):**
+
+![Jenkins Build 4 aprobado y publicado en Docker Hub](assets/img/cap8/tb2/jenkins-build4-dockerhub.png)
+
+**Resultado del análisis estático en SonarQube LTS (Quality Gate Passed, 0 vulnerabilidades):**
+
+![Dashboard de SonarQube LTS con Quality Gate Passed](assets/img/cap8/tb2/sonarqube-lts-passed.png)
+
+#### 8.3.3.6. Team Collaboration Insights
+
+Durante el ciclo To-Be, el equipo mantuvo el flujo GitFlow (`feature/*` → `develop` → `main`) y *Conventional Commits* en los cuatro repositorios de la organización `G2-Diseno-de-Experimentos`. Los analíticos de GitHub muestran la distribución de aportes en el backend (`jwd3t`, `Wuux1`, `Calin1407`, `ivommb11`) y en el frontend (`Calin1407`, `jwd3t`) para sostener el desarrollo paralelo de las variantes experimentales, la instrumentación con Matomo y la automatización del pipeline.
+
+![Contribuciones del equipo en ElectroLink-Backend](assets/img/cap8/tb2/insights-backend.png)
+
+![Contribuciones del equipo en Electrolink-Frontend](assets/img/cap8/tb2/insights-frontend.png)
 
 # Conclusiones
 
