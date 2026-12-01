@@ -216,7 +216,13 @@ El panel **Contributors** muestra los commits acumulados por integrante: Wuux1 (
   - [8.3. Experimentation](#83-experimentation)
     - [8.3.1. To-Be User Stories](#831-to-be-user-stories)
     - [8.3.2. To-Be Product Backlog](#832-to-be-product-backlog)
-    - [8.3.3. To-Be Sprint Backlog](#833-to-be-sprint-backlog)
+    - [8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle](#833-pipeline-supported-experiment-driven-to-be-software-platform-lifecycle)
+      - [8.3.3.1. To-Be Sprint Backlogs](#8331-to-be-sprint-backlogs)
+      - [8.3.3.2. Implemented To-Be Landing Page Evidence](#8332-implemented-to-be-landing-page-evidence)
+      - [8.3.3.3. Implemented To-Be Frontend-Web Application Evidence](#8333-implemented-to-be-frontend-web-application-evidence)
+      - [8.3.3.4. Implemented To-Be Native-Mobile Application Evidence](#8334-implemented-to-be-native-mobile-application-evidence)
+      - [8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence](#8335-implemented-to-be-restful-api-andor-serverless-backend-evidence)
+      - [8.3.3.6. Team Collaboration Insights](#8336-team-collaboration-insights)
 - [Conclusiones](#conclusiones)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
@@ -7548,7 +7554,7 @@ Render despliega la API de ElectroLink desde la rama `main` del repositorio del 
 | **Backend RESTful API** | **Render** (*Web Service*, entorno Docker, plan gratuito) | Construye la imagen con el `Dockerfile` del repositorio y publica la API. | https://electrolink-backend-9u9l.onrender.com/swagger-ui/index.html |
 | **Front-end web** | **Netlify** | El despliegue web anterior está documentado en la [sección 5.2.3](#523-implemented-frontend-web-application-evidence). | https://expsoft-frontend.netlify.app |
 | **Landing Page** | **GitHub Pages** | Publica la página estática desde la rama configurada en *Settings → Pages*. | https://g2-diseno-de-experimentos.github.io/Landing-Page/ |
-| **Base de datos** | **PostgreSQL 17 en filess.io** | Base temporal conectada al backend para la demostración con datos ficticios. | — |
+| **Base de datos** | **PostgreSQL 18 en Neon** (AWS São Paulo) | Base de datos del backend desplegado en Render. La demostración usa datos ficticios. | [Neon](https://neon.com/) |
 | **Repositorio** | GitHub (organización `G2-Diseno-de-Experimentos`) | Origen del código que despliegan las plataformas. | — |
 
 **Prácticas aplicadas**
@@ -7581,7 +7587,7 @@ La captura de *Environment* muestra los nombres de las variables con sus valores
 | **Backend (Render)** | *Push* a `main` | Render clona el repositorio, construye la imagen con el `Dockerfile` (`mvn package -DskipTests`, y luego la imagen `eclipse-temurin:21-jre`), inicia el contenedor con las variables de entorno y publica la nueva versión. | URL pública y Swagger UI disponibles. |
 | **Front-end (Netlify)** | Cambios en el repositorio conectado | Netlify construye y publica la aplicación web. | La [sección 5.2.3](#523-implemented-frontend-web-application-evidence) muestra un despliegue anterior. La rama y el commit de la publicación actual quedan por verificar. |
 | **Landing Page (GitHub Pages)** | Cambios en la rama configurada en *Pages* | GitHub construye y publica el sitio estático. | La dirección de GitHub Pages responde. |
-| **Base de datos (PostgreSQL)** | Arranque del backend | Con `spring.jpa.hibernate.ddl-auto=update`, Hibernate crea o ajusta las tablas en el esquema `electrolink`, seleccionado mediante `currentSchema` en la conexión JDBC. | El backend completa el arranque con la configuración de la base de demostración. |
+| **Base de datos (Neon PostgreSQL)** | Arranque del backend | Hibernate usa `spring.jpa.hibernate.ddl-auto=update` para crear o ajustar las tablas en el esquema `public`. | Tras el primer despliegue con Neon, se verificaron 25 tablas y tres roles iniciales. |
 
 **Flujo completo hacia producción**
 
@@ -7595,9 +7601,9 @@ La captura de *Environment* muestra los nombres de las variables con sus valores
 - La construcción de la imagen en Render omite las pruebas (`-DskipTests`). Las pruebas unitarias se ejecutan en Jenkins sobre el mismo commit, pero en paralelo al despliegue y no antes. Un defecto que solo detecte Jenkins puede llegar a producción durante unos minutos, hasta que se revierta. Por eso la validación previa con Karate en `develop` es importante.
 - Un *push* a `main` activa el despliegue automático de Render en paralelo a Jenkins. Como mejora futura, se puede desactivar el despliegue automático de Render y llamar a su *Deploy Hook* desde una etapa de Jenkins posterior a *Approve Delivery*. Así la aprobación pasaría a controlar el despliegue.
 - `ddl-auto=update` es práctico en esta etapa, pero para un entorno más maduro convendría reemplazarlo por migraciones versionadas.
-- El endpoint de filess.io usado en la demostración rechaza TLS. La conexión usa `sslmode=prefer` y la base está reservada para datos ficticios.
+- El backend se conecta directamente a Neon mediante JDBC con TLS y validación del certificado y del nombre del servidor (`sslmode=verify-full`). Render suministra la URL, el usuario y la contraseña mediante variables de entorno. [Conexión segura a Neon](https://neon.com/docs/connect/connect-securely)
 
-El 11/11/2026, Render desplegó el commit `37cef46` tras una actualización de las variables de entorno. El despliegue quedó en estado **Live**.
+Las siguientes capturas registran el despliegue del 11/11/2026, que publicó el commit `37cef46` y quedó en estado **Live**.
 
 ![Render muestra el despliegue del commit 37cef46 en estado Live](assets/img/cap7/render-deploy-events.png)
 
@@ -7613,9 +7619,11 @@ El registro del servicio muestra el arranque de `ElectrolinkPlatformApplication`
 
 ![Registro de arranque de Spring Boot y Tomcat en Render](assets/img/cap7/render-deploy-logs.png)
 
-Swagger UI cargó la especificación OpenAPI de la URL pública y mostró los grupos de autenticación y calificaciones. La especificación publicada utiliza el título `Learning Platform API`.
+El 12/11/2026, el backend pasó de filess.io a una base vacía en Neon para la demostración. Render desplegó el commit [`396a129`](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/396a12935b13b48e6009b3933172347761c410b5) con las nuevas variables de entorno y reportó el estado [**Live**](https://dashboard.render.com/web/srv-dalpjbad0e5s7387d510/deploys/dep-dbr67tdg1s2s73fhqks0) después de comprobar la respuesta de `/v3/api-docs`.
 
-![Swagger UI del backend desplegado en Render con los endpoints cargados](assets/img/cap7/swagger-produccion.png)
+[Swagger UI en producción](https://electrolink-backend-9u9l.onrender.com/swagger-ui/index.html) muestra la especificación OpenAPI con el título **ElectroLink API**.
+
+![Swagger UI en producción con el título ElectroLink API y los grupos Authentication y Ratings](assets/img/cap7/swagger-produccion.png)
 
 ## 7.4. Continuous Monitoring
 
@@ -8603,37 +8611,112 @@ El piloto comprobará en ambas variantes que Matomo reciba cada evento con su ve
 
 ## 8.3. Experimentation
 
+La experimentación de ElectroLink convierte las preguntas Q01, Q05, Q08 y Q12 en incrementos que permitan evaluar la gestión preventiva del consumo eléctrico. Las historias, el backlog y los sprints de esta sección mantienen la relación con las Experiment Cards EC-01, EC-05, EC-08 y EC-12 y con las métricas definidas en 8.2.
+
+El corte de planificación corresponde al 30/11/2026. Las cuatro historias experimentales se registran en estado **To Do**. Las estimaciones expresan el esfuerzo previsto para preparar las variantes, la instrumentación y las pruebas. La ejecución con participantes y sus resultados se documentarán al completar los experimentos.
+
 ### 8.3.1. To-Be User Stories
 
-Las siguientes historias de usuario describen las funcionalidades requeridas para implementar las variantes experimentales propuestas para la extensión preventiva de ElectroLink. Cada historia se encuentra relacionada con una de las hipótesis priorizadas y establece los criterios de aceptación necesarios para evaluar su comportamiento durante las pruebas.
+Las historias describen el comportamiento esperado en Angular y Flutter. Cada una incluye su condición de control, la variante experimental y criterios de aceptación en formato **Dado / Cuando / Entonces**, siguiendo los escenarios de las tarjetas priorizadas.
 
-| ID | Título | Descripción | Criterios de Aceptación | Relacionado con (Experimento) |
-| :--- | :--- | :--- | :--- | :--- |
-| **EXP-US-001** | Visualización comparativa del consumo eléctrico | Como propietario de un inmueble, quiero visualizar gráficos comparativos de mi consumo eléctrico entre diferentes periodos, para identificar variaciones relevantes de manera rápida. | **Escenario 1:** El usuario experimental visualiza gráficos comparativos de periodos seleccionados. **Escenario 2:** El sistema registra la respuesta y el tiempo de identificación. **Escenario 3:** El usuario de control visualiza datos equivalentes mediante una tabla convencional. | EC-01: Gráficos comparativos |
-| **EXP-US-002** | Consulta de alertas contextualizadas | Como propietario de un inmueble, quiero consultar alertas con información contextual y acciones sugeridas, para comprender las variaciones relevantes de mi consumo. | **Escenario 1:** La variante experimental presenta la alerta con contexto y el control recibe la alerta genérica. **Escenario 2:** En ambas variantes el usuario valora la utilidad de 1 a 5 y responde una pregunta de comprensión. **Escenario 3:** El sistema registra la valoración y si la respuesta fue correcta. | EC-05. Alertas contextualizadas |
-| **EXP-US-003** | Consulta del historial estructurado para evaluación técnica | Como técnico electricista, quiero consultar un historial de consumo y eventos anteriores, para facilitar mi evaluación técnica inicial. | **Escenario 1:** El técnico experimental consulta el historial estructurado. **Escenario 2:** El sistema registra el tiempo de evaluación y la rúbrica permite valorar sus conclusiones. **Escenario 3:** El técnico de control evalúa un caso equivalente sin historial estructurado. | EC-08. Historial técnico estructurado |
-| **EXP-US-004** | Solicitud de evaluación profesional desde una alerta | Como propietario de un inmueble, quiero iniciar una solicitud de evaluación profesional desde una alerta, para acceder rápidamente a la asistencia especializada. | **Escenario 1:** La variante experimental ofrece un acceso directo en la alerta. **Escenario 2:** Ambas variantes conservan la navegación habitual y registran la ruta de entrada y el inicio del flujo. **Escenario 3:** El sistema registra la finalización simulada en ambas variantes. | EC-12. Solicitud de evaluación profesional |
+**Criterios comunes de implementación**
+
+| Aspecto | Comportamiento esperado |
+|---|---|
+| Asignación de variantes | Cada participante recibe una sola variante por experimento. El identificador de participante de la sesión piloto conserva esa asignación al recargar, reintentar o iniciar otra tarea del mismo experimento. |
+| Intentos y medición | Cada tarea tiene un `attempt_id`. Una recarga conserva el caso, la variante y el inicio del cronómetro del intento. La exposición y la finalización se contabilizan una vez por intento. |
+| Comparabilidad | Las condiciones comparten instrucciones, unidades, casos ficticios y criterios de corrección. Los resultados se comparan por variante y plataforma. |
+| Seguimiento | Los eventos utilizan el contrato de 8.2.7, con `experiment_id`, `variant`, `platform`, `build_version` y `attempt_id`. La propiedad de prueba de Matomo recibe los datos ficticios y los identificadores aleatorios de la tarea. |
+| Revisión de aceptación | El equipo verifica las funciones y la recepción de eventos con casos de prueba. Los KPIs de cada hipótesis se evaluarán con los datos obtenidos durante las sesiones experimentales. |
+
+**EXP-US-001. Visualización comparativa del consumo eléctrico**
+
+| Campo | Detalle |
+|---|---|
+| ID | `EXP-US-001` |
+| Usuario | Propietario de vivienda o responsable de PYME. |
+| Prioridad | Alta. Orden experimental 1. |
+| Historia | Como propietario de un inmueble, quiero visualizar gráficos comparativos de mi consumo eléctrico entre diferentes periodos, para identificar variaciones relevantes de manera rápida. |
+| Experimento y pregunta | EC-01 · Q01. |
+| Estimación | 5 Story Points. |
+| Meta experimental | Reducir al menos 15 % el tiempo medio de identificación respecto a la tabla y mantener la precisión. |
+
+| Escenario | Criterios de aceptación |
+|---|---|
+| 1. Presentación equivalente por variante | **Dado que** el participante tiene asignado un caso ficticio y una variante.<br>**Cuando** abre el historial de consumo y selecciona los periodos de la tarea.<br>**Entonces** la variante de control presenta una tabla y la experimental un gráfico, con los mismos periodos, lecturas y unidades en kWh. |
+| 2. Registro de tiempo y acierto | **Dado que** los datos de la variante asignada están visibles.<br>**Cuando** el participante identifica la variación y confirma una respuesta.<br>**Entonces** se registra variation_answer_submitted con elapsed_ms y answer_correct, usando la misma clave de respuestas en ambas variantes. |
+| 3. Recarga y ausencia de datos | **Dado que** existe un intento iniciado o el periodo seleccionado carece de lecturas.<br>**Cuando** el participante recarga la vista o consulta ese periodo.<br>**Entonces** se conserva la asignación del intento, se evita contar otra exposición y se muestra un estado sin datos cuando corresponde. |
+
+**EXP-US-002. Consulta de alertas contextualizadas**
+
+| Campo | Detalle |
+|---|---|
+| ID | `EXP-US-002` |
+| Usuario | Propietario de vivienda o responsable de PYME. |
+| Prioridad | Alta. Orden experimental 2. |
+| Historia | Como propietario de un inmueble, quiero consultar alertas con información contextual y acciones sugeridas, para comprender las variaciones relevantes de mi consumo y determinar si requieren atención. |
+| Experimento y pregunta | EC-05 · Q05. |
+| Estimación | 5 Story Points. |
+| Meta experimental | Alcanzar utilidad media de al menos 4/5 y superior al control, manteniendo la comprensión. |
+
+| Escenario | Criterios de aceptación |
+|---|---|
+| 1. Alerta según la condición asignada | **Dado que** ambas variantes representan la misma variación ficticia de consumo.<br>**Cuando** el participante consulta la alerta.<br>**Entonces** el control muestra el aviso genérico y la variante experimental agrega el periodo de referencia, el porcentaje de variación y una acción sugerida. |
+| 2. Valoración y comprensión | **Dado que** el participante ya visualizó el aviso.<br>**Cuando** envía una valoración entera de 1 a 5 y responde la pregunta de comprensión.<br>**Entonces** se registra alert_feedback_submitted con usefulness_score y understood_alert junto con el intento y la variante. |
+| 3. Envío incompleto o repetido | **Dado que** falta una respuesta o ya existe una evaluación enviada para ese intento.<br>**Cuando** el participante intenta confirmar.<br>**Entonces** el formulario indica los campos pendientes o conserva la evaluación confirmada, evitando una segunda finalización analítica. |
+
+**EXP-US-003. Consulta del historial estructurado para evaluación técnica**
+
+| Campo | Detalle |
+|---|---|
+| ID | `EXP-US-003` |
+| Usuario | Técnico electricista. |
+| Prioridad | Media. Orden experimental 3. |
+| Historia | Como técnico electricista, quiero consultar un historial estructurado de consumo y eventos anteriores de un inmueble, para facilitar mi evaluación técnica inicial. |
+| Experimento y pregunta | EC-08 · Q08. |
+| Estimación | 8 Story Points. |
+| Meta experimental | Reducir al menos 25 % el tiempo medio de evaluación inicial y mantener la calidad según una rúbrica común. |
+
+| Escenario | Criterios de aceptación |
+|---|---|
+| 1. Caso técnico y antecedentes por variante | **Dado que** un técnico tiene asignado un caso ficticio y una variante.<br>**Cuando** inicia la evaluación.<br>**Entonces** el control muestra la descripción actual y la variante experimental añade los antecedentes ordenados por fecha y las lecturas del mismo caso. |
+| 2. Cronometraje y entrega | **Dado que** el caso está visible y la evaluación comenzó.<br>**Cuando** el técnico entrega sus conclusiones.<br>**Entonces** se registra assessment_submitted con elapsed_ms y se vincula la evaluación al attempt_id para aplicar la misma rúbrica en ambos grupos. |
+| 3. Aislamiento de casos | **Dado que** el técnico participa en una evaluación identificada.<br>**Cuando** consulta los antecedentes disponibles.<br>**Entonces** solo se muestran los datos del caso asignado y los registros de medición permiten comparar variante, plataforma y versión. |
+
+**EXP-US-004. Solicitud de evaluación profesional desde una alerta**
+
+| Campo | Detalle |
+|---|---|
+| ID | `EXP-US-004` |
+| Usuario | Propietario de vivienda o responsable de PYME. |
+| Prioridad | Media. Orden experimental 4. |
+| Historia | Como propietario de un inmueble, quiero iniciar una solicitud de evaluación profesional directamente desde una alerta, para acceder rápidamente a la asistencia especializada. |
+| Experimento y pregunta | EC-12 · Q12. |
+| Estimación | 3 Story Points. |
+| Meta experimental | Lograr una tasa de inicio de al menos 40 % y superior al control, manteniendo la finalización del flujo. |
+
+| Escenario | Criterios de aceptación |
+|---|---|
+| 1. Acceso directo y navegación habitual | **Dado que** el participante visualiza una alerta ficticia en la variante asignada.<br>**Cuando** decide solicitar una evaluación.<br>**Entonces** ambas variantes permiten la navegación habitual y la experimental ofrece además un botón que abre el mismo formulario desde la alerta. |
+| 2. Inicio y finalización del flujo simulado | **Dado que** el participante abre el formulario.<br>**Cuando** inicia y luego confirma una solicitud válida de demostración.<br>**Entonces** se registran request_started con entry_point alert o standard_navigation y request_completed al confirmar el flujo, conservando el attempt_id. |
+| 3. Cancelación, validación y reintento | **Dado que** hay campos inválidos, una cancelación o un reintento de confirmación.<br>**Cuando** el participante intenta finalizar la solicitud.<br>**Entonces** se indican los errores o la cancelación y se impide duplicar solicitudes y eventos de finalización del mismo intento. |
 
 ### 8.3.2. To-Be Product Backlog
 
-| Prioridad | User Story ID | Título | Descripción | Estimación (SP) | Estado | Experimento |
-| :---: | :--- | :--- | :--- | :---: | :--- | :--- |
-| 1 | **EXP-US-001** | Visualización comparativa del consumo eléctrico | Como propietario de un inmueble, quiero visualizar gráficos comparativos de mi consumo eléctrico entre diferentes periodos, para identificar variaciones relevantes de manera rápida. | 5 | To Do | EC-01 |
-| 2 | **EXP-US-002** | Consulta de alertas contextualizadas | Como propietario de un inmueble, quiero consultar alertas con información contextual y acciones sugeridas, para comprender las variaciones relevantes de mi consumo y determinar si requieren atención. | 5 | To Do | EC-05 |
-| 3 | **EXP-US-003** | Consulta del historial estructurado para evaluación técnica | Como técnico electricista, quiero consultar un historial estructurado de consumo y eventos anteriores de un inmueble, para facilitar mi evaluación técnica inicial. | 8 | To Do | EC-08 |
-| 4 | **EXP-US-004** | Solicitud de evaluación profesional desde una alerta | Como propietario de un inmueble, quiero iniciar una solicitud de evaluación profesional directamente desde una alerta, para acceder rápidamente a la asistencia especializada. | 3 | To Do | EC-12 |
+El Product Backlog experimental prioriza las cuatro historias según la incertidumbre que permiten estudiar, el valor para cada actor y sus dependencias. Las estimaciones conservan la escala Fibonacci utilizada en el proyecto y suman **21 Story Points**.
 
-- **Criterios de priorización**
+| Orden | Historia de usuario | Experimento / pregunta | SP | Dependencia | Sprint previsto | Estado |
+|:---:|---|---|:---:|---|---|---|
+| 1 | [EXP-US-001](https://trello.com/c/QUpSzbyz) · Visualización comparativa del consumo eléctrico. | EC-01 · Q01 | 5 | Casos ficticios y asignación experimental. | Experimental 1 | To Do |
+| 2 | [EXP-US-002](https://trello.com/c/wjvEXJDZ) · Consulta de alertas contextualizadas. | EC-05 · Q05 | 5 | Escenario de consumo de EXP-US-001. | Experimental 1 | To Do |
+| 3 | [EXP-US-003](https://trello.com/c/Jw4Q1mXl) · Consulta del historial estructurado para evaluación técnica. | EC-08 · Q08 | 8 | Contrato de antecedentes del caso y rúbrica común. | Experimental 2 | To Do |
+| 4 | [EXP-US-004](https://trello.com/c/iGZaTA9Z) · Solicitud de evaluación profesional desde una alerta. | EC-12 · Q12 | 3 | Alerta de EXP-US-002 y formulario de solicitud del producto. | Experimental 2 | To Do |
 
-La organización del backlog responde a las siguientes consideraciones:
+**Criterios de priorización**
 
-  - **EXP-US-001 – Visualización comparativa del consumo eléctrico:** se establece como primera prioridad porque proporciona una representación visual de los registros históricos de consumo, que constituye una capacidad fundamental para la interpretación de variaciones.
+EXP-US-001 y EXP-US-002 se seleccionan para el primer incremento porque permiten estudiar cómo los propietarios detectan y comprenden una variación. Comparten escenarios de consumo y preparan el contexto que después utilizará la solicitud de asistencia. EXP-US-003 amplía ese contexto hacia la evaluación de los técnicos y requiere una rúbrica y antecedentes organizados. EXP-US-004 aprovecha la alerta y el formulario de solicitudes para medir el paso desde la consulta hacia una acción.
 
-  - **EXP-US-002 – Consulta de alertas contextualizadas:** se ubica en segundo lugar porque complementa el análisis del consumo mediante información contextual y acciones sugeridas, facilitando la comprensión de situaciones que podrían requerir atención.
-
-  - **EXP-US-003 – Consulta del historial estructurado para evaluación técnica:** se considera la tercera prioridad porque extiende el uso de los registros de consumo hacia los técnicos electricistas. Su implementación requiere organizar información histórica y presentarla de manera adecuada para apoyar las evaluaciones iniciales.
-
-  - **EXP-US-004 – Solicitud de evaluación profesional desde una alerta:** se establece como cuarta prioridad debido a su relación funcional con las alertas contextualizadas. Su implementación permitirá evaluar si un acceso directo facilita el inicio de solicitudes de asistencia profesional.
+El trabajo se gestiona en el mismo tablero público de ElectroLink. Las historias EXP-US-001 y EXP-US-002 están en **Sprint Backlog**, mientras que EXP-US-003 y EXP-US-004 permanecen en **Product Backlog** para el siguiente incremento. Cada tarjeta contiene sus criterios de aceptación, el experimento relacionado y una lista de tareas pendientes. [Product Backlog de ElectroLink en Trello](https://trello.com/b/vEA621A6/electrolink-product-backlog)
 
 **Impact Map de los experimentos**
 
@@ -8646,22 +8729,164 @@ La organización del backlog responde a las siguientes consideraciones:
 | Técnico electricista | Completa su evaluación inicial en menos tiempo y mantiene la calidad de sus conclusiones. | Historial estructurado. EXP-US-003, EC-08. | 3 |
 | Propietario o responsable de PYME | Inicia una solicitud cuando el aviso requiere ayuda profesional. | Acceso directo desde la alerta. EXP-US-004, EC-12. | 4 |
 
-### 8.3.3. To-Be Sprint Backlog
+### 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
 
-**Objetivo del primer sprint experimental.** Dejar listas las variantes y el seguimiento de EC-01 y EC-05 en web y móvil para un piloto con datos ficticios. Se seleccionan las dos primeras historias porque validan si el usuario detecta y comprende variaciones antes de ampliar el flujo hacia el diagnóstico y la contratación. Las tareas y estimaciones corresponden a la planificación del sprint.
+El ciclo To-Be relaciona cada cambio con la pregunta que lo motiva y con la evidencia necesaria para decidir si se incorpora al producto. La planificación reutiliza las prácticas descritas en los capítulos VI y VII y agrega la comprobación de variantes y eventos antes de iniciar las sesiones con participantes.
 
-| Tarea | Historia | Engineering Task | Área | Horas estimadas |
-| :--- | :--- | :--- | :--- | ---: |
-| EXP-T01 | EXP-US-001 | Preparar lecturas simuladas, clave de respuestas y asignación estable a las variantes para el mismo intento. | Experimentación | 6 |
-| EXP-T02 | EXP-US-001 | Implementar en Angular las vistas de gráfico y tabla con los mismos datos. | Web | 6 |
-| EXP-T03 | EXP-US-001 | Implementar en Flutter las vistas de gráfico y tabla con los mismos datos. | Móvil | 8 |
-| EXP-T04 | EXP-US-001 | Integrar la exposición, el cronómetro y el registro de la respuesta en Matomo para web y móvil. | Analítica | 6 |
-| EXP-T05 | EXP-US-001 | Verificar las dos variantes y comprobar que el tiempo y la precisión se puedan calcular desde la exportación de prueba. | QA | 4 |
-| EXP-T06 | EXP-US-002 | Implementar en Angular las alertas genérica y contextualizada con el formulario de evaluación. | Web | 6 |
-| EXP-T07 | EXP-US-002 | Implementar en Flutter las dos variantes de alerta y el formulario de evaluación. | Móvil | 6 |
-| EXP-T08 | EXP-US-002 | Registrar en Matomo la exposición, la utilidad y el acierto de comprensión en ambas plataformas. | Analítica | 6 |
-| EXP-T09 | EXP-US-002 | Validar los eventos y casos incompletos con datos ficticios y guardar evidencia de ambas variantes. | QA | 4 |
-| | | **Total del sprint** | | **52** |
+| Etapa | Aplicación al incremento experimental | Registro esperado |
+|---|---|---|
+| Selección y diseño | Elegir la historia, la Experiment Card, las condiciones y la métrica primaria. Preparar casos ficticios equivalentes y la clave de respuestas o rúbrica. | Historia, tarjeta de experimento y tareas del sprint vinculadas. |
+| Construcción | Desarrollar las variantes en ramas de trabajo y revisarlas antes de integrarlas en `develop`. Identificar las versiones de aplicación y de los casos utilizados. | Commit, revisión del cambio y versión del conjunto de prueba. |
+| Verificación funcional | Ejecutar las pruebas de aceptación de ambas variantes, las pruebas unitarias afectadas y Karate cuando intervenga la API. Revisar los permisos del caso y los reintentos. | Resultados de prueba vinculados con la historia y el commit. |
+| Integración y entrega | El pipeline actual del backend en Jenkins compila, ejecuta Checkstyle y pruebas unitarias, controla la cobertura con JaCoCo, espera el Quality Gate de SonarQube, empaqueta y construye la imagen Docker. | Build, reportes, artefacto y revisión candidata identificados. |
+| Preparación del piloto | Comprobar que web y móvil envían a Matomo el mismo contrato de eventos y que la exportación permite distinguir caso, intento, variante, plataforma y versión. | Capturas de variantes y exportación técnica con datos ficticios. |
+| Ejecución y aprendizaje | Realizar las tareas con participantes según las condiciones de 8.2, calcular las métricas y revisar los resultados para ajustar el backlog. | Registros de sesión, métricas y decisiones de la evaluación experimental. |
+
+El job documentado de Jenkins observa `main`. Las pruebas de integración con Karate se ejecutan sobre el backend en funcionamiento antes de integrar `develop` en `main`. Render despliega automáticamente los cambios de `main` en paralelo a Jenkins. La etapa *Approve Delivery* identifica una imagen candidata en Jenkins y el equipo comprueba por separado la publicación en Render. Las aplicaciones Angular y Flutter requieren sus propias pruebas y la verificación de sus eventos durante el piloto. [Integración continua](#71-continuous-integration) · [Entrega continua](#72-continuous-delivery) · [Despliegue continuo](#73-continuous-deployment)
+
+Para relacionar el incremento con los resultados se conservarán el ID de historia, el ID de experimento, el commit, `build_version`, la versión del caso ficticio y la plataforma. Las evidencias de implementación de landing, web, móvil y API y los insights de colaboración se incorporarán en los apartados 8.3.3.2 a 8.3.3.6 con esa misma referencia.
+
+#### 8.3.3.1. To-Be Sprint Backlogs
+
+Los sprints experimentales continúan la planificación del producto y agrupan los cambios que permiten preparar los cuatro experimentos priorizados. Se propone trabajar en dos iteraciones. Las fechas de inicio y cierre y la asignación individual se acordarán en el Sprint Planning del equipo.
+
+**Sprint experimental 1. Gráficos y alertas**
+
+| Campo | Detalle |
+|---|---|
+| Sprint Goal | Preparar en web y móvil las variantes de gráficos comparativos y alertas con contexto, junto con los eventos necesarios para ejecutar un piloto de EC-01 y EC-05. |
+| Equipo | Leonardo Prieto, Juan Wang, Ivo Machado y Jorge Retuerto. |
+| Historias seleccionadas | EXP-US-001 y EXP-US-002. |
+| Estimación de historias | 10 SP. |
+| Esfuerzo planificado | 52 horas. |
+| Estado | Planificado. Tareas To Do. |
+| Preparación necesaria | Casos ficticios, clave de respuestas, texto de ambas alertas, criterios de comprensión y acceso a la propiedad de pruebas de Matomo. |
+| Incremento esperado | Tabla y gráfico comparables, alertas genérica y contextualizada y registros exportables de tiempo, acierto, utilidad y comprensión. |
+
+**Sprint Backlog experimental 1**
+
+| Work item | Historia | Engineering Task | Área | Horas estimadas | Entregable verificable | Estado |
+|---|---|---|---|---:|---|---|
+| EXP-T01 | EXP-US-001 | Preparar lecturas ficticias, clave de respuestas, casos sin datos y asignación estable por intento. | Experimentación | 6 | Conjunto de casos y clave versionados, con la misma información para ambas variantes. | To Do |
+| EXP-T02 | EXP-US-001 | Implementar en Angular la tabla y los gráficos comparativos con selección de periodos. | Web | 6 | Dos variantes web con lecturas y unidades equivalentes. | To Do |
+| EXP-T03 | EXP-US-001 | Implementar en Flutter la tabla y los gráficos con los mismos casos ficticios. | Móvil | 8 | Dos variantes móviles con estados de carga y ausencia de lecturas. | To Do |
+| EXP-T04 | EXP-US-001 | Integrar exposición, cronómetro y respuesta de EC-01 en Matomo para web y móvil. | Analítica | 6 | Eventos de inicio y respuesta con tiempo, acierto, variante, plataforma y versión. | To Do |
+| EXP-T05 | EXP-US-001 | Probar ambas variantes y comprobar el cálculo de tiempo y precisión desde la exportación. | QA | 4 | Casos de aceptación, recargas y exportación de prueba trazables al commit. | To Do |
+| EXP-T06 | EXP-US-002 | Implementar en Angular las alertas genérica y contextualizada y el formulario de evaluación. | Web | 6 | Avisos con el mismo escenario y validación de las dos respuestas. | To Do |
+| EXP-T07 | EXP-US-002 | Implementar en Flutter las dos variantes de alerta y el formulario de evaluación. | Móvil | 6 | Escenario móvil equivalente al web y mensajes de validación. | To Do |
+| EXP-T08 | EXP-US-002 | Registrar exposición, utilidad y comprensión de EC-05 en Matomo en ambas plataformas. | Analítica | 6 | Evaluaciones exportables por intento con valores de utilidad de 1 a 5. | To Do |
+| EXP-T09 | EXP-US-002 | Validar eventos, formularios incompletos y reintentos y reunir capturas de las dos variantes. | QA | 4 | Reporte de aceptación y registro de medición sin finalizaciones duplicadas. | To Do |
+| **Total** | | | | **52** | | |
+
+**Secuencia de trabajo**
+
+EXP-T01 prepara la información común. A partir de ella, web y móvil desarrollan las variantes en paralelo. EXP-T04 y EXP-T08 integran la medición sobre esas vistas. EXP-T05 y EXP-T09 cierran la verificación de comportamiento y la exportación. El responsable de cada tarea se acordará al iniciar el sprint.
+
+**Sprint experimental 2. Historial técnico y solicitud**
+
+| Campo | Detalle |
+|---|---|
+| Sprint Goal | Preparar la evaluación técnica con y sin historial y el flujo de solicitud desde una alerta, conservando el seguimiento por variante para EC-08 y EC-12. |
+| Equipo | Leonardo Prieto, Juan Wang, Ivo Machado y Jorge Retuerto. |
+| Historias seleccionadas | EXP-US-003 y EXP-US-004. |
+| Estimación de historias | 11 SP. |
+| Esfuerzo planificado | 48 horas. |
+| Estado | Propuesto para el siguiente incremento. Historias en Product Backlog. |
+| Preparación necesaria | Alerta del primer incremento, formulario de solicitudes disponible, caso técnico con antecedentes y rúbrica de evaluación. |
+| Incremento esperado | Evaluación técnica cronometrada y solicitud simulada accesible desde la alerta o desde la navegación habitual, con eventos de inicio y finalización. |
+
+**Sprint Backlog experimental 2**
+
+| Work item | Historia | Engineering Task | Área | Horas estimadas | Entregable verificable | Estado |
+|---|---|---|---|---:|---|---|
+| EXP-T10 | EXP-US-003 | Preparar el caso técnico, sus antecedentes y la rúbrica y definir la respuesta del backend. | Experimentación / API | 6 | Caso versionado con contrato de datos y criterios de evaluación comunes. | To Do |
+| EXP-T11 | EXP-US-003 | Implementar en Angular el caso técnico con y sin historial estructurado. | Web | 8 | Variantes web con entrega de conclusiones y orden cronológico de antecedentes. | To Do |
+| EXP-T12 | EXP-US-003 | Implementar en Flutter las mismas condiciones de evaluación técnica. | Móvil | 8 | Variantes móviles vinculadas al caso ficticio asignado. | To Do |
+| EXP-T13 | EXP-US-003 | Registrar inicio y entrega de evaluación y vincular el attempt_id con la rúbrica. | Analítica | 6 | Exportación de tiempos y hoja de rúbrica unidas por intento. | To Do |
+| EXP-T14 | EXP-US-003 | Probar aislamiento de casos, cronometraje, entrega única y vínculo con la rúbrica. | QA | 4 | Casos de aceptación y reportes de integración sobre datos ficticios. | To Do |
+| EXP-T15 | EXP-US-004 | Conectar el botón de la alerta y la navegación habitual al mismo formulario de solicitud. | Web / Móvil | 6 | Flujo simulado accesible en Angular y Flutter según la variante. | To Do |
+| EXP-T16 | EXP-US-004 | Registrar la ruta de entrada y la finalización y controlar reintentos del mismo intento. | Analítica / API | 6 | Eventos request_started y request_completed con entry_point y control de duplicados. | To Do |
+| EXP-T17 | EXP-US-004 | Verificar envío, cancelación, errores y reintentos y consolidar la evidencia del incremento. | QA | 4 | Prueba de extremo a extremo y exportación de ejemplo por variante y plataforma. | To Do |
+| **Total** | | | | **48** | | |
+
+**Secuencia de trabajo**
+
+EXP-T10 define el caso y los antecedentes que consumirán las vistas de EXP-T11 y EXP-T12. EXP-T13 y EXP-T14 comprueban la medición y el aislamiento del caso. EXP-T15 reutiliza la alerta y el formulario de solicitudes, y EXP-T16 y EXP-T17 verifican el recorrido y sus eventos. El equipo revisará el alcance y las estimaciones al terminar el primer incremento.
+
+**Criterios de cierre de los incrementos**
+
+| Criterio | Comprobación para cerrar una historia |
+|---|---|
+| Aceptación funcional | Los escenarios Dado / Cuando / Entonces se verifican para control y experimental en las plataformas incluidas en la historia. |
+| Calidad del cambio | Se registran las pruebas afectadas, la revisión y el commit. Para los cambios del backend se comprueban los reportes del pipeline de Jenkins. |
+| Medición utilizable | Los eventos del caso de prueba llegan a Matomo y se exportan con los campos de 8.2.7. Se revisan recargas, envíos repetidos e intentos incompletos. |
+| Evidencia de entrega | Se conserva una captura de cada variante, la versión de aplicación y del caso, y el enlace a la tarjeta y a sus tareas verificadas. |
+| Revisión del incremento | El equipo demuestra el recorrido y registra defectos o ajustes antes de programar las sesiones experimentales. |
+
+Las tareas del primer sprint suman **52 horas** y las del segundo **48 horas**, para un total de **100 horas estimadas**. Los **21 SP** representan la complejidad relativa de las historias. Las horas detallan el esfuerzo de las tareas y se revisarán con la disponibilidad del equipo.
+
+#### 8.3.3.2. Implemented To-Be Landing Page Evidence
+
+La Landing Page de ElectroLink ([https://g2-diseno-de-experimentos.github.io/Landing-Page/](https://g2-diseno-de-experimentos.github.io/Landing-Page/)) integra el script de seguimiento de **Matomo Cloud** (`https://electrolinkexp.matomo.cloud/`, `siteId: 1`) para registrar vistas de página y eventos de interacción en los botones de acceso (`login-btn` y enlaces a producción).
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| `G2-Diseno-de-Experimentos/Landing-Page` | `main` | `3c1fde9` | `feat: integrate Matomo analytics tracking` | Configura `_paq` y `matomo.js` en `index.html`. | 12/11/2026 |
+| `G2-Diseno-de-Experimentos/Landing-Page` | `main` | `505eb45` | `feat: Implement tracking for login button interactions` | Registra evento `trackEvent` al pulsar el acceso. | 12/11/2026 |
+| `G2-Diseno-de-Experimentos/Landing-Page` | `main` | `47015c1` | `feat: update sign-in and sign-up links to production` | Actualiza enlaces públicos hacia la aplicación web. | 12/11/2026 |
+
+![Landing Page de ElectroLink desplegada en GitHub Pages con seguimiento Matomo](assets/img/cap8/tb2/landing-tobe.png)
+
+#### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
+
+En `Electrolink-Frontend` (Angular 19) se integró el cliente JavaScript de **Matomo Cloud** en `src/index.html`, junto con `MatomoTrackingService` (`src/app/experiments/matomo-tracking.service.ts`) y la vista `/experiments` (`ExperimentsLabComponent`), que implementa las variantes **Control** y **Experimental** para `EC-01` (`EXP-US-001`), `EC-05` (`EXP-US-002`), `EC-08` (`EXP-US-003`) y `EC-12` (`EXP-US-004`) respetando el contrato de eventos de la sección 8.2.7 (`experiment_exposed`, `variation_answer_submitted`, `alert_feedback_submitted`, `assessment_submitted`, `request_started` y `request_completed`).
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| `G2-Diseno-de-Experimentos/Electrolink-Frontend` | `develop` / `main` | `fd74534` / `980c54a` | `feat(experiments): integrate Matomo tracking and A/B views for EC-01, EC-05, EC-08, EC-12` | Agrega `MatomoTrackingService`, `ExperimentsLabComponent`, ruta `/experiments` y script Matomo en `index.html`. | 30/11/2026 |
+
+**Variante Experimental (gráfico comparativo, alerta contextualizada, historial estructurado y acceso directo) con eventos enviados a Matomo:**
+
+![Vista Experimental en Angular con eventos registrados en Matomo](assets/img/cap8/tb2/frontend-experimental.png)
+
+**Variante Control (tabla numérica, alerta genérica, caso sin historial y navegación estándar):**
+
+![Vista Control en Angular con asignación de variante en Matomo](assets/img/cap8/tb2/frontend-control.png)
+
+#### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
+
+En `ElectroLink-Mobile` (Flutter) se implementó el adaptador HTTP hacia la API de seguimiento de Matomo (`lib/features/experiments/matomo_tracking_service.dart`) y la pantalla `ExperimentsLabScreen` (`lib/features/experiments/experiments_lab_screen.dart`), replicando las variantes **Control** y **Experimental** de `EC-01`, `EC-05`, `EC-08` y `EC-12` con `platform: android` y el mismo contrato de `attempt_id` y nombres de eventos definido en la sección 8.2.7.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| `G2-Diseno-de-Experimentos/ElectroLink-Mobile` | `develop` / `main` | `e5dc07e` / `e3c66be` | `feat(experiments): add Matomo HTTP tracking adapter and A/B experiments screen` | Implementa `MatomoTrackingService` (HTTP Tracking API) y `ExperimentsLabScreen` para `EC-01`, `EC-05`, `EC-08` y `EC-12`. | 30/11/2026 |
+
+#### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
+
+En `ElectroLink-Backend` (Spring Boot 3.5, Java 21) se actualizó el pipeline de integración y entrega continua en `Jenkinsfile` para alinearlo con **SonarQube LTS** (`sonarqube:lts-community` con webhook `Jenkins-CI-Webhook` y `waitForQualityGate()`), construcción de imagen Docker para `linux/amd64` y publicación automática en Docker Hub (`jwd3t/electrolink-backend:4` y `:latest`) tras la aprobación manual en **Approve Delivery**. Además, se resolvieron los hallazgos de SonarQube sobre `@CrossOrigin` redundante en `ProfilesController` (`java:S5122`) y la expresión regular en `AssetsApiSupport` (`java:S8786`).
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| `G2-Diseno-de-Experimentos/ElectroLink-Backend` | `develop` / `main` | `8790184` | `fix: resolve SonarQube CORS and regex backtracking issues` | Elimina `@CrossOrigin` redundante en `ProfilesController` y reemplaza regex en `AssetsApiSupport`. | 30/11/2026 |
+| `G2-Diseno-de-Experimentos/ElectroLink-Backend` | `develop` / `main` | `f086677` | `ci: align Jenkinsfile and docs with LTS SonarQube webhook and amd64 Docker build` | Configura `MiSonarServer`, `waitForQualityGate()`, `buildx --platform linux/amd64` y `docs/JENKINS.md`. | 30/11/2026 |
+| `G2-Diseno-de-Experimentos/ElectroLink-Backend` | `develop` / `main` | `097e0d1` | `ci: use JDK_26 configured in jenkins-master` | Ajusta herramienta `JDK_26` en `Jenkinsfile`. | 30/11/2026 |
+| `G2-Diseno-de-Experimentos/ElectroLink-Backend` | `main` | `8f19098` | `Merge branch 'develop' into main` | Integra pipeline completo con Docker Hub y correcciones de SonarQube en `main`. | 30/11/2026 |
+
+**Ejecución del pipeline en Jenkins (Build #4 en verde con publicación en Docker Hub):**
+
+![Jenkins Build 4 aprobado y publicado en Docker Hub](assets/img/cap8/tb2/jenkins-build4-dockerhub.png)
+
+**Resultado del análisis estático en SonarQube LTS (Quality Gate Passed, 0 vulnerabilidades):**
+
+![Dashboard de SonarQube LTS con Quality Gate Passed](assets/img/cap8/tb2/sonarqube-lts-passed.png)
+
+#### 8.3.3.6. Team Collaboration Insights
+
+Durante el ciclo To-Be, el equipo mantuvo el flujo GitFlow (`feature/*` → `develop` → `main`) y *Conventional Commits* en los cuatro repositorios de la organización `G2-Diseno-de-Experimentos`. Los analíticos de GitHub muestran la distribución de aportes en el backend (`jwd3t`, `Wuux1`, `Calin1407`, `ivommb11`) y en el frontend (`Calin1407`, `jwd3t`) para sostener el desarrollo paralelo de las variantes experimentales, la instrumentación con Matomo y la automatización del pipeline.
+
+![Contribuciones del equipo en ElectroLink-Backend](assets/img/cap8/tb2/insights-backend.png)
+
+![Contribuciones del equipo en Electrolink-Frontend](assets/img/cap8/tb2/insights-frontend.png)
 
 # Conclusiones
 
