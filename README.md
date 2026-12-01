@@ -8605,16 +8605,95 @@ El piloto comprobará en ambas variantes que Matomo reciba cada evento con su ve
 
 ## 8.3. Experimentation
 
+La experimentación de ElectroLink convierte las preguntas Q01, Q05, Q08 y Q12 en incrementos que permitan evaluar la gestión preventiva del consumo eléctrico. Las historias, el backlog y los sprints de esta sección mantienen la relación con las Experiment Cards EC-01, EC-05, EC-08 y EC-12 y con las métricas definidas en 8.2.
+
+El corte de planificación corresponde al 30/11/2026. Las cuatro historias experimentales se registran en estado **To Do**. Las estimaciones expresan el esfuerzo previsto para preparar las variantes, la instrumentación y las pruebas. La ejecución con participantes y sus resultados se documentarán al completar los experimentos.
+
 ### 8.3.1. To-Be User Stories
 
-Las siguientes historias de usuario describen las funcionalidades requeridas para implementar las variantes experimentales propuestas para la extensión preventiva de ElectroLink. Cada historia se encuentra relacionada con una de las hipótesis priorizadas y establece los criterios de aceptación necesarios para evaluar su comportamiento durante las pruebas.
+Las historias describen el comportamiento esperado en Angular y Flutter. Cada una incluye su condición de control, la variante experimental y criterios de aceptación en formato **Dado / Cuando / Entonces**, siguiendo los escenarios de las tarjetas priorizadas.
 
-| ID | Título | Descripción | Criterios de Aceptación | Relacionado con (Experimento) |
-| :--- | :--- | :--- | :--- | :--- |
-| **EXP-US-001** | Visualización comparativa del consumo eléctrico | Como propietario de un inmueble, quiero visualizar gráficos comparativos de mi consumo eléctrico entre diferentes periodos, para identificar variaciones relevantes de manera rápida. | **Escenario 1:** El usuario experimental visualiza gráficos comparativos de periodos seleccionados. **Escenario 2:** El sistema registra la respuesta y el tiempo de identificación. **Escenario 3:** El usuario de control visualiza datos equivalentes mediante una tabla convencional. | EC-01: Gráficos comparativos |
-| **EXP-US-002** | Consulta de alertas contextualizadas | Como propietario de un inmueble, quiero consultar alertas con información contextual y acciones sugeridas, para comprender las variaciones relevantes de mi consumo. | **Escenario 1:** La variante experimental presenta la alerta con contexto y el control recibe la alerta genérica. **Escenario 2:** En ambas variantes el usuario valora la utilidad de 1 a 5 y responde una pregunta de comprensión. **Escenario 3:** El sistema registra la valoración y si la respuesta fue correcta. | EC-05. Alertas contextualizadas |
-| **EXP-US-003** | Consulta del historial estructurado para evaluación técnica | Como técnico electricista, quiero consultar un historial de consumo y eventos anteriores, para facilitar mi evaluación técnica inicial. | **Escenario 1:** El técnico experimental consulta el historial estructurado. **Escenario 2:** El sistema registra el tiempo de evaluación y la rúbrica permite valorar sus conclusiones. **Escenario 3:** El técnico de control evalúa un caso equivalente sin historial estructurado. | EC-08. Historial técnico estructurado |
-| **EXP-US-004** | Solicitud de evaluación profesional desde una alerta | Como propietario de un inmueble, quiero iniciar una solicitud de evaluación profesional desde una alerta, para acceder rápidamente a la asistencia especializada. | **Escenario 1:** La variante experimental ofrece un acceso directo en la alerta. **Escenario 2:** Ambas variantes conservan la navegación habitual y registran la ruta de entrada y el inicio del flujo. **Escenario 3:** El sistema registra la finalización simulada en ambas variantes. | EC-12. Solicitud de evaluación profesional |
+**Criterios comunes de implementación**
+
+| Aspecto | Comportamiento esperado |
+|---|---|
+| Asignación de variantes | Cada participante recibe una sola variante por experimento. El identificador de participante de la sesión piloto conserva esa asignación al recargar, reintentar o iniciar otra tarea del mismo experimento. |
+| Intentos y medición | Cada tarea tiene un `attempt_id`. Una recarga conserva el caso, la variante y el inicio del cronómetro del intento. La exposición y la finalización se contabilizan una vez por intento. |
+| Comparabilidad | Las condiciones comparten instrucciones, unidades, casos ficticios y criterios de corrección. Los resultados se comparan por variante y plataforma. |
+| Seguimiento | Los eventos utilizan el contrato de 8.2.7, con `experiment_id`, `variant`, `platform`, `build_version` y `attempt_id`. La propiedad de prueba de Matomo recibe los datos ficticios y los identificadores aleatorios de la tarea. |
+| Revisión de aceptación | El equipo verifica las funciones y la recepción de eventos con casos de prueba. Los KPIs de cada hipótesis se evaluarán con los datos obtenidos durante las sesiones experimentales. |
+
+**EXP-US-001. Visualización comparativa del consumo eléctrico**
+
+| Campo | Detalle |
+|---|---|
+| ID | `EXP-US-001` |
+| Usuario | Propietario de vivienda o responsable de PYME. |
+| Prioridad | Alta. Orden experimental 1. |
+| Historia | Como propietario de un inmueble, quiero visualizar gráficos comparativos de mi consumo eléctrico entre diferentes periodos, para identificar variaciones relevantes de manera rápida. |
+| Experimento y pregunta | EC-01 · Q01. |
+| Estimación | 5 Story Points. |
+| Meta experimental | Reducir al menos 15 % el tiempo medio de identificación respecto a la tabla y mantener la precisión. |
+
+| Escenario | Criterios de aceptación |
+|---|---|
+| 1. Presentación equivalente por variante | **Dado que** el participante tiene asignado un caso ficticio y una variante.<br>**Cuando** abre el historial de consumo y selecciona los periodos de la tarea.<br>**Entonces** la variante de control presenta una tabla y la experimental un gráfico, con los mismos periodos, lecturas y unidades en kWh. |
+| 2. Registro de tiempo y acierto | **Dado que** los datos de la variante asignada están visibles.<br>**Cuando** el participante identifica la variación y confirma una respuesta.<br>**Entonces** se registra variation_answer_submitted con elapsed_ms y answer_correct, usando la misma clave de respuestas en ambas variantes. |
+| 3. Recarga y ausencia de datos | **Dado que** existe un intento iniciado o el periodo seleccionado carece de lecturas.<br>**Cuando** el participante recarga la vista o consulta ese periodo.<br>**Entonces** se conserva la asignación del intento, se evita contar otra exposición y se muestra un estado sin datos cuando corresponde. |
+
+**EXP-US-002. Consulta de alertas contextualizadas**
+
+| Campo | Detalle |
+|---|---|
+| ID | `EXP-US-002` |
+| Usuario | Propietario de vivienda o responsable de PYME. |
+| Prioridad | Alta. Orden experimental 2. |
+| Historia | Como propietario de un inmueble, quiero consultar alertas con información contextual y acciones sugeridas, para comprender las variaciones relevantes de mi consumo y determinar si requieren atención. |
+| Experimento y pregunta | EC-05 · Q05. |
+| Estimación | 5 Story Points. |
+| Meta experimental | Alcanzar utilidad media de al menos 4/5 y superior al control, manteniendo la comprensión. |
+
+| Escenario | Criterios de aceptación |
+|---|---|
+| 1. Alerta según la condición asignada | **Dado que** ambas variantes representan la misma variación ficticia de consumo.<br>**Cuando** el participante consulta la alerta.<br>**Entonces** el control muestra el aviso genérico y la variante experimental agrega el periodo de referencia, el porcentaje de variación y una acción sugerida. |
+| 2. Valoración y comprensión | **Dado que** el participante ya visualizó el aviso.<br>**Cuando** envía una valoración entera de 1 a 5 y responde la pregunta de comprensión.<br>**Entonces** se registra alert_feedback_submitted con usefulness_score y understood_alert junto con el intento y la variante. |
+| 3. Envío incompleto o repetido | **Dado que** falta una respuesta o ya existe una evaluación enviada para ese intento.<br>**Cuando** el participante intenta confirmar.<br>**Entonces** el formulario indica los campos pendientes o conserva la evaluación confirmada, evitando una segunda finalización analítica. |
+
+**EXP-US-003. Consulta del historial estructurado para evaluación técnica**
+
+| Campo | Detalle |
+|---|---|
+| ID | `EXP-US-003` |
+| Usuario | Técnico electricista. |
+| Prioridad | Media. Orden experimental 3. |
+| Historia | Como técnico electricista, quiero consultar un historial estructurado de consumo y eventos anteriores de un inmueble, para facilitar mi evaluación técnica inicial. |
+| Experimento y pregunta | EC-08 · Q08. |
+| Estimación | 8 Story Points. |
+| Meta experimental | Reducir al menos 25 % el tiempo medio de evaluación inicial y mantener la calidad según una rúbrica común. |
+
+| Escenario | Criterios de aceptación |
+|---|---|
+| 1. Caso técnico y antecedentes por variante | **Dado que** un técnico tiene asignado un caso ficticio y una variante.<br>**Cuando** inicia la evaluación.<br>**Entonces** el control muestra la descripción actual y la variante experimental añade los antecedentes ordenados por fecha y las lecturas del mismo caso. |
+| 2. Cronometraje y entrega | **Dado que** el caso está visible y la evaluación comenzó.<br>**Cuando** el técnico entrega sus conclusiones.<br>**Entonces** se registra assessment_submitted con elapsed_ms y se vincula la evaluación al attempt_id para aplicar la misma rúbrica en ambos grupos. |
+| 3. Aislamiento de casos | **Dado que** el técnico participa en una evaluación identificada.<br>**Cuando** consulta los antecedentes disponibles.<br>**Entonces** solo se muestran los datos del caso asignado y los registros de medición permiten comparar variante, plataforma y versión. |
+
+**EXP-US-004. Solicitud de evaluación profesional desde una alerta**
+
+| Campo | Detalle |
+|---|---|
+| ID | `EXP-US-004` |
+| Usuario | Propietario de vivienda o responsable de PYME. |
+| Prioridad | Media. Orden experimental 4. |
+| Historia | Como propietario de un inmueble, quiero iniciar una solicitud de evaluación profesional directamente desde una alerta, para acceder rápidamente a la asistencia especializada. |
+| Experimento y pregunta | EC-12 · Q12. |
+| Estimación | 3 Story Points. |
+| Meta experimental | Lograr una tasa de inicio de al menos 40 % y superior al control, manteniendo la finalización del flujo. |
+
+| Escenario | Criterios de aceptación |
+|---|---|
+| 1. Acceso directo y navegación habitual | **Dado que** el participante visualiza una alerta ficticia en la variante asignada.<br>**Cuando** decide solicitar una evaluación.<br>**Entonces** ambas variantes permiten la navegación habitual y la experimental ofrece además un botón que abre el mismo formulario desde la alerta. |
+| 2. Inicio y finalización del flujo simulado | **Dado que** el participante abre el formulario.<br>**Cuando** inicia y luego confirma una solicitud válida de demostración.<br>**Entonces** se registran request_started con entry_point alert o standard_navigation y request_completed al confirmar el flujo, conservando el attempt_id. |
+| 3. Cancelación, validación y reintento | **Dado que** hay campos inválidos, una cancelación o un reintento de confirmación.<br>**Cuando** el participante intenta finalizar la solicitud.<br>**Entonces** se indican los errores o la cancelación y se impide duplicar solicitudes y eventos de finalización del mismo intento. |
 
 ### 8.3.2. To-Be Product Backlog
 
