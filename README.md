@@ -216,7 +216,8 @@ El panel **Contributors** muestra los commits acumulados por integrante: Wuux1 (
   - [8.3. Experimentation](#83-experimentation)
     - [8.3.1. To-Be User Stories](#831-to-be-user-stories)
     - [8.3.2. To-Be Product Backlog](#832-to-be-product-backlog)
-    - [8.3.3. To-Be Sprint Backlog](#833-to-be-sprint-backlog)
+    - [8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle](#833-pipeline-supported-experiment-driven-to-be-software-platform-lifecycle)
+      - [8.3.3.1. To-Be Sprint Backlogs](#8331-to-be-sprint-backlogs)
 - [Conclusiones](#conclusiones)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
@@ -8723,22 +8724,101 @@ El trabajo se gestiona en el mismo tablero público de ElectroLink. Las historia
 | Técnico electricista | Completa su evaluación inicial en menos tiempo y mantiene la calidad de sus conclusiones. | Historial estructurado. EXP-US-003, EC-08. | 3 |
 | Propietario o responsable de PYME | Inicia una solicitud cuando el aviso requiere ayuda profesional. | Acceso directo desde la alerta. EXP-US-004, EC-12. | 4 |
 
-### 8.3.3. To-Be Sprint Backlog
+### 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
 
-**Objetivo del primer sprint experimental.** Dejar listas las variantes y el seguimiento de EC-01 y EC-05 en web y móvil para un piloto con datos ficticios. Se seleccionan las dos primeras historias porque validan si el usuario detecta y comprende variaciones antes de ampliar el flujo hacia el diagnóstico y la contratación. Las tareas y estimaciones corresponden a la planificación del sprint.
+El ciclo To-Be relaciona cada cambio con la pregunta que lo motiva y con la evidencia necesaria para decidir si se incorpora al producto. La planificación reutiliza las prácticas descritas en los capítulos VI y VII y agrega la comprobación de variantes y eventos antes de iniciar las sesiones con participantes.
 
-| Tarea | Historia | Engineering Task | Área | Horas estimadas |
-| :--- | :--- | :--- | :--- | ---: |
-| EXP-T01 | EXP-US-001 | Preparar lecturas simuladas, clave de respuestas y asignación estable a las variantes para el mismo intento. | Experimentación | 6 |
-| EXP-T02 | EXP-US-001 | Implementar en Angular las vistas de gráfico y tabla con los mismos datos. | Web | 6 |
-| EXP-T03 | EXP-US-001 | Implementar en Flutter las vistas de gráfico y tabla con los mismos datos. | Móvil | 8 |
-| EXP-T04 | EXP-US-001 | Integrar la exposición, el cronómetro y el registro de la respuesta en Matomo para web y móvil. | Analítica | 6 |
-| EXP-T05 | EXP-US-001 | Verificar las dos variantes y comprobar que el tiempo y la precisión se puedan calcular desde la exportación de prueba. | QA | 4 |
-| EXP-T06 | EXP-US-002 | Implementar en Angular las alertas genérica y contextualizada con el formulario de evaluación. | Web | 6 |
-| EXP-T07 | EXP-US-002 | Implementar en Flutter las dos variantes de alerta y el formulario de evaluación. | Móvil | 6 |
-| EXP-T08 | EXP-US-002 | Registrar en Matomo la exposición, la utilidad y el acierto de comprensión en ambas plataformas. | Analítica | 6 |
-| EXP-T09 | EXP-US-002 | Validar los eventos y casos incompletos con datos ficticios y guardar evidencia de ambas variantes. | QA | 4 |
-| | | **Total del sprint** | | **52** |
+| Etapa | Aplicación al incremento experimental | Registro esperado |
+|---|---|---|
+| Selección y diseño | Elegir la historia, la Experiment Card, las condiciones y la métrica primaria. Preparar casos ficticios equivalentes y la clave de respuestas o rúbrica. | Historia, tarjeta de experimento y tareas del sprint vinculadas. |
+| Construcción | Desarrollar las variantes en ramas de trabajo y revisarlas antes de integrarlas en `develop`. Identificar las versiones de aplicación y de los casos utilizados. | Commit, revisión del cambio y versión del conjunto de prueba. |
+| Verificación funcional | Ejecutar las pruebas de aceptación de ambas variantes, las pruebas unitarias afectadas y Karate cuando intervenga la API. Revisar los permisos del caso y los reintentos. | Resultados de prueba vinculados con la historia y el commit. |
+| Integración y entrega | El pipeline actual del backend en Jenkins compila, ejecuta Checkstyle y pruebas unitarias, controla la cobertura con JaCoCo, espera el Quality Gate de SonarQube, empaqueta y construye la imagen Docker. | Build, reportes, artefacto y revisión candidata identificados. |
+| Preparación del piloto | Comprobar que web y móvil envían a Matomo el mismo contrato de eventos y que la exportación permite distinguir caso, intento, variante, plataforma y versión. | Capturas de variantes y exportación técnica con datos ficticios. |
+| Ejecución y aprendizaje | Realizar las tareas con participantes según las condiciones de 8.2, calcular las métricas y revisar los resultados para ajustar el backlog. | Registros de sesión, métricas y decisiones de la evaluación experimental. |
+
+El job documentado de Jenkins observa `main`. Las pruebas de integración con Karate se ejecutan sobre el backend en funcionamiento antes de integrar `develop` en `main`. Render despliega automáticamente los cambios de `main` en paralelo a Jenkins. La etapa *Approve Delivery* identifica una imagen candidata en Jenkins y el equipo comprueba por separado la publicación en Render. Las aplicaciones Angular y Flutter requieren sus propias pruebas y la verificación de sus eventos durante el piloto. [Integración continua](#71-continuous-integration) · [Entrega continua](#72-continuous-delivery) · [Despliegue continuo](#73-continuous-deployment)
+
+Para relacionar el incremento con los resultados se conservarán el ID de historia, el ID de experimento, el commit, `build_version`, la versión del caso ficticio y la plataforma. Las evidencias de implementación de landing, web, móvil y API y los insights de colaboración se incorporarán en los apartados 8.3.3.2 a 8.3.3.6 con esa misma referencia.
+
+#### 8.3.3.1. To-Be Sprint Backlogs
+
+Los sprints experimentales continúan la planificación del producto y agrupan los cambios que permiten preparar los cuatro experimentos priorizados. Se propone trabajar en dos iteraciones. Las fechas de inicio y cierre y la asignación individual se acordarán en el Sprint Planning del equipo.
+
+**Sprint experimental 1. Gráficos y alertas**
+
+| Campo | Detalle |
+|---|---|
+| Sprint Goal | Preparar en web y móvil las variantes de gráficos comparativos y alertas con contexto, junto con los eventos necesarios para ejecutar un piloto de EC-01 y EC-05. |
+| Equipo | Leonardo Prieto, Juan Wang, Ivo Machado y Jorge Retuerto. |
+| Historias seleccionadas | EXP-US-001 y EXP-US-002. |
+| Estimación de historias | 10 SP. |
+| Esfuerzo planificado | 52 horas. |
+| Estado | Planificado. Tareas To Do. |
+| Preparación necesaria | Casos ficticios, clave de respuestas, texto de ambas alertas, criterios de comprensión y acceso a la propiedad de pruebas de Matomo. |
+| Incremento esperado | Tabla y gráfico comparables, alertas genérica y contextualizada y registros exportables de tiempo, acierto, utilidad y comprensión. |
+
+**Sprint Backlog experimental 1**
+
+| Work item | Historia | Engineering Task | Área | Horas estimadas | Entregable verificable | Estado |
+|---|---|---|---|---:|---|---|
+| EXP-T01 | EXP-US-001 | Preparar lecturas ficticias, clave de respuestas, casos sin datos y asignación estable por intento. | Experimentación | 6 | Conjunto de casos y clave versionados, con la misma información para ambas variantes. | To Do |
+| EXP-T02 | EXP-US-001 | Implementar en Angular la tabla y los gráficos comparativos con selección de periodos. | Web | 6 | Dos variantes web con lecturas y unidades equivalentes. | To Do |
+| EXP-T03 | EXP-US-001 | Implementar en Flutter la tabla y los gráficos con los mismos casos ficticios. | Móvil | 8 | Dos variantes móviles con estados de carga y ausencia de lecturas. | To Do |
+| EXP-T04 | EXP-US-001 | Integrar exposición, cronómetro y respuesta de EC-01 en Matomo para web y móvil. | Analítica | 6 | Eventos de inicio y respuesta con tiempo, acierto, variante, plataforma y versión. | To Do |
+| EXP-T05 | EXP-US-001 | Probar ambas variantes y comprobar el cálculo de tiempo y precisión desde la exportación. | QA | 4 | Casos de aceptación, recargas y exportación de prueba trazables al commit. | To Do |
+| EXP-T06 | EXP-US-002 | Implementar en Angular las alertas genérica y contextualizada y el formulario de evaluación. | Web | 6 | Avisos con el mismo escenario y validación de las dos respuestas. | To Do |
+| EXP-T07 | EXP-US-002 | Implementar en Flutter las dos variantes de alerta y el formulario de evaluación. | Móvil | 6 | Escenario móvil equivalente al web y mensajes de validación. | To Do |
+| EXP-T08 | EXP-US-002 | Registrar exposición, utilidad y comprensión de EC-05 en Matomo en ambas plataformas. | Analítica | 6 | Evaluaciones exportables por intento con valores de utilidad de 1 a 5. | To Do |
+| EXP-T09 | EXP-US-002 | Validar eventos, formularios incompletos y reintentos y reunir capturas de las dos variantes. | QA | 4 | Reporte de aceptación y registro de medición sin finalizaciones duplicadas. | To Do |
+| **Total** | | | | **52** | | |
+
+**Secuencia de trabajo**
+
+EXP-T01 prepara la información común. A partir de ella, web y móvil desarrollan las variantes en paralelo. EXP-T04 y EXP-T08 integran la medición sobre esas vistas. EXP-T05 y EXP-T09 cierran la verificación de comportamiento y la exportación. El responsable de cada tarea se acordará al iniciar el sprint.
+
+**Sprint experimental 2. Historial técnico y solicitud**
+
+| Campo | Detalle |
+|---|---|
+| Sprint Goal | Preparar la evaluación técnica con y sin historial y el flujo de solicitud desde una alerta, conservando el seguimiento por variante para EC-08 y EC-12. |
+| Equipo | Leonardo Prieto, Juan Wang, Ivo Machado y Jorge Retuerto. |
+| Historias seleccionadas | EXP-US-003 y EXP-US-004. |
+| Estimación de historias | 11 SP. |
+| Esfuerzo planificado | 48 horas. |
+| Estado | Propuesto para el siguiente incremento. Historias en Product Backlog. |
+| Preparación necesaria | Alerta del primer incremento, formulario de solicitudes disponible, caso técnico con antecedentes y rúbrica de evaluación. |
+| Incremento esperado | Evaluación técnica cronometrada y solicitud simulada accesible desde la alerta o desde la navegación habitual, con eventos de inicio y finalización. |
+
+**Sprint Backlog experimental 2**
+
+| Work item | Historia | Engineering Task | Área | Horas estimadas | Entregable verificable | Estado |
+|---|---|---|---|---:|---|---|
+| EXP-T10 | EXP-US-003 | Preparar el caso técnico, sus antecedentes y la rúbrica y definir la respuesta del backend. | Experimentación / API | 6 | Caso versionado con contrato de datos y criterios de evaluación comunes. | To Do |
+| EXP-T11 | EXP-US-003 | Implementar en Angular el caso técnico con y sin historial estructurado. | Web | 8 | Variantes web con entrega de conclusiones y orden cronológico de antecedentes. | To Do |
+| EXP-T12 | EXP-US-003 | Implementar en Flutter las mismas condiciones de evaluación técnica. | Móvil | 8 | Variantes móviles vinculadas al caso ficticio asignado. | To Do |
+| EXP-T13 | EXP-US-003 | Registrar inicio y entrega de evaluación y vincular el attempt_id con la rúbrica. | Analítica | 6 | Exportación de tiempos y hoja de rúbrica unidas por intento. | To Do |
+| EXP-T14 | EXP-US-003 | Probar aislamiento de casos, cronometraje, entrega única y vínculo con la rúbrica. | QA | 4 | Casos de aceptación y reportes de integración sobre datos ficticios. | To Do |
+| EXP-T15 | EXP-US-004 | Conectar el botón de la alerta y la navegación habitual al mismo formulario de solicitud. | Web / Móvil | 6 | Flujo simulado accesible en Angular y Flutter según la variante. | To Do |
+| EXP-T16 | EXP-US-004 | Registrar la ruta de entrada y la finalización y controlar reintentos del mismo intento. | Analítica / API | 6 | Eventos request_started y request_completed con entry_point y control de duplicados. | To Do |
+| EXP-T17 | EXP-US-004 | Verificar envío, cancelación, errores y reintentos y consolidar la evidencia del incremento. | QA | 4 | Prueba de extremo a extremo y exportación de ejemplo por variante y plataforma. | To Do |
+| **Total** | | | | **48** | | |
+
+**Secuencia de trabajo**
+
+EXP-T10 define el caso y los antecedentes que consumirán las vistas de EXP-T11 y EXP-T12. EXP-T13 y EXP-T14 comprueban la medición y el aislamiento del caso. EXP-T15 reutiliza la alerta y el formulario de solicitudes, y EXP-T16 y EXP-T17 verifican el recorrido y sus eventos. El equipo revisará el alcance y las estimaciones al terminar el primer incremento.
+
+**Criterios de cierre de los incrementos**
+
+| Criterio | Comprobación para cerrar una historia |
+|---|---|
+| Aceptación funcional | Los escenarios Dado / Cuando / Entonces se verifican para control y experimental en las plataformas incluidas en la historia. |
+| Calidad del cambio | Se registran las pruebas afectadas, la revisión y el commit. Para los cambios del backend se comprueban los reportes del pipeline de Jenkins. |
+| Medición utilizable | Los eventos del caso de prueba llegan a Matomo y se exportan con los campos de 8.2.7. Se revisan recargas, envíos repetidos e intentos incompletos. |
+| Evidencia de entrega | Se conserva una captura de cada variante, la versión de aplicación y del caso, y el enlace a la tarjeta y a sus tareas verificadas. |
+| Revisión del incremento | El equipo demuestra el recorrido y registra defectos o ajustes antes de programar las sesiones experimentales. |
+
+Las tareas del primer sprint suman **52 horas** y las del segundo **48 horas**, para un total de **100 horas estimadas**. Los **21 SP** representan la complejidad relativa de las historias. Las horas detallan el esfuerzo de las tareas y se revisarán con la disponibilidad del equipo.
 
 # Conclusiones
 
