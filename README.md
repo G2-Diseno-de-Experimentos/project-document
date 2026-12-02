@@ -26,12 +26,12 @@
 
 <div align="center">
   
-|  <div style="width:300px">Alumno</div>   | <div style="width:125px">Código</div> |
+| <div style="width:300px">Alumno</div>|<div style="width:125px">Código</div> |
 |:----------------------------------------:|:-------------------------------------:|
-|      Ivo Marcelo Machado Bracamonte      |              U20231C368               |
-| Leonardo Fabrizzio Junior Prieto Mantari |              U202319949               |
-|         Juan Sung Jau Wang Chen          |              U202318609               |
-|     Jorge Manuel Retuerto Rodriguez      |              U202318612               |
+| Ivo Marcelo Machado Bracamonte|U20231C368 |
+| Leonardo Fabrizzio Junior Prieto Mantari|U202319949 |
+| Juan Sung Jau Wang Chen|U202318609 |
+| Jorge Manuel Retuerto Rodriguez|U202318612 |
 
 
 </div>
@@ -41,15 +41,16 @@
 
 ---
 
-**Acceso al informe renderizado:** [secciones 8.4 y 8.5 con sus capturas de la ronda piloto](docs/8.4-8.5.md). GitHub recorta la vista previa de este README por su tamaño; el enlace abre estas secciones completas en Markdown.
+**Evidencias de 8.4 y 8.5:** [ver capturas y registros de la ronda piloto](docs/8.4-8.5.md).
 
 ## Registro de Versiones del Informe
 
-| Versión | Fecha | Autor(es) | Contenido |
-| :---: | :---: | :--- | :--- |
-| Avance 1 | 16/09/2026 | Ivo Marcelo Machado Bracamonte<br>Leonardo Fabrizzio Junior Prieto Mantari<br>Juan Sung Jau Wang Chen<br>Jorge Manuel Retuerto Rodriguez | Capítulo I: Introducción<br>1.1. Startup Profile<br>1.1.1. Descripción de la Startup<br>1.1.2. Perfiles de integrantes del equipo<br>1.2. Solution Profile<br>1.2.1. Antecedentes y problemática<br>1.2.2. Lean UX Process.<br>1.2.2.1. Lean UX Problem Statements.<br>1.2.2.2. Lean UX Assumptions.<br>1.2.2.3. Lean UX Hypothesis Statements.<br>1.2.2.4. Lean UX Canvas.<br>1.3. Segmentos objetivo.<br>Capítulo II: Requirements Elicitation & Analysis<br>2.1. Competidores.<br>2.1.1. Análisis competitivo.<br>2.1.2. Estrategias y tácticas frente a competidores.<br>2.2. Entrevistas.<br>2.2.1. Diseño de entrevistas.<br>2.2.2. Registro de entrevistas.<br>2.2.3. Análisis de entrevistas.<br>2.3. Needfinding.<br>2.3.1. User Personas.<br>2.3.2. User Task Matrix.<br>2.3.3. User Journey Mapping.<br>2.3.4. Empathy Mapping.<br>2.3.5. As-is Scenario Mapping.<br>2.4. Ubiquitous Language.<br>Capítulo III: Requirements Specification<br>3.1. To-Be Scenario Mapping.<br>3.2. User Stories.<br>3.3. Product Backlog.<br>3.4. Impact Mapping.<br>Avance de Conclusiones, Bibliografía y Anexos.<br>Capítulo IV: Product Design<br>4.1. Style Guidelines.<br>4.1.1. General Style Guidelines.<br>4.1.2. Web Style Guidelines.<br>4.1.3. Mobile Style Guidelines.<br>4.1.3.1. iOS Mobile Style Guidelines.<br>4.1.3.2. Android Mobile Style Guidelines.<br>4.2. Information Architecture.<br>4.2.1. Organization Systems.<br>4.2.2. Labeling Systems.<br>4.2.3. SEO Tags and Meta Tags<br>4.2.4. Searching Systems.<br>4.2.5. Navigation Systems.<br>4.3. Landing Page UI Design.<br>4.3.1. Landing Page Wireframe.<br>4.3.2. Landing Page Mock-up.<br>4.4. Mobile Applications UX/UI Design.<br>4.4.1. Mobile Applications Wireframes.<br>4.4.2. Mobile Applications Wireflow Diagrams.<br>4.4.3. Mobile Applications Mock-ups.<br>4.4.4. Mobile Applications User Flow Diagrams.<br>4.5. Mobile Applications Prototyping.<br>4.5.1. Android Mobile Applications Prototyping.<br>4.5.2. iOS Mobile Applications Prototyping.<br>4.6. Web Applications UX/UI Design.<br>4.6.1. Web Applications Wireframes.<br>4.6.2. Web Applications Wireflow Diagrams.<br>4.6.3. Web Applications Mock-ups.<br>4.6.4. Web Applications User Flow Diagrams.<br>4.7. Web Applications Prototyping.<br>4.8. Domain-Driven Software Architecture.<br>4.8.1. Software Architecture Context Diagram.<br>4.8.2. Software Architecture Container Diagrams.<br>4.8.3. Software Architecture Components Diagrams.<br>4.9. Software Object-Oriented Design.<br>4.9.1. Class Diagrams.<br>4.9.2. Class Dictionary.<br>4.10. Database Design.<br>4.10.1. Relational/Non-Relational Database Diagram.<br>Capítulo V: Product Implementation<br>5.1. Software Configuration Management.<br>5.1.1. Software Development Environment Configuration.<br>5.1.2. Source Code Management.<br>5.1.3. Source Code Style Guide & Conventions.<br>5.1.4. Software Deployment Configuration.<br>5.2. Product Implementation & Deployment.<br>5.2.1. Sprint Backlogs.<br>5.2.2. Implemented Landing Page Evidence<br>5.2.3. Implemented Frontend-Web Application Evidence<br>5.2.4. Implemented Native-Mobile Application Evidence<br>5.2.5. Implemented RESTful API and/or Serverless Backend Evidence<br>5.2.6. RESTful API documentation<br>5.2.7. Team Collaboration Insights<br>5.3. Video About-the-Product.<br>Avance de Conclusiones, Bibliografía y Anexos. |
-| Trabajo Parcial | 16/10/2026 | Ivo Marcelo Machado Bracamonte<br>Leonardo Fabrizzio Junior Prieto Mantari<br>Juan Sung Jau Wang Chen<br>Jorge Manuel Retuerto Rodriguez | Student Outcome 4 (acciones y conclusiones TP)<br>Capítulo III: Requirements Specification<br>3.1. To-Be Scenario Mapping.<br>3.2. User Stories.<br>3.3. Product Backlog.<br>3.4. Impact Mapping.<br>Capítulo V: Product Implementation<br>5.1. Software Configuration Management.<br>5.1.1. Software Development Environment Configuration.<br>5.1.2. Source Code Management.<br>5.1.3. Source Code Style Guide & Conventions.<br>5.1.4. Software Deployment Configuration.<br>5.2. Product Implementation & Deployment.<br>5.2.1. Sprint Backlogs (Sprint Planning 2).<br>5.2.2. Implemented Landing Page Evidence.<br>5.2.3. Implemented Frontend-Web Application Evidence.<br>5.2.5. Implemented Native-Mobile Application Evidence.<br>5.2.6. Implemented RESTful API and/or Serverless Backend Evidence.<br>5.2.7. RESTful API documentation.<br>5.2.8. Team Collaboration Insights.<br>5.3. Video About-the-Product.<br>Capítulo VI: Product Verification & Validation<br>6.1. Testing Suites & Validation<br>6.1.1. Core Entities Unit Tests.<br>6.1.2. Core Integration Tests.<br>6.1.3. Core Behavior-Driven Development.<br>Capítulo VII: DevOps Practices<br>7.1. Continuous Integration<br>7.1.1. Tools and Practices.<br>7.1.2. Build & Test Suite Pipeline Components.<br>Avance de Conclusiones, Bibliografía y Anexos. |
-| Avance 2 | 12/11/2026 | Ivo Marcelo Machado Bracamonte<br>Leonardo Fabrizzio Junior Prieto Mantari<br>Juan Sung Jau Wang Chen<br>Jorge Manuel Retuerto Rodriguez | Student Outcome 4 (acciones y conclusiones AV2)<br>Capítulo VI: Product Verification & Validation<br>6.1. Testing Suites & Validation<br>6.1.1. Core Entities Unit Tests.<br>6.1.2. Core Integration Tests.<br>6.1.3. Core Behavior-Driven Development.<br>6.1.4. Core System Tests.<br>6.2. Static testing & Verification<br>6.2.1. Static Code Analysis.<br>6.2.1.1. Coding standard & Code conventions.<br>6.2.1.2. Code Quality & Code Security.<br>6.2.2. Reviews.<br>6.3. Validation Interviews.<br>6.3.1. Diseño de Entrevistas.<br>6.3.2. Registro de Entrevistas.<br>6.3.3. Evaluaciones según heurísticas.<br>6.4. Auditoría de Experiencias de Usuario (autoauditoría).<br>6.4.2. Auditoría recibida (revisión interna).<br>6.4.2.1. Información del grupo auditor.<br>6.4.2.2. Cronograma de auditoría recibida.<br>6.4.2.3. Contenido de auditoría recibida.<br>6.4.2.4. Resumen de modificaciones para subsanar hallazgos.<br>Capítulo VII: DevOps Practices<br>Benchmark de herramientas DevOps.<br>7.1. Continuous Integration<br>7.1.1. Tools and Practices.<br>7.1.2. Build & Test Suite Pipeline Components.<br>7.2. Continuous Delivery<br>7.2.1. Tools and Practices.<br>7.2.2. Stages Deployment Pipeline Components.<br>7.3. Continuous Deployment<br>7.3.1. Tools and Practices.<br>7.3.2. Production Deployment Pipeline Components.<br>7.4. Continuous Monitoring<br>7.4.1. Tools and Practices.<br>7.4.2. Monitoring Pipeline Components.<br>7.4.3. Alerting Pipeline Components.<br>7.4.4. Notification Pipeline Components.<br>Capítulo VIII: Experiment-Driven Development<br>8.1. Experiment Planning<br>8.1.1. As-Is Summary.<br>8.1.2. Raw Material: Assumptions, Knowledge Gaps, Ideas, Claims.<br>8.1.3. Experiment-Ready Questions.<br>8.1.4. Question Backlog.<br>8.1.5. Experiment Cards.<br>8.2. Experiment Design<br>8.2.1. Hypotheses.<br>8.2.2. Experiment Measures.<br>8.2.3. Conditions.<br>8.2.4. Scale Calculations and Decisions.<br>8.2.5. Methods Selection.<br>8.2.6. Data Analytics: Goals, KPIs and Metrics Selection.<br>8.2.7. Web and Mobile Tracking Plan.<br>8.3. Experimentation<br>8.3.1. To-Be User Stories.<br>8.3.2. To-Be Product Backlog e Impact Map.<br>8.3.3. To-Be Sprint Backlog.<br>Avance de Conclusiones, Bibliografía y Anexos. |
+| Versión|Fecha|Autores|Contenido principal |
+| :---|:---|:---|:--- |
+| Avance 1|16/09/2026|Ivo Machado, Leonardo Prieto, Juan Wang y Jorge Retuerto|Capítulos I–V; investigación, requisitos, diseño e implementación inicial. |
+| Trabajo Parcial|16/10/2026|Ivo Machado, Leonardo Prieto, Juan Wang y Jorge Retuerto|Student Outcome 4 y revisión de requisitos, diseño e implementación. |
+| Avance 2|12/11/2026|Ivo Machado, Leonardo Prieto, Juan Wang y Jorge Retuerto|Student Outcome 4; capítulos VI–VIII, verificación, DevOps y planificación experimental. |
+| Entrega final|01/12/2026|Ivo Machado, Leonardo Prieto, Juan Wang y Jorge Retuerto|Actualización de los capítulos VIII, 8.4 y 8.5 con la ronda piloto y el aprendizaje continuo. |
 
 <div style="page-break-after: always;"></div>
 ---
@@ -73,171 +74,7 @@ El panel **Contributors** muestra los commits acumulados por integrante: Wuux1 (
 
 ## Contenido
 
-- [Registro de Versiones del Informe](#registro-de-versiones-del-informe)
-- [Student Outcome 4](#student-outcome-4)
-- [Capítulo I: Introducción](#capítulo-i-introducción)
-  - [1.1. Startup Profile](#11-startup-profile)
-    - [1.1.1. Descripción de la Startup](#111-descripción-de-la-startup)
-    - [1.1.2. Perfiles de integrantes del equipo](#112-perfiles-de-integrantes-del-equipo)
-  - [1.2. Solution Profile](#12-solution-profile)
-    - [1.2.1. Antecedentes y problemática](#121-antecedentes-y-problemática)
-    - [1.2.2. Lean UX Process](#122-lean-ux-process)
-      - [1.2.2.1. Lean UX Problem Statements](#1221-lean-ux-problem-statements)
-      - [1.2.2.2. Lean UX Assumptions](#1222-lean-ux-assumptions)
-      - [1.2.2.3. Lean UX Hypothesis Statements](#1223-lean-ux-hypothesis-statements)
-      - [1.2.2.4. Lean UX Canvas](#1224-lean-ux-canvas)
-  - [1.3. Segmentos objetivos](#13-segmentos-objetivos)
-- [Capítulo II: Requirements Elicitation & Analysis](#capítulo-ii-requirements-elicitation--analysis)
-  - [2.1. Competidores](#21-competidores)
-    - [2.1.1. Análisis competitivo](#211-análisis-competitivo)
-    - [2.1.2. Estrategias y tácticas frente a competidores](#212-estrategias-y-tácticas-frente-a-competidores)
-  - [2.2. Entrevistas](#22-entrevistas)
-    - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
-    - [2.2.2. Segmentación de entrevistas](#222-segmentación-de-entrevistas)
-    - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
-  - [2.3. Needfinding](#23-needfinding)
-    - [2.3.1. User Personas](#231-user-personas)
-    - [2.3.2. User Task Matrix](#232-user-task-matrix)
-    - [2.3.3. User Journey Mapping](#233-user-journey-mapping)
-    - [2.3.4. Empathy Mapping](#234-empathy-mapping)
-    - [2.3.5. As-is Scenario Mapping](#235-as-is-scenario-mapping)
-  - [2.4. Ubiquitous Language](#24-ubiquitous-language)
-- [Capítulo III: Requirements Specification](#capítulo-iii-requirements-specification)
-  - [3.1. To-Be Scenario Mapping](#31-to-be-scenario-mapping)
-  - [3.2. User Stories](#32-user-stories)
-  - [3.3. Product Backlog](#33-product-backlog)
-  - [3.4. Impact Mapping](#34-impact-mapping)
-- [Capítulo IV: Product Design](#capítulo-iv-product-design)
-  - [4.1. Style Guidelines](#41-style-guidelines)
-    - [4.1.1. General Style Guidelines](#411-general-style-guidelines)
-    - [4.1.2. Web Style Guidelines](#412-web-style-guidelines)
-    - [4.1.3. Mobile Style Guidelines](#413-mobile-style-guidelines)
-      - [4.1.3.1. iOS Mobile Style Guidelines](#4131-ios-mobile-style-guidelines)
-      - [4.1.3.2. Android Mobile Style Guidelines](#4132-android-mobile-style-guidelines)
-  - [4.2. Information Architecture](#42-information-architecture)
-    - [4.2.1. Organization Systems](#421-organization-systems)
-    - [4.2.2. Labeling Systems](#422-labeling-systems)### 8.3.1. 
-
-    - [4.2.3. SEO Tags and Meta Tags](#423-seo-tags-and-meta-tags)
-    - [4.2.4. Searching Systems](#424-searching-systems)
-    - [4.2.5. Navigation Systems](#425-navigation-systems)
-  - [4.3. Landing Page UI Design](#43-landing-page-ui-design)
-    - [4.3.1. Landing Page Wireframe](#431-landing-page-wireframe)
-    - [4.3.2. Landing Page Mock-up](#432-landing-page-mock-up)
-  - [4.4. Mobile Applications UX/UI Design](#44-mobile-applications-uxui-design)
-    - [4.4.1. Mobile Applications Wireframes](#441-mobile-applications-wireframes)
-    - [4.4.2. Mobile Applications Wireflow Diagrams](#442-mobile-applications-wireflow-diagrams)
-    - [4.4.3. Mobile Applications Mock-ups](#443-mobile-applications-mock-ups)
-    - [4.4.4. Mobile Applications User Flow Diagrams](#444-mobile-applications-user-flow-diagrams)
-  - [4.5. Mobile Applications Prototyping](#45-mobile-applications-prototyping)
-    - [4.5.1. Android Mobile Applications Prototyping](#451-android-mobile-applications-prototyping)
-    - [4.5.2. iOS Mobile Applications Prototyping](#452-ios-mobile-applications-prototyping)
-  - [4.6. Web Applications UX/UI Design](#46-web-applications-uxui-design)
-    - [4.6.1. Web Applications Wireframes](#461-web-applications-wireframes)
-    - [4.6.2. Web Applications Wireflow Diagrams](#462-web-applications-wireflow-diagrams)
-    - [4.6.3. Web Applications Mock-ups](#463-web-applications-mock-ups)
-    - [4.6.4. Web Applications User Flow Diagrams](#464-web-applications-user-flow-diagrams)
-  - [4.7. Web Applications Prototyping](#47-web-applications-prototyping)
-  - [4.8. Domain-Driven Software Architecture](#48-domain-driven-software-architecture)
-    - [4.8.1. Software Architecture Context Diagram](#481-software-architecture-context-diagram)
-    - [4.8.2. Software Architecture Container Diagrams](#482-software-architecture-container-diagrams)
-    - [4.8.3. Software Architecture Components Diagrams](#483-software-architecture-components-diagrams)
-  - [4.9. Software Object-Oriented Design](#49-software-object-oriented-design)
-    - [4.9.1. Class Diagrams](#491-class-diagrams)
-    - [4.9.2. Class Dictionary](#492-class-dictionary)
-  - [4.10. Database Design](#410-database-design)
-    - [4.10.1. Relational/Non-Relational Database Diagram](#4101-relationalnon-relational-database-diagram)
-- [Capítulo V: Product Implementation](#capítulo-v-product-implementation)
-  - [5.1. Software Configuration Management](#51-software-configuration-management)
-    - [5.1.1. Software Development Environment Configuration](#511-software-development-environment-configuration)
-    - [5.1.2. Source Code Management](#512-source-code-management)
-    - [5.1.3. Source Code Style Guide & Conventions](#513-source-code-style-guide--conventions)
-    - [5.1.4. Software Deployment Configuration](#514-software-deployment-configuration)
-  - [5.2. Product Implementation & Deployment](#52-product-implementation--deployment)
-    - [5.2.1. Sprint Backlogs](#521-sprint-backlogs)
-    - [5.2.2. Implemented Landing Page Evidence](#522-implemented-landing-page-evidence)
-    - [5.2.3. Implemented Frontend-Web Application Evidence](#523-implemented-frontend-web-application-evidence)
-    - [5.2.4. Acuerdo de Servicio - SaaS](#524-acuerdo-de-servicio---saas)
-    - [5.2.5. Implemented Native-Mobile Application Evidence](#525-implemented-native-mobile-application-evidence)
-    - [5.2.6. Implemented RESTful API and/or Serverless Backend Evidence](#526-implemented-restful-api-andor-serverless-backend-evidence)
-    - [5.2.7. RESTful API documentation](#527-restful-api-documentation)
-    - [5.2.8. Team Collaboration Insights](#528-team-collaboration-insights)
-  - [5.3. Video About-the-Product](#53-video-about-the-product)
-- [Capítulo VI: Product Verification & Validation](#capítulo-vi-product-verification--validation)
-  - [6.1. Testing Suites & Validation](#61-testing-suites--validation)
-    - [6.1.1. Core Entities Unit Tests](#611-core-entities-unit-tests)
-    - [6.1.2. Core Integration Tests](#612-core-integration-tests)
-    - [6.1.3. Core Behavior-Driven Development](#613-core-behavior-driven-development)
-    - [6.1.4. Core System Tests](#614-core-system-tests)
-  - [6.2. Static testing & Verification](#62-static-testing--verification)
-    - [6.2.1. Static Code Analysis](#621-static-code-analysis)
-      - [6.2.1.1. Coding standard & Code conventions](#6211-coding-standard--code-conventions)
-      - [6.2.1.2. Code Quality & Code Security](#6212-code-quality--code-security)
-    - [6.2.2. Reviews](#622-reviews)
-  - [6.3. Validation Interviews](#63-validation-interviews)
-    - [6.3.1. Diseño de Entrevistas](#631-diseño-de-entrevistas)
-    - [6.3.2. Registro de Entrevistas](#632-registro-de-entrevistas)
-    - [6.3.3. Evaluaciones según heurísticas](#633-evaluaciones-según-heurísticas)
-  - [6.4. Auditoría de Experiencias de Usuario](#64-auditoría-de-experiencias-de-usuario)
-    - [6.4.2. Auditoría recibida (revisión interna)](#642-auditoría-recibida-revisión-interna)
-      - [6.4.2.1. Información del grupo auditor](#6421-información-del-grupo-auditor)
-      - [6.4.2.2. Cronograma de auditoría recibida](#6422-cronograma-de-auditoría-recibida)
-      - [6.4.2.3. Contenido de auditoría recibida](#6423-contenido-de-auditoría-recibida)
-      - [6.4.2.4. Resumen de modificaciones para subsanar hallazgos](#6424-resumen-de-modificaciones-para-subsanar-hallazgos)
-- [Capítulo VII: DevOps Practices](#capítulo-vii-devops-practices)
-  - [Benchmark de herramientas DevOps](#benchmark-de-herramientas-devops)
-  - [7.1. Continuous Integration](#71-continuous-integration)
-    - [7.1.1. Tools and Practices](#711-tools-and-practices)
-    - [7.1.2. Build & Test Suite Pipeline Components](#712-build--test-suite-pipeline-components)
-  - [7.2. Continuous Delivery](#72-continuous-delivery)
-    - [7.2.1. Tools and Practices](#721-tools-and-practices)
-    - [7.2.2. Stages Deployment Pipeline Components](#722-stages-deployment-pipeline-components)
-  - [7.3. Continuous Deployment](#73-continuous-deployment)
-    - [7.3.1. Tools and Practices](#731-tools-and-practices)
-    - [7.3.2. Production Deployment Pipeline Components](#732-production-deployment-pipeline-components)
-  - [7.4. Continuous Monitoring](#74-continuous-monitoring)
-    - [7.4.1. Tools and Practices](#741-tools-and-practices)
-    - [7.4.2. Monitoring Pipeline Components](#742-monitoring-pipeline-components)
-    - [7.4.3. Alerting Pipeline Components](#743-alerting-pipeline-components)
-    - [7.4.4. Notification Pipeline Components](#744-notification-pipeline-components)
-- [Capítulo VIII: Experiment-Driven Development](#capítulo-viii-experiment-driven-development)
-  - [8.1. Experiment Planning](#81-experiment-planning)
-    - [8.1.1. As-Is Summary](#811-as-is-summary)
-    - [8.1.2. Raw Material: Assumptions, Knowledge Gaps, Ideas, Claims](#812-raw-material-assumptions-knowledge-gaps-ideas-claims)
-    - [8.1.3. Experiment-Ready Questions](#813-experiment-ready-questions)
-    - [8.1.4. Question Backlog](#814-question-backlog)
-    - [8.1.5. Experiment Cards](#815-experiment-cards)
-  - [8.2. Experiment Design](#82-experiment-design)
-    - [8.2.1. Hypotheses](#821-hypotheses)
-    - [8.2.2. Experiment Measures](#822-experiment-measures)
-    - [8.2.3. Conditions](#823-conditions)
-    - [8.2.4. Scale Calculations and Decisions](#824-scale-calculations-and-decisions)
-    - [8.2.5. Methods Selection](#825-methods-selection)
-    - [8.2.6. Data Analytics: Goals, KPIs and Metrics Selection](#826-data-analytics-goals-kpis-and-metrics-selection)
-    - [8.2.7. Web and Mobile Tracking Plan](#827-web-and-mobile-tracking-plan)
-  - [8.3. Experimentation](#83-experimentation)
-    - [8.3.1. To-Be User Stories](#831-to-be-user-stories)
-    - [8.3.2. To-Be Product Backlog](#832-to-be-product-backlog)
-    - [8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle](#833-pipeline-supported-experiment-driven-to-be-software-platform-lifecycle)
-      - [8.3.3.1. To-Be Sprint Backlogs](#8331-to-be-sprint-backlogs)
-      - [8.3.3.2. Implemented To-Be Landing Page Evidence](#8332-implemented-to-be-landing-page-evidence)
-      - [8.3.3.3. Implemented To-Be Frontend-Web Application Evidence](#8333-implemented-to-be-frontend-web-application-evidence)
-      - [8.3.3.4. Implemented To-Be Native-Mobile Application Evidence](#8334-implemented-to-be-native-mobile-application-evidence)
-      - [8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence](#8335-implemented-to-be-restful-api-andor-serverless-backend-evidence)
-      - [8.3.3.6. Team Collaboration Insights](#8336-team-collaboration-insights)
-  - [8.4. Experiment Aftermath & Analysis](#84-experiment-aftermath--analysis)
-    - [8.4.1. Analysis and Interpretation of Results](#841-analysis-and-interpretation-of-results)
-    - [8.4.2. Re-scored and Re-prioritized Question Backlog](#842-re-scored-and-re-prioritized-question-backlog)
-  - [8.5. Continuous Learning](#85-continuous-learning)
-    - [8.5.1. Shareback Session Artifacts: Learning Workflow](#851-shareback-session-artifacts-learning-workflow)
-- [Conclusiones](#conclusiones)
-- [Bibliografía](#bibliografía)
-- [Anexos](#anexos)
-
----
-
-<div style="page-break-after: always;"></div>
-
+GitHub ofrece el índice completo en el botón **Outline**. Accesos a capítulos: [I](#capítulo-i-introducción) · [II](#capítulo-ii-requirements-elicitation--analysis) · [III](#capítulo-iii-requirements-specification) · [IV](#capítulo-iv-product-design) · [V](#capítulo-v-product-implementation) · [VI](#capítulo-vi-product-verification--validation) · [VII](#capítulo-vii-devops-practices) · [VIII](#capítulo-viii-experiment-driven-development) · [8.4](#84-experiment-aftermath--analysis) · [8.5](#85-continuous-learning).
 ## Student Outcome 4
 
 <h2>Student Outcome 4 – Diseño de Experimentos</h2>
@@ -354,12 +191,12 @@ HampCoders es una startup orientada a crear soluciones digitales basadas en arqu
 
 ### 1.1.2. Perfiles de integrantes del equipo
 
-| Integrante                               | Código de estudiante | Fotografía                                                                                                 | Descripción |
+| Integrante|Código de estudiante|Fotografía|Descripción |
 |------------------------------------------|----------------------|------------------------------------------------------------------------------------------------------------|-------------|
-| Leonardo Fabrizzio Junior Prieto Mantari | U202319949           | <img src="assets/img/team/leonardo-prieto.png" alt="Leonardo Fabrizzio Junior Prieto Mantari" width="140"> | Me considero una persona trabajadora, comprometida y colaborativa, siempre dispuesta a apoyar a mi equipo y contribuir al cumplimiento de los objetivos. Cuento con conocimientos en desarrollo frontend y backend para aplicaciones web y móviles, utilizando tecnologías como HTML, CSS, JavaScript, Python, C++, Java, Spring Boot, Vue.js, Angular, Kotlin y Flutter, además de nociones de C#. Busco aplicar estas habilidades para aportar valor al proyecto y contribuir activamente a lograr un resultado final sólido y exitoso. |
-| Ivo Marcelo Machado Bracamonte           | U20231C368           | <img src="assets/img/team/ivo-machado.png" alt="Ivo Marcelo Machado Bracamonte" width="140">               | Mi nombre es Ivo Machado, tengo 19 años y soy estudiante del sexto ciclo de Ingeniería de Software en la UPC. Me caracterizo por mi mentalidad resiliente, ya que no me rindo con facilidad y no le tengo miedo al error. Tengo empatía con los demás, disfruto resolver problemas y busco mejorar constantemente en lo que hago. Poseo conocimientos en lenguajes de programación como C++, Java y Python, así como en HTML, CSS y JavaScript. Además, domino el inglés y tengo conocimientos de portugués.                               |
-| Juan Sung Jau Wang Chen                  | U202318609           | <img src="assets/img/team/juan.png" alt="Juan Sung Jau Wang Chen " width="140">                            |   Soy Juan Wang, estudiante de Ingeniería de Software en la UPC. Me considero alguien amigable y sociable, puedo adaptarme sin problemas a cualquier entorno, tengo experiencia en organización de equipos y conocimientos de C++, python, html, css, javascript y recientemente he adquirido experiencia creando aplicaciones web siguiendo DDD con frameworks frontend como Vue.js y Angular y backend con lenguajes como Java y C#.          |
-| Jorge Manuel Retuerto Rodriguez          | U202318612           | <img src="assets/img/team/foto-jorge.jpeg" alt="Jorge Manuel Retuerto Rodriguez" width="140">            | Mi nombre es Jorge Manuel Retuerto Rodríguez, tengo 21 años y estoy cursando el 7to ciclo de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas. Mi conocimiento y habilidades son enfocadas al desarrollo Back End con tecnologias de alta competencia como C# y Java. Me haré responsable de la comunicación del grupo, planificación y desarrollo junto a mi equipo. |
+| Leonardo Fabrizzio Junior Prieto Mantari|U202319949|<img src="assets/img/team/leonardo-prieto.png" alt="Leonardo Fabrizzio Junior Prieto Mantari" width="140">|Me considero una persona trabajadora, comprometida y colaborativa, siempre dispuesta a apoyar a mi equipo y contribuir al cumplimiento de los objetivos. Cuento con conocimientos en desarrollo frontend y backend para aplicaciones web y móviles, utilizando tecnologías como HTML, CSS, JavaScript, Python, C++, Java, Spring Boot, Vue.js, Angular, Kotlin y Flutter, además de nociones de C#. Busco aplicar estas habilidades para aportar valor al proyecto y contribuir activamente a lograr un resultado final sólido y exitoso. |
+| Ivo Marcelo Machado Bracamonte|U20231C368|<img src="assets/img/team/ivo-machado.png" alt="Ivo Marcelo Machado Bracamonte" width="140">|Mi nombre es Ivo Machado, tengo 19 años y soy estudiante del sexto ciclo de Ingeniería de Software en la UPC. Me caracterizo por mi mentalidad resiliente, ya que no me rindo con facilidad y no le tengo miedo al error. Tengo empatía con los demás, disfruto resolver problemas y busco mejorar constantemente en lo que hago. Poseo conocimientos en lenguajes de programación como C++, Java y Python, así como en HTML, CSS y JavaScript. Además, domino el inglés y tengo conocimientos de portugués. |
+| Juan Sung Jau Wang Chen|U202318609|<img src="assets/img/team/juan.png" alt="Juan Sung Jau Wang Chen " width="140">|Soy Juan Wang, estudiante de Ingeniería de Software en la UPC. Me considero alguien amigable y sociable, puedo adaptarme sin problemas a cualquier entorno, tengo experiencia en organización de equipos y conocimientos de C++, python, html, css, javascript y recientemente he adquirido experiencia creando aplicaciones web siguiendo DDD con frameworks frontend como Vue.js y Angular y backend con lenguajes como Java y C#. |
+| Jorge Manuel Retuerto Rodriguez|U202318612|<img src="assets/img/team/foto-jorge.jpeg" alt="Jorge Manuel Retuerto Rodriguez" width="140">|Mi nombre es Jorge Manuel Retuerto Rodríguez, tengo 21 años y estoy cursando el 7to ciclo de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas. Mi conocimiento y habilidades son enfocadas al desarrollo Back End con tecnologias de alta competencia como C# y Java. Me haré responsable de la comunicación del grupo, planificación y desarrollo junto a mi equipo. |
 
 <br> 
 
@@ -699,22 +536,22 @@ Cómo funciona TaskRabbit:
 
 La siguiente matriz compara el posicionamiento de ElectroLink con los principales referentes identificados.
 
-| Competitive Analysis Landscape |  |  |  |  |  |
-| ----- | :---- | :---- | :---- | :---- | :---- |
-| ¿Por qué llevar a cabo este análisis |  | Porque  necesitamos identificar fortalezas, debilidades y diferenciadores clave frente a plataformas similares para definir la estrategia competitiva de ElectroLink. |  |  |  |
-|  |  |  Necesitamos Adaptarnos a las tendencias del mercado |  |  |  |
-|   |   | ElectroLink | Thumbtack | Handy | TaskRabbit |
-| Perfil | Overview |  Plataforma especializada en instalaciones y mantenimiento eléctrico legal y seguro. Conecta a clientes con proveedores certificados, ofreciendo asesoría técnica, prevención de riesgos y seguimiento en tiempo real.  |  Marketplace general de servicios donde los usuarios pueden encontrar profesionales para tareas como reparaciones |  Plataforma centrada en tareas del hogar como limpieza, montaje de muebles y algunas reparaciones menores |  Conecta personas con taskers para tareas del hogar como mudanzas, reparaciones menores, compras y más. |
-|  | Ventaja competitiva ¿Qué valor ofrece a los clientes? | Instalaciones y mantenimiento eléctrico general con proveedores certificados. Servicio legal, seguro y con asesoría técnica. | Ofrece una amplia variedad de servicios, pero sin enfoque especializado. | Servicios de hogar bajo demanda. Asignación automática. | Contratación rápida para tareas específicas, con perfiles seleccionables. |
-| Perfil de Marketing | Mercado objetivo | Hogares, oficinas, escuelas y PYMES urbanas que requieren instalaciones o mantenimiento eléctrico confiable. |  Clientes generales que necesitan servicios variados (hogar, eventos, clases, etc.). |  Personas que requieren limpieza, montaje o reparaciones domésticas. |  Hogares que requieren tareas prácticas como mudanza, limpieza, montaje, etc. |
-|  | Estrategias de marketing |  Alianzas con proveedores certificados, educación sobre mantenimiento eléctrico. |  Publicidad digital, visibilidad en buscadores, reviews de usuarios. |  Integración con IKEA, marketing por conveniencia y rapidez. |  Visibilidad en buscadores con una app amigable y con integración con IKEA |
-| Perfil de productos | Productos & Servicios | Instalación de componentes, mantenimiento general, diagnósticos técnicos y asesoría normativa. |  Servicios generales (fotografía, plomería, eventos, clases, etc.). |  Limpieza, fontanería, montaje, electricidad básica, mudanza. |  Montaje de muebles, limpieza, ayuda con tareas, mudanza. |
-|  | Precios y Costos |  Costos por servicio y suscripción mensual para monitoreo/prevención. | Los profesionales establecen precios. Thumbtack cobra parte de la comisión |  Precio fijo por servicio. Handy toma parte de la comisión. |  Costo por hora según la tarea deseada. Taskrabbit cobra una comisión al profesional. |
-|  | Canales de distribución (Web y/o Móvil) |  Plataforma web \+ app móvil (foco en experiencia técnica y educativa) |  Web \+ app móvil. |  Web \+ app móvil. |  Web \+ app móvil. |
-| Análisis SWOT | Fortalezas | Especialización en electricidad, asesoría legal, prevención de riesgos y red de técnicos certificados. |  Variedad de servicios, alta visibilidad, gran base de usuarios. |  Rapidez de reserva por sus procesos automatizados. |  Facilidad para elegir trabajadores, buena reputación por las tareas simples. |
-|  | Debilidades | Somos nuevos en el mercado y tenemos una dependencia de proveedores certificados: |  No tiene enfoque especializado, experiencia muy generalista. Puede ser complicado encontrar personal especializado. | Tiene poca personalización al ser todo generalmente automático |  Algunos trabajadores no están certificados. Esto puede variar la calidad de los servicios. |
-|  | Oportunidades |  Alianzas con aseguradoras, certificaciones oficiales, posible expansión a smart energy, estos servicios están poco atendidos. |  Ampliar a servicios técnicos más especializados. |  Mejorar procesos de selección de profesionales a través de una expansión hacia servicios técnicos especializados. |  TaskRabbit podría asociarse con marcas de smart home (como Google Nest, Philips Hue, etc.) para ofrecer instalación y soporte técnico |
-|  | Amenazas |  Falta de confianza inicial. Si no se mantiene un buen control o evaluación a los proveedores eléctricos puede afectar la experiencia del cliente. |  Tiene una gran saturación del mercado y competencia entre profesionales. |  Problemas con calidad inconsistente del servicio dado que los usuarios no eligen al profesional |  Cada vez más personas contratan técnicos y ayudantes directamente por redes como Facebook Marketplace. Lo que hace más difícil estar en el mercado. |
+| Competitive Analysis Landscape||||||
+| -----|:----|:----|:----|:----|:---- |
+| ¿Por qué llevar a cabo este análisis|| Porque necesitamos identificar fortalezas, debilidades y diferenciadores clave frente a plataformas similares para definir la estrategia competitiva de ElectroLink.||||
+||| Necesitamos Adaptarnos a las tendencias del mercado||||
+||| ElectroLink|Thumbtack|Handy|TaskRabbit |
+| Perfil|Overview|Plataforma especializada en instalaciones y mantenimiento eléctrico legal y seguro. Conecta a clientes con proveedores certificados, ofreciendo asesoría técnica, prevención de riesgos y seguimiento en tiempo real.|Marketplace general de servicios donde los usuarios pueden encontrar profesionales para tareas como reparaciones|Plataforma centrada en tareas del hogar como limpieza, montaje de muebles y algunas reparaciones menores|Conecta personas con taskers para tareas del hogar como mudanzas, reparaciones menores, compras y más. |
+||Ventaja competitiva ¿Qué valor ofrece a los clientes?|Instalaciones y mantenimiento eléctrico general con proveedores certificados. Servicio legal, seguro y con asesoría técnica.|Ofrece una amplia variedad de servicios, pero sin enfoque especializado.|Servicios de hogar bajo demanda. Asignación automática.|Contratación rápida para tareas específicas, con perfiles seleccionables. |
+| Perfil de Marketing|Mercado objetivo|Hogares, oficinas, escuelas y PYMES urbanas que requieren instalaciones o mantenimiento eléctrico confiable.|Clientes generales que necesitan servicios variados (hogar, eventos, clases, etc.).|Personas que requieren limpieza, montaje o reparaciones domésticas.|Hogares que requieren tareas prácticas como mudanza, limpieza, montaje, etc. |
+||Estrategias de marketing|Alianzas con proveedores certificados, educación sobre mantenimiento eléctrico.|Publicidad digital, visibilidad en buscadores, reviews de usuarios.|Integración con IKEA, marketing por conveniencia y rapidez.|Visibilidad en buscadores con una app amigable y con integración con IKEA |
+| Perfil de productos|Productos & Servicios|Instalación de componentes, mantenimiento general, diagnósticos técnicos y asesoría normativa.|Servicios generales (fotografía, plomería, eventos, clases, etc.).|Limpieza, fontanería, montaje, electricidad básica, mudanza.|Montaje de muebles, limpieza, ayuda con tareas, mudanza. |
+||Precios y Costos|Costos por servicio y suscripción mensual para monitoreo/prevención.|Los profesionales establecen precios. Thumbtack cobra parte de la comisión|Precio fijo por servicio. Handy toma parte de la comisión.|Costo por hora según la tarea deseada. Taskrabbit cobra una comisión al profesional. |
+||Canales de distribución (Web y/o Móvil)|Plataforma web \+ app móvil (foco en experiencia técnica y educativa)|Web \+ app móvil.|Web \+ app móvil.|Web \+ app móvil. |
+| Análisis SWOT|Fortalezas|Especialización en electricidad, asesoría legal, prevención de riesgos y red de técnicos certificados.|Variedad de servicios, alta visibilidad, gran base de usuarios.|Rapidez de reserva por sus procesos automatizados.|Facilidad para elegir trabajadores, buena reputación por las tareas simples. |
+||Debilidades|Somos nuevos en el mercado y tenemos una dependencia de proveedores certificados:|No tiene enfoque especializado, experiencia muy generalista. Puede ser complicado encontrar personal especializado.|Tiene poca personalización al ser todo generalmente automático|Algunos trabajadores no están certificados. Esto puede variar la calidad de los servicios. |
+||Oportunidades|Alianzas con aseguradoras, certificaciones oficiales, posible expansión a smart energy, estos servicios están poco atendidos.|Ampliar a servicios técnicos más especializados.|Mejorar procesos de selección de profesionales a través de una expansión hacia servicios técnicos especializados.|TaskRabbit podría asociarse con marcas de smart home (como Google Nest, Philips Hue, etc.) para ofrecer instalación y soporte técnico |
+||Amenazas|Falta de confianza inicial. Si no se mantiene un buen control o evaluación a los proveedores eléctricos puede afectar la experiencia del cliente.|Tiene una gran saturación del mercado y competencia entre profesionales.|Problemas con calidad inconsistente del servicio dado que los usuarios no eligen al profesional|Cada vez más personas contratan técnicos y ayudantes directamente por redes como Facebook Marketplace. Lo que hace más difícil estar en el mercado. |
 
 ### 2.1.2. Estrategias y tácticas frente a competidores
 
@@ -950,37 +787,37 @@ La matriz organiza las actividades de los User Personas de **ElectroLink** segú
 
 ### Olivia Pérez – Propietaria de hogar urbano
 
-| Actividades                                          | Frecuencia     | Importancia |
+| Actividades|Frecuencia|Importancia |
 |------------------------------------------------------|----------------|-------------|
-| Buscar electricistas certificados                    | Frecuentemente | Alta        |
-| Agendar mantenimientos preventivos para el hogar     | Ocasionalmente | Alta        |
-| Comparar calificaciones de proveedores               | Frecuentemente | Media       |
-| Buscar soluciones que ahorren energía en el hogar    | Ocasionalmente | Media       |
-| Pedir recomendaciones a vecinos o conocidos          | Rara vez       | Media       |
+| Buscar electricistas certificados|Frecuentemente|Alta |
+| Agendar mantenimientos preventivos para el hogar|Ocasionalmente|Alta |
+| Comparar calificaciones de proveedores|Frecuentemente|Media |
+| Buscar soluciones que ahorren energía en el hogar|Ocasionalmente|Media |
+| Pedir recomendaciones a vecinos o conocidos|Rara vez|Media |
 
 ---
 
 ### Eduardo Gonzales – Dueño de PYME / Oficina
 
-| Actividades                                          | Frecuencia     | Importancia |
+| Actividades|Frecuencia|Importancia |
 |------------------------------------------------------|----------------|-------------|
-| Buscar formas de reducir costos energéticos          | Frecuentemente | Alta        |
-| Contratar servicios de mantenimiento eléctrico        | Ocasionalmente | Alta        |
-| Llevar registro del historial de mantenimiento        | Ocasionalmente | Media       |
-| Buscar proveedores o técnicos de confianza            | Ocasionalmente | Alta        |
-| Usar herramientas digitales para gestionar instalaciones | A veces     | Media       |
+| Buscar formas de reducir costos energéticos|Frecuentemente|Alta |
+| Contratar servicios de mantenimiento eléctrico|Ocasionalmente|Alta |
+| Llevar registro del historial de mantenimiento|Ocasionalmente|Media |
+| Buscar proveedores o técnicos de confianza|Ocasionalmente|Alta |
+| Usar herramientas digitales para gestionar instalaciones|A veces|Media |
 
 ---
 
 ### Alejandro López – Proveedor de servicios eléctricos certificados
 
-| Actividades                                          | Frecuencia     | Importancia |
+| Actividades|Frecuencia|Importancia |
 |------------------------------------------------------|----------------|-------------|
-| Buscar nuevos clientes o trabajos                    | Frecuentemente | Alta        |
-| Actualizar su disponibilidad de servicios en plataformas | Ocasionalmente | Media    |
-| Gestionar pedidos y comunicación con clientes        | Frecuentemente | Alta        |
-| Pedir reseñas o testimonios a sus clientes           | Rara vez       | Media       |
-| Mantenerse al día con normativas eléctricas          | Ocasionalmente | Alta        |
+| Buscar nuevos clientes o trabajos|Frecuentemente|Alta |
+| Actualizar su disponibilidad de servicios en plataformas|Ocasionalmente|Media |
+| Gestionar pedidos y comunicación con clientes|Frecuentemente|Alta |
+| Pedir reseñas o testimonios a sus clientes|Rara vez|Media |
+| Mantenerse al día con normativas eléctricas|Ocasionalmente|Alta |
 
 <hr>
 
@@ -1279,3903 +1116,920 @@ En esta sección se organizan las épicas y las historias de usuario, cada una a
 
 # Epics
 
-<table border="1">
-<tr>
-    <th>EpicId</th>
-    <th>Título</th>
-    <th>Descripción</th>
-  </tr>
-  <tr>
-    <td>EP-01</td>
-    <td>Gestión de Acceso de Usuarios</td>
-    <td>Como usuario, quiero un sistema completo de acceso para registrarme, autenticarme y gestionar mis credenciales de manera segura según mi perfil específico.</td>
-  </tr>
-  <tr>
-    <td>EP-02</td>
-    <td>Experiencia de Usuario en Procesos de Autenticación</td>
-    <td>Como usuario, quiero tener una experiencia clara y asistida durante los procesos de registro y autenticación para completarlos con éxito y sin frustraciones.</td>
-  </tr>
-  <tr>
-    <td>EP-03</td>
-    <td>Personalización y Seguridad de la Cuenta</td>
-    <td>Como usuario, quiero tener control sobre la seguridad y la configuración de mi cuenta para proteger mi información y adaptarla a mis necesidades específicas.</td>
-  </tr>
-  <tr>
-    <td>EP-04</td>
-    <td>Contratación y Seguimiento de Servicios Eléctricos</td>
-    <td>Como propietario o PYME, quiero contratar servicios paso a paso y darles seguimiento, para resolver mis problemas eléctricos de manera estructurada y segura.</td>
-  </tr>
-  <tr>
-    <td>EP-05</td>
-    <td>Programación y Gestión de Servicios Preventivos</td>
-    <td>Como propietario o PYME, quiero programar mantenimientos preventivos y revisar mi historial de servicios, para garantizar un sistema eléctrico seguro y funcional.</td>
-  </tr>
-  <tr>
-    <td>EP-06</td>
-    <td>Gestión Operativa de los Proveedores</td>
-    <td>Como proveedor, quiero administrar mi agenda, servicios y pagos, para tener control sobre mis operaciones y oportunidades de negocio.</td>
-  </tr>
-  <tr>
-    <td>EP-07</td>
-    <td>Funcionalidades de Confianza y Transparencia en el Ecosistema</td>
-    <td>Como usuario, quiero interactuar con un entorno confiable, transparente y claro, para sentirme seguro al contratar servicios, comparar opciones y tomar decisiones informadas.</td>
-  </tr>
-  <tr>
-    <td>EP-08</td>
-    <td>Navegación en la Landing Page</td>
-    <td>Como visitante, quiero navegar en una Landing page que me brinde información necesaria para tomar una decisión informada.</td>
-  </tr>
-  <tr>
-    <td>EP-09</td>
-    <td>Gestión de Suscripciones y Pagos (Proveedores)</td>
-    <td>Como proveedor, quiero gestionar mis planes de suscripción, procesar pagos de forma segura y acceder a mi historial de facturación, para mantener mi cuenta activa y funcional.</td>
-  </tr>
-  <tr>
-    <td>EP-10</td>
-    <td>Gestión de Activos y Recursos</td>
-    <td>Como usuario (propietario o proveedor), quiero registrar y gestionar mis activos relevantes (propiedades, inventario de componentes) para facilitar la operativa del sistema.</td>
-  </tr>
-  <tr>
-    <td>EP-11</td>
-    <td>Gestión de Servicios Ofrecidos</td>
-    <td>Como técnico, quiero gestionar mi catálogo de servicios ofrecidos, para mantenerlo actualizado y mostrar claramente a los clientes mi oferta y especialidades.</td>
-  </tr>
-  <tr>
-    <td>EP-12</td>
-    <td>Gestión de Propiedades</td>
-    <td>Como desarrollador, quiero implementar endpoints para registrar, consultar y administrar propiedades de los propietarios, para permitir la selección de ubicación durante la solicitud.</td>
-  </tr>
-  <tr>
-    <td>EP-13</td>
-    <td>Gestión de Componentes Técnicos</td>
-    <td>Como desarrollador, quiero crear endpoints CRUD para administrar el inventario de componentes eléctricos de los técnicos, para garantizar el stock durante la asignación de servicios.</td>
-  </tr>
-  <tr>
-    <td>EP-14</td>
-    <td>Asistente de Solicitud de Servicio</td>
-    <td>Como desarrollador, quiero implementar la lógica escalonada del flujo de solicitud del propietario, para validar planes, verificar límites y facilitar la selección guiada.</td>
-  </tr>
-  <tr>
-    <td>EP-15</td>
-    <td>Evaluación de Servicios Completados</td>
-    <td>Como desarrollador, quiero permitir que los usuarios dejen evaluaciones tras completar un servicio, para alimentar las métricas del sistema y mejorar la calidad del servicio.</td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-01</td>
-    <td>visitante de la landing page</td>
-    <td>Media</td>
-    <td>EP-08</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Visualización de Características y Beneficios</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>visitante de la landing page</b>, quiero <b>ver claramente las características y beneficios de la plataforma</b>, para así <b>entender cómo puede ayudarme y decidir si registrarme</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Visualización de beneficios para usuarios</b><br>
-          Dado que un visitante se encuentra explorando la plataforma informativa<br>
-          Cuando revisa la sección de propuestas de valor<br>
-          Entonces debe identificar claramente los beneficios específicos para Propietarios y Técnicos<br>
-          Y cada beneficio debe tener una descripción breve y clara.
-        </li>
-        <li><b>Escenario #2: Visualización de características principales</b><br>
-          Dado que un visitante se encuentra en la plataforma informativa<br>
-          Cuando explora la sección de características<br>
-          Entonces debe ver las funcionalidades destacadas de la plataforma<br>
-          Y cada característica debe tener un título descriptivo y una explicación concisa de su funcionamiento.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-02</td>
-    <td>visitante indeciso sobre la plataforma</td>
-    <td>Media</td>
-    <td>EP-08</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Visualización de Testimonios</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>visitante indeciso sobre la plataforma</b>, quiero <b>ver testimonios de usuarios reales</b>, para así <b>aumentar mi confianza en el servicio antes de registrarse</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Visualización de testimonios diversos</b><br>
-          Dado que el visitante explora la plataforma informativa<br>
-          Cuando accede a la sección de testimonios<br>
-          Entonces debe ver al menos 3 testimonios diferentes<br>
-          Y cada testimonio debe mostrar: Nombre de usuario, tipo de usuario (Propietario/Técnico), calificación y comentario<br>
-          Y las calificaciones deben ser visualmente claras.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-03</td>
-    <td>visitante que accede desde diferentes dispositivos</td>
-    <td>Media</td>
-    <td>EP-08</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Adaptabilidad a Diferentes Dispositivos</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>visitante que accede desde diferentes dispositivos</b>, quiero <b>que la landing page se adapte correctamente a mi pantalla</b>, para así <b>tener una experiencia óptima independientemente del dispositivo que use</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Experiencia en dispositivo móvil</b><br>
-          Dado que un visitante accede a la plataforma informativa desde un dispositivo móvil<br>
-          Cuando la información es presentada<br>
-          Entonces todos los elementos se reorganizan para adaptarse a una pantalla vertical<br>
-          Y no requiere desplazamiento horizontal<br>
-          Y todos los textos son legibles sin necesidad de ampliar la vista.
-        </li>
-        <li><b>Escenario #2: Experiencia en tableta o escritorio</b><br>
-          Dado que un visitante accede a la plataforma informativa desde una tableta o un ordenador<br>
-          Cuando la información es presentada<br>
-          Entonces el diseño aprovecha el espacio horizontal adicional<br>
-          Y mantiene una experiencia de navegación fluida y atractiva.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-04</td>
-    <td>visitante de la página</td>
-    <td>Media</td>
-    <td>EP-08</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Visualización de una Sección Principal</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>visitante de la página</b>, quiero <b>ver una sección principal atractiva que me presente un breve resumen de la idea del producto</b>, para así <b>entender rápidamente de qué se trata el servicio</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Presentación del propósito de la plataforma</b><br>
-          Dado que un visitante accede a la plataforma informativa<br>
-          Cuando la carga inicial se completa<br>
-          Entonces se muestra una sección principal con un título que explica el propósito del sistema<br>
-          Y se incluye un subtítulo que resume el valor principal del servicio<br>
-          Y se presenta una llamada a la acción principal para invitar al registro.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-05</td>
-    <td>visitante</td>
-    <td>Alta</td>
-    <td>EP-08</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Navegación sin errores</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>visitante</b>, quiero <b>navegar por la página web sin encontrar errores</b>, para así <b>tener una experiencia fluida que me anime a registrarme</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Carga completa de la plataforma</b><br>
-          Dado que un visitante accede a la plataforma informativa<br>
-          Cuando la carga de la página se completa<br>
-          Entonces todos los elementos visuales e informativos se muestran correctamente<br>
-          Y no existen enlaces que dirijan a destinos incorrectos o inexistentes.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-06</td>
-    <td>usuario</td>
-    <td>Baja</td>
-    <td>EP-08</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Navegación mediante Encabezado</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>usuario</b>, quiero un <b>menú de navegación claro en el encabezado</b>, para así <b>acceder fácilmente a las diferentes secciones de la página</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Acceso a secciones desde el encabezado</b><br>
-          Dado que que un visitante explora la plataforma informativa<br>
-          Cuando utiliza las opciones de navegación en el encabezado<br>
-          Entonces puede desplazarse a las diferentes secciones informativas<br>
-          Y el encabezado permanece accesible durante el desplazamiento.
-        </li>
-        <li><b>Escenario #2: Navegación en dispositivos de pantalla pequeña</b><br>
-          Dado que que un visitante accede desde un dispositivo móvil<br>
-          Cuando interactúa con la opción de menú principal<br>
-          Entonces se despliegan las opciones de navegación a las distintas secciones.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-07</td>
-    <td>visitante</td>
-    <td>Baja</td>
-    <td>EP-08</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Visualización del Pie de página</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>visitante</b>, quiero <b>ver un pie de página organizado con accesos directos e información de contacto</b>, para así <b>encontrar información adicional rápidamente</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Contenido completo del pie de página</b><br>
-          Dado que que un visitante se desplaza hasta el final de la plataforma informativa<br>
-          Cuando llega al pie de página<br>
-          Entonces debe ver una sección con enlaces a Términos y Condiciones y Política de Privacidad<br>
-          Y debe encontrar información de contacto<br>
-          Y enlaces a las redes sociales de la empresa.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-08</td>
-    <td>potencial cliente</td>
-    <td>Media</td>
-    <td>EP-08</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Ver Información del Startup</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>potencial cliente</b>, quiero <b>conocer información sobre la empresa desarrolladora</b>, para así <b>evaluar su credibilidad y confiabilidad</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Acceso a información corporativa</b><br>
-          Dado que que un visitante navega por la plataforma informativa<br>
-          Cuando se desplaza a la sección sobre la empresa<br>
-          Entonces debe encontrar información clara sobre la startup y el equipo fundador<br>
-          Y la información debe transmitir profesionalidad y confianza.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-09</td>
-    <td>visitante interesado</td>
-    <td>Media</td>
-    <td>EP-08</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Conocer la Misión de la Startup</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>visitante interesado</b>, quiero <b>conocer la misión de la empresa</b>, para así <b>entender sus valores y propósito</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Visibilidad de la declaración de misión</b><br>
-          Dado que que un visitante navega por la sección sobre la empresa<br>
-          Cuando busca información sobre los propósitos de la empresa<br>
-          Entonces debe encontrar claramente destacada la declaración de misión<br>
-          Y esta debe estar redactada de forma concisa y comprensible.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-10</td>
-    <td>visitante interesado</td>
-    <td>Media</td>
-    <td>EP-08</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Conocer la Visión de la Startup</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>visitante interesado</b>, quiero <b>conocer la visión de la empresa</b>, para así <b>entender sus objetivos a largo plazo y su proyección de futuro</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Visibilidad de la declaración de visión</b><br>
-          Dado que que un visitante navega por la sección sobre la empresa<br>
-          Cuando busca información sobre las metas futuras de la empresa<br>
-          Entonces debe encontrar claramente destacada la declaración de visión<br>
-          Y esta debe estar redactada de forma inspiradora y orientada al futuro.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-11</td>
-    <td>visitante interesado</td>
-    <td>Media</td>
-    <td>EP-08</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Conocer más a fondo los servicios que ofrecen</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>visitante interesado</b>, quiero <b>conocer de manera más específica los servicios que ofrecen por medio de capturas de pantallas</b>, para así <b>comprender su solución y decidir si optar por ella</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Visualización de la solución en acción</b><br>
-          Dado que que un visitante se encuentra en la sección de características o servicios<br>
-          Cuando explora cómo funciona la plataforma<br>
-          Entonces visualiza representaciones gráficas o capturas de pantalla de la aplicación<br>
-          Y estas imágenes ilustran las funcionalidades clave del sistema.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-12</td>
-    <td>visitante interesado</td>
-    <td>Media</td>
-    <td>EP-08</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Ver planes de suscripción disponibles</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>visitante interesado</b>, quiero <b>ver una sección clara que me presente los planes de suscripción disponibles, separados por "Planes para Técnicos" y "Planes para Propietarios"</b>, para así <b>comparar fácilmente sus características y precios</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Comparación de planes para Propietarios</b><br>
-          Dado que que un visitante está interesado en los planes para Propietarios<br>
-          Cuando accede a la sección de planes<br>
-          Entonces visualiza una comparativa entre el plan Básico y el plan Premium<br>
-          Y puede identificar claramente los límites y beneficios de cada uno.
-        </li>
-        <li><b>Escenario #2: Visualización de planes para Técnicos</b><br>
-          Dado que que un visitante está interesado en los planes para Técnicos<br>
-          Cuando accede a la sección de planes<br>
-          Entonces visualiza la oferta de planes de suscripción para su rol<br>
-          Y comprende los beneficios asociados a cada nivel.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-13</td>
-    <td>dueño de hogar</td>
-    <td>Media</td>
-    <td>EP-01</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Registro de cuentas como Dueño de Hogar</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>dueño de hogar</b>, quiero <b>registrarme para tener una cuenta en la aplicación</b>, para así <b>gestionar los componentes eléctricos de mi vivienda</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Selección de rol de usuario</b><br>
-          Dado que que una persona no registrada accede a la funcionalidad de registro<br>
-          Cuando selecciona el rol "Dueño de Hogar"<br>
-          Entonces el sistema le presenta los campos requeridos para ese rol.
-        </li>
-        <li><b>Escenario #2: Registro exitoso con datos válidos</b><br>
-          Dado que que un futuro dueño de hogar ha completado todos los campos obligatorios con información válida<br>
-          Cuando solicita el registro de su cuenta<br>
-          Entonces el sistema crea una cuenta de usuario con el rol "Propietario"<br>
-          Y le informa que se ha enviado una comunicación para verificar su cuenta.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-14</td>
-    <td>dueño o representante de empresa</td>
-    <td>Media</td>
-    <td>EP-01</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Registro de cuentas como Dueño de Empresa</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>dueño o representante de empresa</b>, quiero <b>registrarme para tener una cuenta en la aplicación</b>, para así <b>gestionar los componentes eléctricos de mis instalaciones comerciales</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Selección de rol de usuario</b><br>
-          Dado que que una persona no registrada accede a la funcionalidad de registro<br>
-          Cuando selecciona el rol "Dueño de Empresa"<br>
-          Entonces el sistema le presenta los campos requeridos para ese rol, incluyendo el nombre de la empresa.
-        </li>
-        <li><b>Escenario #2: Registro exitoso con datos válidos</b><br>
-          Dado que que un futuro dueño de empresa ha completado todos los campos obligatorios con información válida<br>
-          Cuando solicita el registro de su cuenta<br>
-          Entonces el sistema crea una cuenta de usuario con el rol "Propietario" de tipo PYME<br>
-          Y le informa que se ha enviado una comunicación para verificar su cuenta.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-15</td>
-    <td>Técnico de componentes eléctricos y/o servicios</td>
-    <td>Media</td>
-    <td>EP-01</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Registro de cuentas para Técnicos</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>Técnico de componentes eléctricos y/o servicios</b>, quiero <b>registrarme para tener una cuenta en la aplicación</b>, para así <b>ofrecer mis productos y servicios a los usuarios</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Selección de rol de usuario</b><br>
-          Dado que que una persona no registrada accede a la funcionalidad de registro<br>
-          Cuando selecciona el rol "Técnico"<br>
-          Entonces el sistema le presenta los campos requeridos para el perfil profesional.
-        </li>
-        <li><b>Escenario #2: Registro exitoso con datos válidos</b><br>
-          Dado que que un futuro técnico ha completado todos los campos obligatorios con información válida<br>
-          Cuando solicita el registro de su cuenta<br>
-          Entonces el sistema crea una cuenta de usuario con el rol "Técnico"<br>
-          Y le informa que se ha enviado una comunicación para verificar su cuenta.
-        </li>
-      </ul>
-    </td>
-  </tr>
-<tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-16</td>
-    <td>usuario</td>
-    <td>Baja</td>
-    <td>EP-01</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Verificación de cuenta por correo electrónico</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>usuario</b>, quiero <b>verificar mi cuenta a través de un enlace enviado por correo electrónico</b>, para así <b>confirmar mi identidad</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Envío de comunicación de verificación</b><br>
-          Dado que que un usuario se ha registrado exitosamente<br>
-          Cuando el proceso de registro finaliza<br>
-          Entonces el sistema envía una comunicación electrónica a la dirección proporcionada<br>
-          Y la comunicación contiene una instrucción y un medio único para verificar la cuenta.
-        </li>
-        <li><b>Escenario #2: Verificación exitosa de cuenta</b><br>
-          Dado que que un usuario ha recibido la comunicación de verificación<br>
-          Cuando utiliza el medio de verificación proporcionado<br>
-          Entonces su cuenta es marcada como verificada en el sistema<br>
-          Y se le notifica que la verificación fue exitosa.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-17</td>
-    <td>usuario registrado</td>
-    <td>Baja</td>
-    <td>EP-01</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Inicio de sesión de usuarios</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>usuario registrado</b>, quiero <b>iniciar sesión en la aplicación con mis credenciales</b>, para así <b>acceder a mi cuenta y utilizar las funcionalidades de la plataforma</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Inicio de sesión exitoso con credenciales válidas</b><br>
-          Dado que que un usuario registrado y verificado se encuentra en la funcionalidad de acceso<br>
-          Cuando ingresa sus credenciales correctas y solicita el acceso<br>
-          Entonces el sistema valida las credenciales<br>
-          Y le concede acceso a su panel personalizado según su rol.
-        </li>
-        <li><b>Escenario #2: Intento de inicio de sesión con credenciales inválidas</b><br>
-          Dado que que un usuario se encuentra en la funcionalidad de acceso<br>
-          Cuando ingresa un correo electrónico y/o contraseña incorrectos<br>
-          Entonces el sistema le niega el acceso<br>
-          Y le informa que las credenciales son inválidas.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-18</td>
-    <td>usuario</td>
-    <td>Baja</td>
-    <td>EP-02</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Validación de datos de registro</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>usuario</b>, quiero <b>recibir retroalimentación inmediata sobre la validez de los datos que ingresó durante el registro</b>, para así <b>corregir errores rápidamente</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Validación de formato de correo electrónico</b><br>
-          Dado que que un usuario está completando el formulario de registro<br>
-          Cuando ingresa un texto en el campo de correo electrónico que no tiene un formato válido<br>
-          Entonces el sistema le informa que el formato del correo no es válido.
-        </li>
-        <li><b>Escenario #2: Validación de correo electrónico ya registrado</b><br>
-          Dado que que un usuario está en el formulario de registro<br>
-          Cuando ingresa un correo electrónico que ya está registrado en el sistema<br>
-          Entonces el sistema le informa que la dirección de correo ya está en uso.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-19</td>
-    <td>usuario</td>
-    <td>Baja</td>
-    <td>EP-02</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Mensajes de éxito retroalimentación de registro</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>usuario</b>, quiero <b>recibir mensajes claros y accesibles al completar el registro sobre éxito</b>, para así <b>entender fácilmente el resultado de mis acciones</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Mensaje de éxito al completar el registro</b><br>
-          Dado que que el usuario ha completado correctamente el proceso de registro<br>
-          Cuando el sistema procesa la solicitud con éxito<br>
-          Entonces el sistema muestra un mensaje de confirmación<br>
-          Y informa sobre el siguiente paso (verificación de correo).
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-20</td>
-    <td>usuario</td>
-    <td>Baja</td>
-    <td>EP-02</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Mensajes de error retroalimentación de registro</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>usuario</b>, quiero <b>recibir mensajes claros y accesibles al completar el registro sobre cualquier error a la hora de completar el formulario</b>, para así <b>entender fácilmente el resultado de mis acciones y saber cómo proceder</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Mensaje de error por problemas del sistema</b><br>
-          Dado que que el usuario ha solicitado completar su registro<br>
-          Cuando ocurre un error del sistema durante el procesamiento<br>
-          Entonces el sistema muestra un mensaje de error genérico<br>
-          Y informa que puede intentarlo de nuevo<br>
-          Y los datos ingresados se conservan para facilitar un nuevo intento.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-21</td>
-    <td>usuario registrado</td>
-    <td>Baja</td>
-    <td>EP-03</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Recuperación de Contraseña</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>usuario registrado</b>, quiero <b>recuperar mi contraseña en caso de olvidarla</b>, para así <b>volver a acceder a mi cuenta de manera segura</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Solicitud de recuperación con correo válido</b><br>
-          Dado que que un usuario se encuentra en la página de recuperación de contraseña<br>
-          Cuando ingresa el correo electrónico asociado a su cuenta<br>
-          Entonces el sistema envía un correo con instrucciones y un enlace único de restablecimiento<br>
-          Y muestra un mensaje de confirmación indicando que revise su correo.
-        </li>
-        <li><b>Escenario #2: Finalización exitosa del restablecimiento</b><br>
-          Dado que que un usuario ha seguido el enlace de restablecimiento<br>
-          Cuando ingresa y confirma una nueva contraseña que cumple los requisitos de seguridad<br>
-          Entonces la contraseña es actualizada en el sistema<br>
-          Y recibe un mensaje de confirmación del cambio exitoso.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-22</td>
-    <td>usuario autenticado</td>
-    <td>Baja</td>
-    <td>EP-03</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Cierre de Sesión</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>usuario autenticado</b>, quiero <b>cerrar mi sesión de forma segura</b>, para así <b>proteger mi cuenta cuando termine de usar la aplicación</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Cierre de sesión voluntario</b><br>
-          Dado que que un usuario está autenticado en la aplicación<br>
-          Cuando selecciona la opción de cierre de sesión<br>
-          Entonces su sesión es terminada de forma segura<br>
-          Y es redirigido a una pantalla pública (inicio de sesión o landing page).
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-23</td>
-    <td>propietario registrado</td>
-    <td>Baja</td>
-    <td>EP-03</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Visualización de Perfil de Propietario</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>propietario registrado</b>, quiero <b>visualizar mi perfil</b>, para así <b>revisar mi información personal y preferencias almacenadas en el sistema</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Acceso al perfil personal</b><br>
-          Dado que que un Propietario está autenticado en el sistema<br>
-          Cuando solicita visualizar su perfil<br>
-          Entonces se le presenta su información personal registrada, como nombre, correo y teléfono<br>
-          Y visualiza sus preferencias de notificación configuradas.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-24</td>
-    <td>propietario registrado</td>
-    <td>Baja</td>
-    <td>EP-03</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Edición de Perfil de Propietario</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>propietario registrado</b>, quiero <b>editar mi información personal y preferencias</b>, para así <b>mantener mi perfil actualizado y tener más control sobre este</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Edición exitosa de información personal</b><br>
-          Dado que que un Propietario está en la funcionalidad de edición de perfil<br>
-          Cuando modifica su información personal (ej. teléfono) y guarda los cambios<br>
-          Entonces sus cambios se almacenan en el sistema<br>
-          Y observa un mensaje de confirmación.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-25</td>
-    <td>Técnico registrado</td>
-    <td>Baja</td>
-    <td>EP-03</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Visualización de Perfil de Técnico</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>Técnico registrado</b>, quiero <b>visualizar mi perfil profesional</b>, para así <b>revisar cómo se presenta mi información y servicios a los clientes potenciales</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Acceso al perfil profesional</b><br>
-          Dado que que un Técnico está autenticado en el sistema<br>
-          Cuando solicita visualizar su perfil<br>
-          Entonces se le presenta su información profesional tal como la verían los clientes<br>
-          Y puede revisar su descripción, certificaciones, portafolio y zonas de cobertura.
-        </li>
-      </ul>
-    </td>
-  </tr>
-<tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-26</td>
-    <td>Técnico registrado</td>
-    <td>Baja</td>
-    <td>EP-03</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Edición de Perfil de Técnico</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>Técnico registrado</b>, quiero <b>editar mi información profesional, certificaciones y servicios ofrecidos</b>, para así <b>mantener mi perfil actualizado y atractivo para los clientes</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Edición de información profesional</b><br>
-          Dado que que un Técnico está en la funcionalidad de edición de perfil<br>
-          Cuando modifica su descripción, información de contacto o especialidades y guarda los cambios<br>
-          Entonces sus cambios se almacenan y se reflejan en su perfil público.
-        </li>
-        <li><b>Escenario #2: Gestión de certificaciones</b><br>
-          Dado que que un Técnico está editando su perfil<br>
-          Cuando añade una nueva certificación con su respectivo documento<br>
-          Entonces la certificación se añade a su perfil y queda pendiente de validación.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-27</td>
-    <td>usuario de la plataforma</td>
-    <td>Media</td>
-    <td>EP-03</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Entrar a un dashboard Personalizado</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>usuario de la plataforma</b>, quiero <b>acceder a un dashboard personalizado al iniciar sesión</b>, para así <b>visualizar de forma inmediata la información relevante según mi rol y actividad reciente</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Visualización del dashboard para Propietario</b><br>
-          Dado que que un Propietario inicia sesión<br>
-          Cuando accede a su panel principal<br>
-          Entonces visualiza un resumen de sus servicios activos, sus próximas citas y notificaciones recientes.
-        </li>
-        <li><b>Escenario #2: Visualización del dashboard para Técnico</b><br>
-          Dado que que un Técnico inicia sesión<br>
-          Cuando accede a su panel principal<br>
-          Entonces visualiza su agenda de servicios del día, solicitudes pendientes y un resumen de sus estadísticas recientes.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-28</td>
-    <td>Técnico de servicios eléctricos</td>
-    <td>Baja</td>
-    <td>EP-07</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Crear Portafolio Digital con Evidencias de Trabajo</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>Técnico de servicios eléctricos</b>, quiero <b>crear un portafolio digital dentro de mi perfil que incluya fotos, descripciones y referencias de trabajos anteriores</b>, para así <b>mostrar mi experiencia y generar mayor confianza en potenciales clientes</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Añadir un nuevo trabajo al portafolio</b><br>
-          Dado que que un Técnico está gestionando su perfil<br>
-          Cuando accede a la sección de Portafolio y añade un nuevo trabajo con imágenes y descripción<br>
-          Entonces el trabajo se guarda y se muestra en su perfil público.
-        </li>
-        <li><b>Escenario #2: Organización del portafolio</b><br>
-          Dado que que un Técnico tiene varios trabajos en su portafolio<br>
-          Cuando organiza sus trabajos por categorías<br>
-          Entonces los cambios se reflejan en la vista pública, permitiendo a los clientes filtrar por dichas categorías.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-29</td>
-    <td>técnico registrado</td>
-    <td>Alta</td>
-    <td>EP-06</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Configuración de Zona de Cobertura Geográfica</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>técnico registrado</b>, quiero <b>configurar mi zona de cobertura geográfica especificando radio de acción y ubicaciones donde ofrezco servicios</b>, para así <b>recibir solicitudes solo de clientes dentro de mi área de trabajo</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Definición de una zona de cobertura</b><br>
-          Dado que que un Técnico está configurando su perfil operativo<br>
-          Cuando define una o más áreas geográficas donde presta servicios<br>
-          Entonces el sistema almacena estas zonas<br>
-          Y las utilizará para filtrar las solicitudes de servicio que puede recibir.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-30</td>
-    <td>usuario de la plataforma</td>
-    <td>Media</td>
-    <td>EP-03</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Configuración de Notificaciones Personalizadas</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>usuario de la plataforma</b>, quiero <b>configurar mis preferencias de notificaciones (email, SMS, push) y frecuencia</b>, para así <b>recibir información relevante sin ser saturado de mensajes</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Ajuste de preferencias de notificación</b><br>
-          Dado que que un usuario (Propietario o Técnico) está en la configuración de su cuenta<br>
-          Cuando ajusta qué tipo de notificaciones desea recibir y por qué canal (ej. email)<br>
-          Entonces el sistema guarda sus preferencias<br>
-          Y las futuras notificaciones se enviarán de acuerdo a esta configuración.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-31</td>
-    <td>técnico</td>
-    <td>Alta</td>
-    <td>EP-10</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Crear Componente Eléctrico</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>técnico</b>, quiero <b>registrar nuevos componentes eléctricos en mi inventario</b>, para así <b>mantener un inventario completo de mi infraestructura eléctrica</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Registro de un nuevo componente</b><br>
-          Dado que que un Técnico está gestionando su inventario<br>
-          Cuando proporciona la información de un nuevo componente (nombre, marca, etc.)<br>
-          Entonces el sistema registra el nuevo componente en el inventario del técnico.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-32</td>
-    <td>técnico</td>
-    <td>Alta</td>
-    <td>EP-10</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Editar Componente Eléctrico</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>técnico</b>, quiero <b>modificar la información de los componentes eléctricos registrados</b>, para así <b>mantener actualizada la información técnica y de consumo</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Actualización de datos técnicos</b><br>
-          Dado que que un Técnico visualiza su inventario<br>
-          Cuando selecciona un componente y modifica sus características<br>
-          Entonces los cambios se guardan correctamente.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-33</td>
-    <td>técnico</td>
-    <td>Alta</td>
-    <td>EP-10</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Eliminar Componente Eléctrico</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>técnico</b>, quiero <b>eliminar componentes eléctricos de mi inventario</b>, para así <b>mantener actualizada mi configuración cuando retire o reemplace equipos</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Eliminación de componente</b><br>
-          Dado que que un Técnico visualiza su inventario<br>
-          Cuando selecciona un componente y solicita su eliminación<br>
-          Entonces el sistema solicita confirmación<br>
-          Y elimina el componente del inventario activo tras la confirmación.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-34</td>
-    <td>propietario</td>
-    <td>Alta</td>
-    <td>EP-10</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Registro de Propiedad (Propietario)</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>propietario</b>, quiero <b>registrar una nueva propiedad en el sistema, incluyendo su dirección y geolocalización</b>, para así <b>solicitar servicios para ella</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Añadir una nueva propiedad</b><br>
-          Dado que que un Propietario está gestionando sus activos<br>
-          Cuando proporciona la información de una nueva propiedad, incluyendo su dirección<br>
-          Entonces el sistema registra la propiedad y la asocia a su cuenta<br>
-          Y la propiedad queda disponible para solicitar servicios.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-35</td>
-    <td>propietario</td>
-    <td>Media</td>
-    <td>EP-10</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Edición de Información de Propiedad (Propietario)</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>propietario</b>, quiero <b>editar la información de mis propiedades registradas (ej. dirección, características)</b>, para así <b>mantenerla actualizada</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Actualización de datos de una propiedad</b><br>
-          Dado que que un Propietario visualiza sus propiedades registradas<br>
-          Cuando selecciona una propiedad y modifica su información<br>
-          Entonces los cambios se guardan correctamente.
-        </li>
-      </ul>
-    </td>
-  </tr>
-<tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-36</td>
-    <td>propietario</td>
-    <td>Media</td>
-    <td>EP-10</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Eliminación de Propiedad (Propietario)</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>propietario</b>, quiero <b>eliminar una propiedad de mi cuenta</b>, para así <b>registrar otra propiedad</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Eliminación de una propiedad</b><br>
-          Dado que que un Propietario visualiza sus propiedades registradas<br>
-          Cuando selecciona una propiedad y solicita su eliminación<br>
-          Entonces el sistema solicita confirmación<br>
-          Y elimina la propiedad de su cuenta tras la confirmación.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-37</td>
-    <td>Técnico</td>
-    <td>Alta</td>
-    <td>EP-10</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Registro de Inventario de Componentes (Técnico)</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>Técnico</b>, quiero <b>registrar los componentes eléctricos que tengo en mi inventario, incluyendo cantidad y costo</b>, para así <b>controlar mi stock</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Añadir un componente al inventario con stock</b><br>
-          Dado que que un Técnico está gestionando su inventario<br>
-          Cuando registra un nuevo tipo de componente y especifica la cantidad inicial y el costo<br>
-          Entonces el componente se añade a su inventario con el stock correspondiente.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-38</td>
-    <td>Técnico</td>
-    <td>Alta</td>
-    <td>EP-10</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Actualización de Stock de Componentes (Técnico)</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>Técnico</b>, quiero <b>actualizar las cantidades de mis componentes en inventario después de una compra o uso en un servicio</b>, para así <b>mantener la precisión del stock</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Ajuste manual de stock</b><br>
-          Dado que que un Técnico está gestionando su inventario<br>
-          Cuando selecciona un componente y ajusta la cantidad de stock manualmente (ej. por una nueva compra)<br>
-          Entonces la cantidad de stock del componente se actualiza.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-39</td>
-    <td>Técnico</td>
-    <td>Alta</td>
-    <td>EP-10</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Configuración de Alertas de Stock Mínimo (Técnico)</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>Técnico</b>, quiero <b>definir umbrales de stock mínimo para mis componentes y recibir alertas cuando el stock alcance ese nivel</b>, para así <b>planificar reposiciones</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Establecer un umbral de stock mínimo</b><br>
-          Dado que que un Técnico está gestionando un componente en su inventario<br>
-          Cuando establece un umbral numérico de stock mínimo para ese componente<br>
-          Entonces el sistema guarda esta configuración.
-        </li>
-        <li><b>Escenario #2: Recepción de alerta</b><br>
-          Dado que que un componente tiene un umbral de stock mínimo configurado<br>
-          Cuando el stock de ese componente baja hasta o por debajo del umbral<br>
-          Entonces el sistema envía una notificación al Técnico informando de la situación.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-40</td>
-    <td>propietario de PyME</td>
-    <td>Media</td>
-    <td>EP-04</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Contratación de Servicios Eléctricos mediante Wizard</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>propietario de PyME</b>, quiero <b>contar con un proceso guiado paso a paso para contratar servicios eléctricos</b>, para así <b>solucionar mis problemas de forma rápida y sin complicaciones</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Completar proceso guiado</b><br>
-          Dado que que un Propietario inicia el proceso de contratación<br>
-          Cuando completa todos los pasos requeridos en el asistente (selección de propiedad, servicio, etc.)<br>
-          Entonces el sistema genera una solicitud de servicio<br>
-          Y le confirma que la solicitud ha sido creada y está pendiente de asignación.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-41</td>
-    <td>propietario con múltiples propiedades</td>
-    <td>Media</td>
-    <td>EP-04</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Selección de Propiedad</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>propietario con múltiples propiedades</b>, quiero <b>seleccionar la propiedad específica donde necesito el servicio</b>, para así <b>que el sistema asigne al técnico más cercano a esa ubicación</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Selección de propiedad en la solicitud</b><br>
-          Dado que que un Propietario con más de una propiedad inicia una solicitud de servicio<br>
-          Cuando el sistema le solicita indicar para qué propiedad es el servicio<br>
-          Entonces puede seleccionar una de sus propiedades registradas<br>
-          Y la ubicación de esa propiedad será utilizada para la asignación del técnico.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-42</td>
-    <td>propietario solicitando un servicio</td>
-    <td>Media</td>
-    <td>EP-04</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Carga Manual de Datos de Recibos Eléctricos (3-6 recibos)</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>propietario solicitando un servicio</b>, quiero <b>ingresar manualmente los datos clave de mi último recibo eléctrico durante el proceso de solicitud</b>, para así <b>registrar mi historial de consumo y permitir análisis a largo plazo en mi panel de Analytics</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Ingreso de datos del recibo</b><br>
-          Dado que que un Propietario está en el proceso de solicitar un servicio<br>
-          Cuando ingresa los datos de consumo (kWh, monto, período) de su recibo eléctrico<br>
-          Entonces el sistema valida y asocia esta información a la solicitud<br>
-          Y los datos quedan almacenados para su futuro análisis de consumo.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-43</td>
-    <td>propietario que ya ha seleccionado un servicio</td>
-    <td>Media</td>
-    <td>EP-04</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Descripción Detallada del Problema Eléctrico</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>propietario que ya ha seleccionado un servicio</b>, quiero <b>añadir una descripción detallada de mi problema</b>, para así <b>que el técnico asignado conozca el contexto específico antes de su llegada</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Añadir detalles a la solicitud</b><br>
-          Dado que que un Propietario está creando una solicitud de servicio<br>
-          Cuando proporciona texto adicional describiendo el problema<br>
-          Entonces esta descripción se adjunta a la solicitud y será visible para el técnico que sea asignado.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-44</td>
-    <td>propietario</td>
-    <td>Alta</td>
-    <td>EP-04</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Selección de Servicio Específico del Catálogo</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>propietario</b>, después de seleccionar mi propiedad, quiero <b>ver una lista de servicios específicos disponibles en mi zona (ej: 'Instalación de tomacorriente', 'Diagnóstico General') y seleccionar el que necesito</b>, para así <b>que el sistema sepa exactamente qué trabajo solicitar y pueda automatizar la asignación</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Selección de un servicio del catálogo</b><br>
-          Dado que que un Propietario ha seleccionado la propiedad para el servicio<br>
-          Cuando el sistema le presenta el catálogo de servicios disponibles en su zona<br>
-          Entonces puede seleccionar un servicio específico de la lista<br>
-          Y la solicitud queda vinculada a ese servicio del catálogo.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-45</td>
-    <td>cliente</td>
-    <td>Alta</td>
-    <td>EP-04</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Cancelación de servicios programados</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>cliente</b>, quiero <b>cancelar un servicio programado con anticipación</b>, para así <b>evitar cargos innecesarios</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Cancelación dentro del plazo permitido</b><br>
-          Dado que que un Propietario tiene un servicio programado<br>
-          Cuando solicita cancelarlo dentro del plazo permitido por las políticas<br>
-          Entonces el sistema procesa la cancelación sin penalización<br>
-          Y notifica tanto al Propietario como al Técnico asignado.
-        </li>
-      </ul>
-    </td>
-  </tr>
-<tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-46</td>
-    <td>propietario</td>
-    <td>Media</td>
-    <td>EP-04</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Notificación de Asignación Automática de Técnico (Propietario)</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>propietario</b>, después de que mi solicitud de servicio es asignada automáticamente, quiero <b>recibir una notificación con la información del técnico asignado</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Recepción de notificación de asignación</b><br>
-          Dado que que un Propietario ha creado una solicitud de servicio<br>
-          Cuando el sistema asigna automáticamente un Técnico al servicio<br>
-          Entonces el Propietario recibe una notificación<br>
-          Y la notificación contiene la información del perfil del Técnico asignado.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-47</td>
-    <td>cliente</td>
-    <td>Alta</td>
-    <td>EP-05</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Historial de servicios contratados</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>cliente</b>, quiero <b>ver un historial de los servicios que he contratado anteriormente</b>, para así <b>referencia futura</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Visualización de historial de servicios</b><br>
-          Dado que que un Propietario accede a su historial de servicios<br>
-          Cuando no aplica ningún filtro<br>
-          Entonces visualiza todos los servicios contratados ordenados cronológicamente<br>
-          Y para cada servicio puede ver detalles como fecha, técnico y estado.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-48</td>
-    <td>técnico registrado</td>
-    <td>Alta</td>
-    <td>EP-06</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Configurar Horarios de Trabajo Semanales</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>técnico registrado</b>, quiero <b>configurar mis horarios de trabajo por día de la semana (ej: Lunes 8AM-6PM, Martes 10AM-4PM) y definir la duración promedio que me toma cada tipo de servicio</b>, para así <b>que el sistema pueda asignarme automáticamente trabajos solo en mis horarios laborales disponibles</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Establecer disponibilidad semanal</b><br>
-          Dado que que un Técnico está configurando su agenda<br>
-          Cuando define sus horas de trabajo para cada día de la semana<br>
-          Entonces el sistema guarda esta disponibilidad como su horario laboral estándar<br>
-          Y lo usará como criterio para la asignación automática de servicios.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-49</td>
-    <td>técnico registrado</td>
-    <td>Alta</td>
-    <td>EP-06</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Modificar Horarios de Trabajo Existentes</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>técnico registrado</b>, quiero <b>modificar mis horarios de trabajo ya configurados (cambiar horas de inicio/fin, días laborales)</b>, para así <b>ajustar mi disponibilidad según cambios en mi situación personal o comercial</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Ajustar disponibilidad semanal</b><br>
-          Dado que que un Técnico tiene un horario de trabajo configurado<br>
-          Cuando modifica las horas de inicio o fin de un día laboral y guarda los cambios<br>
-          Entonces el sistema actualiza su horario laboral estándar.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-50</td>
-    <td>técnico registrado</td>
-    <td>Alta</td>
-    <td>EP-06</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Bloquear Fechas y Horarios Específicos</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>técnico registrado</b>, quiero <b>bloquear fechas específicas (vacaciones, emergencias) o horarios puntuales (citas médicas, otros compromisos) en mi calendario</b>, para así <b>evitar que el sistema me asigne trabajos durante esos períodos</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Bloquear un período de tiempo</b><br>
-          Dado que que un Técnico está gestionando su agenda<br>
-          Cuando selecciona una fecha o un rango de horas y lo marca como no disponible<br>
-          Entonces el sistema registra este bloqueo<br>
-          Y no le asignará servicios durante ese período.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-51</td>
-    <td>técnico registrado</td>
-    <td>Alta</td>
-    <td>EP-06</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Visualizar Agenda de Trabajos Asignados Automáticamente</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>técnico registrado</b>, quiero <b>visualizar en un calendario todos los trabajos que el sistema me ha asignado automáticamente dentro de mis horarios disponibles</b>, para así <b>planificar mi día y ver mi carga de trabajo semanal</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Vista de agenda con trabajos asignados</b><br>
-          Dado que que un Técnico accede a su agenda<br>
-          Cuando tiene trabajos que le han sido asignados<br>
-          Entonces visualiza estos trabajos en una vista de calendario<br>
-          Y puede ver los detalles de cada servicio programado.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-52</td>
-    <td>técnico registrado</td>
-    <td>Media</td>
-    <td>EP-06</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Configurar Tiempo de Traslado Entre Servicios</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>técnico registrado</b>, quiero <b>configurar el tiempo promedio que necesito para trasladarme entre ubicaciones en mi zona de cobertura</b>, para así <b>que el sistema considere estos intervalos al asignarme trabajos consecutivos</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Configurar buffer de traslado</b><br>
-          Dado que que un Técnico está configurando su agenda<br>
-          Cuando define un tiempo promedio de traslado (ej. 30 minutos)<br>
-          Entonces el sistema considerará este intervalo de tiempo entre servicios consecutivos al momento de la asignación automática.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-53</td>
-    <td>técnico registrado</td>
-    <td>Alta</td>
-    <td>EP-11</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Crear Servicios en Catálogo con Recetas de Componentes</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>técnico registrado</b>, quiero <b>crear nuevos servicios en mi catálogo especificando qué componentes eléctricos exactos necesito y en qué cantidades (receta)</b>, para así <b>que el sistema verifique automáticamente si tengo stock suficiente antes de asignarme ese tipo de trabajo</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Crear un servicio con receta</b><br>
-          Dado que que un Técnico está gestionando su catálogo<br>
-          Cuando crea un nuevo servicio y le asocia una "receta" (lista de componentes y cantidades de su inventario)<br>
-          Entonces el servicio se guarda con su receta de componentes asociada<br>
-          Y el sistema usará esta receta para validar el stock antes de la asignación.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-54</td>
-    <td>técnico registrado</td>
-    <td>Alta</td>
-    <td>EP-11</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Modificar Servicios y sus Recetas de Componentes</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>técnico registrado</b>, quiero <b>modificar los servicios existentes en mi catálogo (precio, descripción, componentes necesarios)</b>, para así <b>mantener actualizada mi oferta y las recetas de materiales</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Actualizar una receta de servicio</b><br>
-          Dado que que un Técnico está editando un servicio existente con receta<br>
-          Cuando modifica la lista de componentes o sus cantidades<br>
-          Entonces la receta del servicio se actualiza.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-55</td>
-    <td>técnico registrado</td>
-    <td>Alta</td>
-    <td>EP-11</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Eliminar Servicios del Catálogo</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>técnico registrado</b>, quiero <b>eliminar servicios que ya no ofrezco de mi catálogo</b>, para así <b>evitar que el sistema me asigne trabajos que no puedo realizar</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Eliminación de un servicio</b><br>
-          Dado que que un Técnico visualiza su catálogo de servicios<br>
-          Cuando selecciona un servicio y solicita su eliminación<br>
-          Entonces el servicio se elimina y ya no será ofrecido a los clientes.
-        </li>
-      </ul>
-    </td>
-  </tr>
-<tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-56</td>
-    <td>técnico registrado</td>
-    <td>Media</td>
-    <td>EP-06</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Establecimiento Precios por Tipo de Servicio y Zona</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>técnico registrado</b>, quiero <b>establecer precios diferenciados por tipo de servicio y opcionalmente por zona dentro de mi área de cobertura</b>, para así <b>tener una estructura tarifaria clara y rentable</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Definir precio de un servicio</b><br>
-          Dado que que un Técnico está creando o editando un servicio<br>
-          Cuando establece un precio base para dicho servicio<br>
-          Entonces ese precio se mostrará a los clientes como referencia.
-        </li>
-        <li><b>Escenario #2: Definir precio diferenciado por zona (opcional)</b><br>
-          Dado que que un Técnico ha definido múltiples zonas de cobertura<br>
-          Cuando edita un servicio<br>
-          Entonces puede opcionalmente establecer un precio diferente para una zona específica.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-57</td>
-    <td>propietario con suscripción Premium</td>
-    <td>Baja</td>
-    <td>EP-04</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Beneficio de Solicitud Prioritaria</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>propietario con suscripción Premium</b>, al crear una solicitud de servicio, quiero <b>tener disponible y activar la opción de "marcar como prioritaria"</b>, para así <b>que mi solicitud tenga preferencia en el sistema de asignación y así resolver mi problema más rápidamente</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Marcar solicitud como prioritaria</b><br>
-          Dado que que un Propietario con plan Premium está creando una solicitud<br>
-          Cuando activa la opción de solicitud prioritaria<br>
-          Entonces la solicitud es creada y marcada con alta prioridad para el proceso de asignación.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-58</td>
-    <td>propietario del plan Básico</td>
-    <td>Media</td>
-    <td>EP-04</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Notificación de Límite de Solicitudes Alcanzado</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>propietario del plan Básico</b>, al intentar crear una solicitud que excede mi límite mensual (2), quiero <b>ser notificado claramente por el sistema y ver una opción directa para mejorar mi plan a Premium</b>, para así <b>entender las reglas del plan gratuito y continuar usando el servicio si lo necesito</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Bloqueo por límite de solicitudes</b><br>
-          Dado que que un Propietario con plan Básico ya ha alcanzado su límite de solicitudes mensuales<br>
-          Cuando intenta crear una nueva solicitud de servicio<br>
-          Entonces el sistema le impide continuar<br>
-          Y le informa que ha alcanzado su límite<br>
-          Y le presenta la opción de actualizar a un plan superior.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-59</td>
-    <td>propietario y técnico</td>
-    <td>Media</td>
-    <td>EP-04</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Seguimiento de Estados de Servicio en Tiempo Real</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>propietario y técnico</b>, quiero <b>ver el estado actual del servicio (programado, confirmado, en progreso, completado) actualizado en tiempo real</b>, para así <b>estar informado sobre el progreso del trabajo</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Visualización del estado del servicio</b><br>
-          Dado que que un servicio ha sido asignado<br>
-          Cuando el Propietario o el Técnico consultan los detalles del servicio<br>
-          Entonces visualizan el estado actual del mismo (ej. "Programado").
-        </li>
-        <li><b>Escenario #2: Actualización del estado</b><br>
-          Dado que que un Técnico está ejecutando un servicio<br>
-          Cuando actualiza el estado del servicio a "En Progreso"<br>
-          Entonces el nuevo estado es visible tanto para él como para el Propietario.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-60</td>
-    <td>técnico ejecutando un servicio</td>
-    <td>Media</td>
-    <td>EP-07</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Registro Fotográfico de Trabajos (Antes/Después)</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>técnico ejecutando un servicio</b>, quiero <b>tomar y subir fotografías del área de trabajo antes y después de la intervención</b>, para así <b>documentar el trabajo realizado y protegerme ante reclamos</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Adjuntar evidencia fotográfica</b><br>
-          Dado que que un Técnico está gestionando un servicio activo<br>
-          Cuando sube fotografías correspondientes al "antes" y "después" del trabajo<br>
-          Entonces las imágenes quedan asociadas al registro del servicio como evidencia.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-61</td>
-    <td>técnico completando un servicio</td>
-    <td>Media</td>
-    <td>EP-07</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Generación de Reportes Técnicos Estructurados</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>técnico completando un servicio</b>, quiero <b>generar un reporte técnico estructurado que incluya los componentes utilizados de la 'receta' original, los procedimientos realizados y recomendaciones</b>, para así <b>profesionalizar mi servicio y dejar constancia del trabajo</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Generar un reporte de servicio</b><br>
-          Dado que que un Técnico ha completado un servicio<br>
-          Cuando finaliza el trabajo y accede a la funcionalidad de reporte<br>
-          Entonces puede documentar los componentes utilizados, el trabajo realizado y las recomendaciones para el cliente<br>
-          Y este reporte queda asociado al historial del servicio.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-62</td>
-    <td>técnico que completa un servicio</td>
-    <td>Alta</td>
-    <td>EP-06</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Actualización Automática de Inventario Post-Servicio</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>técnico que completa un servicio</b>, quiero <b>que el sistema descuente automáticamente del mi inventario los componentes que marqué como utilizados en el reporte técnico</b>, para así <b>mantener mi stock actualizado sin trabajo manual</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Descuento automático de stock</b><br>
-          Dado que que un Técnico ha completado un servicio que tenía una "receta" de componentes<br>
-          Cuando marca el servicio como "Completado" y confirma los componentes utilizados en el reporte<br>
-          Entonces el sistema descuenta automáticamente las cantidades de esos componentes de su inventario.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-63</td>
-    <td>Técnico</td>
-    <td>Media</td>
-    <td>EP-06</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Historial de Clientes Atendidos</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>Técnico</b>, quiero <b>acceder a un historial detallado de los clientes que he atendido</b>, para así <b>dar seguimiento a relaciones profesionales y mejorar mi servicio basado en experiencias previas</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Consulta de historial de clientes</b><br>
-          Dado que que un Técnico ha completado servicios<br>
-          Cuando accede a su historial de clientes<br>
-          Entonces puede visualizar un listado de todos los clientes atendidos<br>
-          Y para cada cliente, puede ver los servicios prestados.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-64</td>
-    <td>usuario</td>
-    <td>Baja</td>
-    <td>EP-07</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Sistema de Calificación Post-Servicio</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>usuario</b>, quiero <b>calificar y dejar reseñas sobre los servicios que he utilizado</b>, para así <b>compartir mi experiencia con otros usuarios y proporcionar retroalimentación a los Técnicos</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Calificación del servicio</b><br>
-          Dado que que un Propietario ha recibido un servicio que ya fue marcado como "Completado"<br>
-          Cuando completa el formulario de calificación (puntuación y comentarios)<br>
-          Entonces el sistema registra su calificación y la asocia al servicio y al perfil del Técnico.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-65</td>
-    <td>usuario</td>
-    <td>Baja</td>
-    <td>EP-07</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Visualización de Calificaciones y Reseñas</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>usuario</b>, quiero <b>ver las calificaciones y reseñas dejadas por otros usuarios</b>, para así <b>tomar decisiones informadas sobre qué servicios utilizar</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Consulta de la reputación de un técnico</b><br>
-          Dado que que un Propietario está explorando el perfil de un Técnico<br>
-          Cuando accede a la sección de reseñas<br>
-          Entonces visualiza la calificación promedio y los comentarios dejados por otros usuarios.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>User</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>US-66</td>
-    <td>Técnico</td>
-    <td>Baja</td>
-    <td>EP-07</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Retroalimentación directa de servicios</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>Técnico</b>, quiero <b>recibir retroalimentación directa sobre mis servicios</b>, para así <b>mejorar mi oferta</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario #1: Revisión de valoraciones recibidas</b><br>
-          Dado que que un Técnico ha recibido valoraciones por sus servicios<br>
-          Cuando accede a su sección de retroalimentación<br>
-          Entonces puede ver todas las valoraciones recibidas de sus clientes<br>
-          Y puede identificar los aspectos mejor y peor valorados.
-        </li>
-      </ul>
-    </td>
-  </tr>
-<tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-01</td>
-    <td>desarrollador</td>
-    <td>Alta</td>
-    <td>EP-12</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Registrar Propiedad</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear un endpoint POST para registrar una propiedad asociada a un propietario</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Registro exitoso</b><br>
-          Dado que el usuario está autenticado<br>
-          Cuando envía un request POST con todos los datos válidos de su propiedad<br>
-          Entonces el sistema responde con un estado 201 Created<br>
-          Y el cuerpo de la respuesta incluye la propiedad recién creada.
-        </li>
-        <li><b>Escenario 2: Faltan datos obligatorios</b><br>
-          Dado que el usuario omite el campo "dirección"<br>
-          Cuando intenta registrar la propiedad<br>
-          Entonces el sistema responde con un error 400 Bad Request y un mensaje de validación.
-        </li>
-        <li><b>Escenario 3: Usuario no autenticado</b><br>
-          Dado que un usuario no autenticado intenta acceder al endpoint<br>
-          Cuando envía un request POST<br>
-          Entonces el sistema responde con un error 401 Unauthorized.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-02</td>
-    <td>desarrollador</td>
-    <td>Alta</td>
-    <td>EP-12</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Obtener Propiedades por Propietario</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear un endpoint GET para listar todas las propiedades registradas por un propietario</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Propietario con propiedades</b><br>
-          Dado que el propietario está autenticado y tiene propiedades registradas<br>
-          Cuando consulta el endpoint<br>
-          Entonces se devuelve un estado 200 OK y una lista con sus propiedades.
-        </li>
-        <li><b>Escenario 2: Propietario sin propiedades</b><br>
-          Dado que el propietario está autenticado pero no tiene propiedades registradas<br>
-          Cuando consulta el endpoint<br>
-          Entonces se devuelve un estado 200 OK y una lista vacía [].
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-03</td>
-    <td>desarrollador</td>
-    <td>Alta</td>
-    <td>EP-13</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Crear Componente</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear un endpoint POST para que el técnico registre un nuevo componente en su inventario</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Creación exitosa</b><br>
-          Dado que un técnico autenticado envía la información completa del componente<br>
-          Cuando se recibe el request POST<br>
-          Entonces el sistema responde con 201 Created y el nuevo componente.
-        </li>
-        <li><b>Escenario 2: Componente duplicado</b><br>
-          Dado que el técnico intenta crear un componente con un nombre que ya existe en su inventario<br>
-          Cuando envía el request<br>
-          Entonces el sistema responde con 409 Conflict y un mensaje de error.
-        </li>
-        <li><b>Escenario 3: Acceso no autorizado por rol</b><br>
-          Dado que un usuario con rol "Propietario" intenta crear un componente<br>
-          Cuando envía el request<br>
-          Entonces el sistema responde con un error 403 Forbidden.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-04</td>
-    <td>desarrollador</td>
-    <td>Alta</td>
-    <td>EP-13</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Actualizar Stock de Componente</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear un endpoint PATCH para actualizar el stock de un componente del inventario del técnico</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Actualización exitosa</b><br>
-          Dado que un técnico quiere modificar la cantidad de un componente existente<br>
-          Cuando envía un nuevo valor de stock<br>
-          Entonces se responde con 200 OK y se actualiza el stock en la base de datos.
-        </li>
-        <li><b>Escenario 2: Componente inexistente</b><br>
-          Dado que el técnico intenta actualizar un componente con un ID que no existe<br>
-          Cuando envía el request<br>
-          Entonces el sistema responde con un error 404 Not Found.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-05</td>
-    <td>desarrollador</td>
-    <td>Alta</td>
-    <td>EP-13</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Crear Servicio de Técnico</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear un endpoint POST para que el técnico defina un nuevo servicio en su catálogo, incluyendo su "receta" de componentes</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Creación exitosa</b><br>
-          Dado que un técnico autenticado envía datos válidos para un nuevo servicio y su receta<br>
-          Cuando se recibe la solicitud POST<br>
-          Entonces el sistema responde con 201 Created y el nuevo servicio.
-        </li>
-        <li><b>Escenario 2: Faltan datos obligatorios</b><br>
-          Dado que el técnico envía los datos del servicio pero sin la "receta"<br>
-          Cuando se recibe la solicitud POST<br>
-          Entonces el sistema responde con 400 Bad Request y un error de validación.
-        </li>
-        <li><b>Escenario 3: Componente de la receta no existe</b><br>
-          Dado que el técnico incluye en la receta un ID de componente que no es válido<br>
-          Cuando se recibe la solicitud POST<br>
-          Entonces el sistema responde con 400 Bad Request y un error específico.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-06</td>
-    <td>desarrollador</td>
-    <td>Alta</td>
-    <td>EP-14</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Obtener Servicios por Zona</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear un endpoint GET que devuelva los servicios disponibles en una zona geográfica específica</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Servicios encontrados</b><br>
-          Dado que un propietario consulta una zona con cobertura de técnicos<br>
-          Cuando el frontend consulta con la ubicación de la propiedad<br>
-          Entonces el sistema devuelve 200 OK y una lista de servicios únicos.
-        </li>
-        <li><b>Escenario 2: Zona sin cobertura</b><br>
-          Dado que la ubicación de la propiedad no está en la zona de cobertura de ningún técnico<br>
-          Cuando se realiza la consulta<br>
-          Entonces el sistema responde con 200 OK y una lista vacía [].
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-07</td>
-    <td>desarrollador</td>
-    <td>Alta</td>
-    <td>EP-14</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Iniciar Flujo de Solicitud</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear un endpoint que valide el plan del propietario al iniciar una solicitud</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Usuario gratuito dentro del límite</b><br>
-          Dado que un propietario con plan gratuito ha hecho 1 solicitud este mes<br>
-          Cuando inicia una nueva solicitud<br>
-          Entonces el sistema responde 200 OK y le permite continuar.
-        </li>
-        <li><b>Escenario 2: Usuario gratuito alcanza el límite</b><br>
-          Dado que el propietario con plan gratuito ya ha hecho 2 solicitudes este mes<br>
-          Cuando inicia una nueva solicitud<br>
-          Entonces el sistema responde 403 Forbidden y sugiere actualizar a Premium.
-        </li>
-        <li><b>Escenario 3: Usuario Premium sin límites</b><br>
-          Dado que un propietario con plan Premium ha hecho 5 solicitudes este mes<br>
-          Cuando inicia una nueva solicitud<br>
-          Entonces el sistema responde 200 OK y le permite continuar.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-08</td>
-    <td>desarrollador</td>
-    <td>Alta</td>
-    <td>EP-14</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Enviar Solicitud de Servicio</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear un endpoint POST que registre los detalles de una solicitud de servicio</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Envío exitoso</b><br>
-          Dado que el propietario ha completado el asistente<br>
-          Cuando envía los datos finales de la solicitud<br>
-          Entonces el sistema responde 201 Created y guarda la solicitud.
-        </li>
-        <li><b>Escenario 2: Faltan datos de recibo</b><br>
-          Dado que se omiten datos obligatorios del recibo<br>
-          Cuando se envía la solicitud<br>
-          Entonces el sistema responde 400 Bad Request con un error de validación.
-        </li>
-        <li><b>Escenario 3: Usuario gratuito intenta usar prioridad</b><br>
-          Dado que un propietario con plan gratuito marca la solicitud como prioritaria<br>
-          Cuando envía la solicitud<br>
-          Entonces el sistema responde 403 Forbidden y un mensaje de error.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-09</td>
-    <td>desarrollador</td>
-    <td>Alta</td>
-    <td>EP-14</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Asignar Técnico Automáticamente</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>implementar la lógica para asignar automáticamente un técnico a una solicitud</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Asignación exitosa</b><br>
-          Dado que hay una solicitud pendiente y un técnico compatible<br>
-          Cuando se activa el proceso de asignación<br>
-          Entonces se asigna el técnico a la solicitud y se actualiza su estado a "asignado".
-        </li>
-        <li><b>Escenario 2: Ningún técnico compatible</b><br>
-          Dado que ningún técnico cumple con los criterios de stock o agenda<br>
-          Cuando se intenta asignar<br>
-          Entonces la solicitud permanece en estado "pendiente" y se registra el fallo.
-        </li>
-        <li><b>Escenario 3: Asignación con prioridad</b><br>
-          Dado que hay una solicitud normal y una prioritaria, y un solo técnico disponible<br>
-          Cuando se activa la asignación<br>
-          Entonces el sistema asigna el técnico a la solicitud prioritaria primero.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-10</td>
-    <td>desarrollador</td>
-    <td>Alta</td>
-    <td>EP-13</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Actualización Automática de Stock</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear un listener que reaccione al evento "Servicio Completado" para descontar el stock</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Descuento exitoso</b><br>
-          Dado que un servicio es "Completado" y se publica el evento con los componentes usados<br>
-          Cuando el listener recibe el evento<br>
-          Entonces el sistema actualiza el inventario del técnico correctamente.
-        </li>
-        <li><b>Escenario 2: El evento no contiene componentes</b><br>
-          Dado que se recibe un evento "Servicio Completado" sin componentes listados<br>
-          Cuando el listener lo procesa<br>
-          Entonces el proceso termina exitosamente sin realizar cambios en el inventario.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-11</td>
-    <td>desarrollador</td>
-    <td>Baja</td>
-    <td>EP-15</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Enviar Evaluación de Servicio</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear un endpoint POST para registrar una evaluación</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Evaluación exitosa</b><br>
-          Dado que un servicio está "Completado"<br>
-          Cuando el usuario envía una evaluación válida<br>
-          Entonces se responde 201 Created y se guarda la evaluación.
-        </li>
-        <li><b>Escenario 2: Servicio no completado</b><br>
-          Dado que un usuario intenta evaluar un servicio "En progreso"<br>
-          Cuando se envía el request<br>
-          Entonces el sistema responde 403 Forbidden y un mensaje adecuado.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-12</td>
-    <td>desarrollador</td>
-    <td>Baja</td>
-    <td>EP-15</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Obtener Evaluaciones por Técnico</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear un endpoint GET para obtener las evaluaciones de un técnico</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Técnico con evaluaciones</b><br>
-          Dado que un técnico tiene evaluaciones registradas<br>
-          Cuando se hace la consulta<br>
-          Entonces el sistema responde 200 OK con la lista de evaluaciones.
-        </li>
-        <li><b>Escenario 2: Técnico sin evaluaciones</b><br>
-          Dado que el técnico aún no ha recibido evaluaciones<br>
-          Cuando se hace la consulta<br>
-          Entonces el sistema responde 200 OK con una lista vacía.
-        </li>
-      </ul>
-    </td>
-  </tr>
-<tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-13</td>
-    <td>desarrollador</td>
-    <td>Alta</td>
-    <td>EP-00</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Conectar a Base de Datos</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>configurar la conexión a la base de datos PostgreSQL</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Conexión exitosa</b><br>
-          Dado que las credenciales de la base de datos son correctas<br>
-          Cuando se levanta el servidor<br>
-          Entonces la conexión se establece sin errores.
-        </li>
-        <li><b>Escenario 2: Credenciales incorrectas</b><br>
-          Dado que la contraseña de la base de datos es incorrecta<br>
-          Cuando el servidor intenta conectarse<br>
-          Entonces el sistema lanza un error de autenticación y detiene el arranque.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-14</td>
-    <td>desarrollador</td>
-    <td>Baja</td>
-    <td>EP-09</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Listener de Webhook de Stripe</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear un endpoint para recibir y procesar webhooks de Stripe</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Suscripción exitosa</b><br>
-          Dado que un usuario completa un pago en Stripe<br>
-          Cuando Stripe envía el evento "checkout.session.completed"<br>
-          Entonces el sistema valida la firma y actualiza el estado del usuario a "Premium".
-        </li>
-        <li><b>Escenario 2: Firma de Webhook inválida</b><br>
-          Dado que se recibe un request con una firma de Stripe incorrecta<br>
-          Cuando el sistema intenta validar el evento<br>
-          Entonces rechaza el request con un error 400 Bad Request.
-        </li>
-        <li><b>Escenario 3: Evento de cancelación de suscripción</b><br>
-          Dado que un usuario cancela su plan desde el portal de Stripe<br>
-          Cuando Stripe envía el evento "customer.subscription.deleted"<br>
-          Entonces el sistema actualiza el estado del usuario a "Básico".
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-15</td>
-    <td>desarrollador</td>
-    <td>Baja</td>
-    <td>EP-09</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Reinicio Mensual de Contador</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear una tarea programada (cron job) que se ejecute mensualmente</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Reseteo exitoso</b><br>
-          Dado que es el primer día del mes<br>
-          Cuando se ejecuta la tarea<br>
-          Entonces el sistema reinicia el contador de solicitudes de todos los usuarios del plan gratuito.
-        </li>
-        <li><b>Escenario 2: Tarea se ejecuta en día incorrecto</b><br>
-          Dado que no es el primer día del mes<br>
-          Cuando la tarea se ejecuta (por un error o test)<br>
-          Entonces el proceso termina sin realizar ninguna acción.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-16</td>
-    <td>desarrollador</td>
-    <td>Baja</td>
-    <td>EP-09</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Sesión de Portal de Stripe</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear un endpoint que genere una sesión para el Portal de Cliente de Stripe</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Generación exitosa</b><br>
-          Dado que un usuario Premium autenticado solicita gestionar su plan<br>
-          Cuando se consulta el endpoint<br>
-          Entonces se genera y devuelve una URL única para el portal de Stripe.
-        </li>
-        <li><b>Escenario 2: Usuario no suscrito</b><br>
-          Dado que un usuario del plan gratuito intenta acceder al portal<br>
-          Cuando se consulta el endpoint<br>
-          Entonces el sistema responde 403 Forbidden.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-17</td>
-    <td>desarrollador</td>
-    <td>Baja</td>
-    <td>EP-01</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Endpoint de Autenticación JWT</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear un endpoint de login que genere tokens JWT para permitir la autenticación segura de usuarios</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Login exitoso</b><br>
-          Dado que se envía POST /api/auth/login con email y password válidos<br>
-          Cuando se procesa la petición<br>
-          Entonces el sistema retorna un token JWT<br>
-          Y el token incluye el rol del usuario<br>
-          Y retorna código 200.
-        </li>
-        <li><b>Escenario 2: Credenciales inválidas</b><br>
-          Dado que se envía POST /api/auth/login con credenciales incorrectas<br>
-          Cuando se procesa la petición<br>
-          Entonces el sistema retorna error 401<br>
-          Y retorna mensaje de error apropiado.
-        </li>
-        <li><b>Escenario 3: Validación de token</b><br>
-          Dado que se envía una petición con token JWT en header Authorization<br>
-          Cuando se valida el token<br>
-          Entonces el sistema verifica la firma del token<br>
-          Y retorna la información del usuario si es válido.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-18</td>
-    <td>desarrollador</td>
-    <td>Baja</td>
-    <td>EP-01</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Endpoint de Registro de Usuarios</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear endpoints de registro diferenciados para permitir el registro de propietarios y técnicos</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Registro exitoso de propietario</b><br>
-          Dado que se envía POST /api/auth/register/owner con datos válidos<br>
-          Cuando se procesa la petición<br>
-          Entonces el sistema crea el usuario con rol "owner"<br>
-          Y encripta la contraseña<br>
-          Y retorna código 201<br>
-          Y retorna el usuario creado (sin contraseña).
-        </li>
-        <li><b>Escenario 2: Registro exitoso de técnico</b><br>
-          Dado que se envía POST /api/auth/register/technician con datos válidos<br>
-          Cuando se procesa la petición<br>
-          Entonces el sistema crea el usuario con rol "technician"<br>
-          Y almacena las certificaciones básicas<br>
-          Y retorna código 201.
-        </li>
-        <li><b>Escenario 3: Email duplicado</b><br>
-          Dado que se intenta registrar con email ya existente<br>
-          Cuando se procesa la petición<br>
-          Entonces el sistema retorna error 409<br>
-          Y retorna mensaje indicando email duplicado.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-19</td>
-    <td>desarrollador</td>
-    <td>Baja</td>
-    <td>EP-02</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Verificación de Email</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear endpoints para verificar emails de usuarios para completar el proceso de registro</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Generar token de verificación</b><br>
-          Dado que se registra un nuevo usuario<br>
-          Cuando se completa el registro<br>
-          Entonces el sistema genera un token de verificación<br>
-          Y almacena el token en base de datos<br>
-          Y marca el usuario como "no verificado".
-        </li>
-        <li><b>Escenario 2: Verificar email</b><br>
-          Dado que se envía GET /api/auth/verify/{token}<br>
-          Cuando se procesa la petición con token válido<br>
-          Entonces el sistema marca el usuario como verificado<br>
-          Y retorna código 200<br>
-          Y retorna mensaje de confirmación.
-        </li>
-        <li><b>Escenario 3: Token inválido</b><br>
-          Dado que se envía un token de verificación inválido<br>
-          Cuando se procesa la petición<br>
-          Entonces el sistema retorna error 400<br>
-          Y retorna mensaje de token inválido.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-20</td>
-    <td>desarrollador</td>
-    <td>Baja</td>
-    <td>EP-03</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Middleware de Autorización</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear middleware de autorización para controlar acceso a endpoints según roles de usuario</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Acceso autorizado</b><br>
-          Dado que un usuario con rol correcto accede a un endpoint protegido<br>
-          Cuando el middleware verifica los permisos<br>
-          Entonces el sistema permite continuar con la petición<br>
-          Y pasa al siguiente middleware o controlador.
-        </li>
-        <li><b>Escenario 2: Acceso denegado por rol</b><br>
-          Dado que un usuario sin permisos accede a endpoint restringido<br>
-          Cuando el middleware verifica los permisos<br>
-          Entonces el sistema retorna error 403<br>
-          Y retorna mensaje de acceso denegado.
-        </li>
-        <li><b>Escenario 3: Token faltante</b><br>
-          Dado que se accede a endpoint protegido sin token<br>
-          Cuando el middleware verifica autenticación<br>
-          Entonces el sistema retorna error 401<br>
-          Y retorna mensaje de token requerido.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-21</td>
-    <td>desarrollador</td>
-    <td>Baja</td>
-    <td>EP-03</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Recuperación de Contraseña</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear endpoints para recuperación de contraseña para permitir a usuarios restablecer sus credenciales</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Solicitar recuperación</b><br>
-          Dado que se envía POST /api/auth/forgot-password con email válido<br>
-          Cuando se procesa la petición<br>
-          Entonces el sistema genera un token de recuperación<br>
-          Y almacena el token con expiración<br>
-          Y retorna código 200.
-        </li>
-        <li><b>Escenario 2: Restablecer contraseña</b><br>
-          Dado que se envía POST /api/auth/reset-password con token y nueva contraseña<br>
-          Cuando se procesa la petición con token válido<br>
-          Entonces el sistema actualiza la contraseña encriptada<br>
-          Y elimina el token de recuperación<br>
-          Y retorna código 200.
-        </li>
-        <li><b>Escenario 3: Token expirado</b><br>
-          Dado que se intenta usar un token de recuperación expirado<br>
-          Cuando se procesa la petición<br>
-          Entonces el sistema retorna error 400<br>
-          Y retorna mensaje de token expirado.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-22</td>
-    <td>desarrollador</td>
-    <td>Baja</td>
-    <td>EP-03</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Endpoints de Gestión de Perfiles</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear endpoints CRUD para gestión de perfiles para permitir a usuarios actualizar su información personal</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Obtener perfil</b><br>
-          Dado que se envía GET /api/users/profile con token válido<br>
-          Cuando se procesa la petición<br>
-          Entonces el sistema retorna la información del usuario<br>
-          Y omite campos sensibles como contraseña<br>
-          Y retorna código 200.
-        </li>
-        <li><b>Escenario 2: Actualizar perfil</b><br>
-          Dado que se envía PUT /api/users/profile con datos válidos<br>
-          Cuando se procesa la petición<br>
-          Entonces el sistema actualiza los campos permitidos<br>
-          Y retorna el perfil actualizado<br>
-          Y retorna código 200.
-        </li>
-        <li><b>Escenario 3: Datos inválidos</b><br>
-          Dado que se envían datos inválidos en actualización<br>
-          Cuando se validan los datos<br>
-          Entonces el sistema retorna error 400<br>
-          Y retorna lista de errores de validación por campo.
-        </li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th>Story ID</th>
-    <th>Role</th>
-    <th>Priority</th>
-    <th>Epic</th>
-  </tr>
-  <tr>
-    <td>TS-23</td>
-    <td>desarrollador</td>
-    <td>Baja</td>
-    <td>EP-04</td>
-  </tr>
-  <tr>
-    <th>Title</th>
-    <td colspan="3">Sistema de Notificaciones Básico</td>
-  </tr>
-  <tr>
-    <th colspan="4">Description</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      Como un <b>desarrollador</b>, quiero <b>crear un servicio básico de notificaciones para enviar emails simples a los usuarios</b>.
-    </td>
-  </tr>
-  <tr>
-    <th colspan="4">Acceptance Criteria</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <ul>
-        <li><b>Escenario 1: Enviar email simple</b><br>
-          Dado que se requiere enviar un email<br>
-          Cuando se llama al servicio de notificaciones<br>
-          Entonces el sistema envía el email usando configuración SMTP<br>
-          Y registra el envío en logs<br>
-          Y retorna confirmación de envío.
-        </li>
-        <li><b>Escenario 2: Configurar preferencias</b><br>
-          Dado que se envía PUT /api/users/notifications con preferencias<br>
-          Cuando se procesa la petición<br>
-          Entonces el sistema actualiza las preferencias del usuario<br>
-          Y retorna código 200.
-        </li>
-        <li><b>Escenario 3: Error en envío</b><br>
-          Dado que falla el envío de email<br>
-          Cuando se detecta el error<br>
-          Entonces el sistema registra el error en logs<br>
-          Y retorna error apropiado al llamador.
-        </li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<table border="1"><tr><th>EpicId</th><th>Título</th><th>Descripción</th></tr><tr><td>EP-01</td><td>Gestión de Acceso de Usuarios</td><td>Como usuario, quiero un sistema completo de acceso para registrarme, autenticarme y gestionar mis credenciales de manera segura según mi perfil específico.</td></tr><tr><td>EP-02</td><td>Experiencia de Usuario en Procesos de Autenticación</td><td>Como usuario, quiero tener una experiencia clara y asistida durante los procesos de registro y autenticación para completarlos con éxito y sin frustraciones.</td></tr><tr><td>EP-03</td><td>Personalización y Seguridad de la Cuenta</td><td>Como usuario, quiero tener control sobre la seguridad y la configuración de mi cuenta para proteger mi información y adaptarla a mis necesidades específicas.</td></tr><tr><td>EP-04</td><td>Contratación y Seguimiento de Servicios Eléctricos</td><td>Como propietario o PYME, quiero contratar servicios paso a paso y darles seguimiento, para resolver mis problemas eléctricos de manera estructurada y segura.</td></tr><tr><td>EP-05</td><td>Programación y Gestión de Servicios Preventivos</td><td>Como propietario o PYME, quiero programar mantenimientos preventivos y revisar mi historial de servicios, para garantizar un sistema eléctrico seguro y funcional.</td></tr><tr><td>EP-06</td><td>Gestión Operativa de los Proveedores</td><td>Como proveedor, quiero administrar mi agenda, servicios y pagos, para tener control sobre mis operaciones y oportunidades de negocio.</td></tr><tr><td>EP-07</td><td>Funcionalidades de Confianza y Transparencia en el Ecosistema</td><td>Como usuario, quiero interactuar con un entorno confiable, transparente y claro, para sentirme seguro al contratar servicios, comparar opciones y tomar decisiones informadas.</td></tr><tr><td>EP-08</td><td>Navegación en la Landing Page</td><td>Como visitante, quiero navegar en una Landing page que me brinde información necesaria para tomar una decisión informada.</td></tr><tr><td>EP-09</td><td>Gestión de Suscripciones y Pagos (Proveedores)</td><td>Como proveedor, quiero gestionar mis planes de suscripción, procesar pagos de forma segura y acceder a mi historial de facturación, para mantener mi cuenta activa y funcional.</td></tr><tr><td>EP-10</td><td>Gestión de Activos y Recursos</td><td>Como usuario (propietario o proveedor), quiero registrar y gestionar mis activos relevantes (propiedades, inventario de componentes) para facilitar la operativa del sistema.</td></tr><tr><td>EP-11</td><td>Gestión de Servicios Ofrecidos</td><td>Como técnico, quiero gestionar mi catálogo de servicios ofrecidos, para mantenerlo actualizado y mostrar claramente a los clientes mi oferta y especialidades.</td></tr><tr><td>EP-12</td><td>Gestión de Propiedades</td><td>Como desarrollador, quiero implementar endpoints para registrar, consultar y administrar propiedades de los propietarios, para permitir la selección de ubicación durante la solicitud.</td></tr><tr><td>EP-13</td><td>Gestión de Componentes Técnicos</td><td>Como desarrollador, quiero crear endpoints CRUD para administrar el inventario de componentes eléctricos de los técnicos, para garantizar el stock durante la asignación de servicios.</td></tr><tr><td>EP-14</td><td>Asistente de Solicitud de Servicio</td><td>Como desarrollador, quiero implementar la lógica escalonada del flujo de solicitud del propietario, para validar planes, verificar límites y facilitar la selección guiada.</td></tr><tr><td>EP-15</td><td>Evaluación de Servicios Completados</td><td>Como desarrollador, quiero permitir que los usuarios dejen evaluaciones tras completar un servicio, para alimentar las métricas del sistema y mejorar la calidad del servicio.</td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-01</td><td>visitante de la landing page</td><td>Media</td><td>EP-08</td></tr><tr><th>Title</th><td colspan="3">Visualización de Características y Beneficios</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>visitante de la landing page</b>, quiero <b>ver claramente las características y beneficios de la plataforma</b>, para así <b>entender cómo puede ayudarme y decidir si registrarme</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Visualización de beneficios para usuarios</b><br>
+Dado que un visitante se encuentra explorando la plataforma informativa<br>
+Cuando revisa la sección de propuestas de valor<br>
+Entonces debe identificar claramente los beneficios específicos para Propietarios y Técnicos<br>
+Y cada beneficio debe tener una descripción breve y clara.
+</li><li><b>Escenario #2: Visualización de características principales</b><br>
+Dado que un visitante se encuentra en la plataforma informativa<br>
+Cuando explora la sección de características<br>
+Entonces debe ver las funcionalidades destacadas de la plataforma<br>
+Y cada característica debe tener un título descriptivo y una explicación concisa de su funcionamiento.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-02</td><td>visitante indeciso sobre la plataforma</td><td>Media</td><td>EP-08</td></tr><tr><th>Title</th><td colspan="3">Visualización de Testimonios</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>visitante indeciso sobre la plataforma</b>, quiero <b>ver testimonios de usuarios reales</b>, para así <b>aumentar mi confianza en el servicio antes de registrarse</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Visualización de testimonios diversos</b><br>
+Dado que el visitante explora la plataforma informativa<br>
+Cuando accede a la sección de testimonios<br>
+Entonces debe ver al menos 3 testimonios diferentes<br>
+Y cada testimonio debe mostrar: Nombre de usuario, tipo de usuario (Propietario/Técnico), calificación y comentario<br>
+Y las calificaciones deben ser visualmente claras.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-03</td><td>visitante que accede desde diferentes dispositivos</td><td>Media</td><td>EP-08</td></tr><tr><th>Title</th><td colspan="3">Adaptabilidad a Diferentes Dispositivos</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>visitante que accede desde diferentes dispositivos</b>, quiero <b>que la landing page se adapte correctamente a mi pantalla</b>, para así <b>tener una experiencia óptima independientemente del dispositivo que use</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Experiencia en dispositivo móvil</b><br>
+Dado que un visitante accede a la plataforma informativa desde un dispositivo móvil<br>
+Cuando la información es presentada<br>
+Entonces todos los elementos se reorganizan para adaptarse a una pantalla vertical<br>
+Y no requiere desplazamiento horizontal<br>
+Y todos los textos son legibles sin necesidad de ampliar la vista.
+</li><li><b>Escenario #2: Experiencia en tableta o escritorio</b><br>
+Dado que un visitante accede a la plataforma informativa desde una tableta o un ordenador<br>
+Cuando la información es presentada<br>
+Entonces el diseño aprovecha el espacio horizontal adicional<br>
+Y mantiene una experiencia de navegación fluida y atractiva.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-04</td><td>visitante de la página</td><td>Media</td><td>EP-08</td></tr><tr><th>Title</th><td colspan="3">Visualización de una Sección Principal</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>visitante de la página</b>, quiero <b>ver una sección principal atractiva que me presente un breve resumen de la idea del producto</b>, para así <b>entender rápidamente de qué se trata el servicio</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Presentación del propósito de la plataforma</b><br>
+Dado que un visitante accede a la plataforma informativa<br>
+Cuando la carga inicial se completa<br>
+Entonces se muestra una sección principal con un título que explica el propósito del sistema<br>
+Y se incluye un subtítulo que resume el valor principal del servicio<br>
+Y se presenta una llamada a la acción principal para invitar al registro.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-05</td><td>visitante</td><td>Alta</td><td>EP-08</td></tr><tr><th>Title</th><td colspan="3">Navegación sin errores</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>visitante</b>, quiero <b>navegar por la página web sin encontrar errores</b>, para así <b>tener una experiencia fluida que me anime a registrarme</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Carga completa de la plataforma</b><br>
+Dado que un visitante accede a la plataforma informativa<br>
+Cuando la carga de la página se completa<br>
+Entonces todos los elementos visuales e informativos se muestran correctamente<br>
+Y no existen enlaces que dirijan a destinos incorrectos o inexistentes.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-06</td><td>usuario</td><td>Baja</td><td>EP-08</td></tr><tr><th>Title</th><td colspan="3">Navegación mediante Encabezado</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>usuario</b>, quiero un <b>menú de navegación claro en el encabezado</b>, para así <b>acceder fácilmente a las diferentes secciones de la página</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Acceso a secciones desde el encabezado</b><br>
+Dado que que un visitante explora la plataforma informativa<br>
+Cuando utiliza las opciones de navegación en el encabezado<br>
+Entonces puede desplazarse a las diferentes secciones informativas<br>
+Y el encabezado permanece accesible durante el desplazamiento.
+</li><li><b>Escenario #2: Navegación en dispositivos de pantalla pequeña</b><br>
+Dado que que un visitante accede desde un dispositivo móvil<br>
+Cuando interactúa con la opción de menú principal<br>
+Entonces se despliegan las opciones de navegación a las distintas secciones.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-07</td><td>visitante</td><td>Baja</td><td>EP-08</td></tr><tr><th>Title</th><td colspan="3">Visualización del Pie de página</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>visitante</b>, quiero <b>ver un pie de página organizado con accesos directos e información de contacto</b>, para así <b>encontrar información adicional rápidamente</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Contenido completo del pie de página</b><br>
+Dado que que un visitante se desplaza hasta el final de la plataforma informativa<br>
+Cuando llega al pie de página<br>
+Entonces debe ver una sección con enlaces a Términos y Condiciones y Política de Privacidad<br>
+Y debe encontrar información de contacto<br>
+Y enlaces a las redes sociales de la empresa.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-08</td><td>potencial cliente</td><td>Media</td><td>EP-08</td></tr><tr><th>Title</th><td colspan="3">Ver Información del Startup</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>potencial cliente</b>, quiero <b>conocer información sobre la empresa desarrolladora</b>, para así <b>evaluar su credibilidad y confiabilidad</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Acceso a información corporativa</b><br>
+Dado que que un visitante navega por la plataforma informativa<br>
+Cuando se desplaza a la sección sobre la empresa<br>
+Entonces debe encontrar información clara sobre la startup y el equipo fundador<br>
+Y la información debe transmitir profesionalidad y confianza.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-09</td><td>visitante interesado</td><td>Media</td><td>EP-08</td></tr><tr><th>Title</th><td colspan="3">Conocer la Misión de la Startup</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>visitante interesado</b>, quiero <b>conocer la misión de la empresa</b>, para así <b>entender sus valores y propósito</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Visibilidad de la declaración de misión</b><br>
+Dado que que un visitante navega por la sección sobre la empresa<br>
+Cuando busca información sobre los propósitos de la empresa<br>
+Entonces debe encontrar claramente destacada la declaración de misión<br>
+Y esta debe estar redactada de forma concisa y comprensible.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-10</td><td>visitante interesado</td><td>Media</td><td>EP-08</td></tr><tr><th>Title</th><td colspan="3">Conocer la Visión de la Startup</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>visitante interesado</b>, quiero <b>conocer la visión de la empresa</b>, para así <b>entender sus objetivos a largo plazo y su proyección de futuro</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Visibilidad de la declaración de visión</b><br>
+Dado que que un visitante navega por la sección sobre la empresa<br>
+Cuando busca información sobre las metas futuras de la empresa<br>
+Entonces debe encontrar claramente destacada la declaración de visión<br>
+Y esta debe estar redactada de forma inspiradora y orientada al futuro.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-11</td><td>visitante interesado</td><td>Media</td><td>EP-08</td></tr><tr><th>Title</th><td colspan="3">Conocer más a fondo los servicios que ofrecen</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>visitante interesado</b>, quiero <b>conocer de manera más específica los servicios que ofrecen por medio de capturas de pantallas</b>, para así <b>comprender su solución y decidir si optar por ella</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Visualización de la solución en acción</b><br>
+Dado que que un visitante se encuentra en la sección de características o servicios<br>
+Cuando explora cómo funciona la plataforma<br>
+Entonces visualiza representaciones gráficas o capturas de pantalla de la aplicación<br>
+Y estas imágenes ilustran las funcionalidades clave del sistema.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-12</td><td>visitante interesado</td><td>Media</td><td>EP-08</td></tr><tr><th>Title</th><td colspan="3">Ver planes de suscripción disponibles</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>visitante interesado</b>, quiero <b>ver una sección clara que me presente los planes de suscripción disponibles, separados por "Planes para Técnicos" y "Planes para Propietarios"</b>, para así <b>comparar fácilmente sus características y precios</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Comparación de planes para Propietarios</b><br>
+Dado que que un visitante está interesado en los planes para Propietarios<br>
+Cuando accede a la sección de planes<br>
+Entonces visualiza una comparativa entre el plan Básico y el plan Premium<br>
+Y puede identificar claramente los límites y beneficios de cada uno.
+</li><li><b>Escenario #2: Visualización de planes para Técnicos</b><br>
+Dado que que un visitante está interesado en los planes para Técnicos<br>
+Cuando accede a la sección de planes<br>
+Entonces visualiza la oferta de planes de suscripción para su rol<br>
+Y comprende los beneficios asociados a cada nivel.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-13</td><td>dueño de hogar</td><td>Media</td><td>EP-01</td></tr><tr><th>Title</th><td colspan="3">Registro de cuentas como Dueño de Hogar</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>dueño de hogar</b>, quiero <b>registrarme para tener una cuenta en la aplicación</b>, para así <b>gestionar los componentes eléctricos de mi vivienda</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Selección de rol de usuario</b><br>
+Dado que que una persona no registrada accede a la funcionalidad de registro<br>
+Cuando selecciona el rol "Dueño de Hogar"<br>
+Entonces el sistema le presenta los campos requeridos para ese rol.
+</li><li><b>Escenario #2: Registro exitoso con datos válidos</b><br>
+Dado que que un futuro dueño de hogar ha completado todos los campos obligatorios con información válida<br>
+Cuando solicita el registro de su cuenta<br>
+Entonces el sistema crea una cuenta de usuario con el rol "Propietario"<br>
+Y le informa que se ha enviado una comunicación para verificar su cuenta.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-14</td><td>dueño o representante de empresa</td><td>Media</td><td>EP-01</td></tr><tr><th>Title</th><td colspan="3">Registro de cuentas como Dueño de Empresa</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>dueño o representante de empresa</b>, quiero <b>registrarme para tener una cuenta en la aplicación</b>, para así <b>gestionar los componentes eléctricos de mis instalaciones comerciales</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Selección de rol de usuario</b><br>
+Dado que que una persona no registrada accede a la funcionalidad de registro<br>
+Cuando selecciona el rol "Dueño de Empresa"<br>
+Entonces el sistema le presenta los campos requeridos para ese rol, incluyendo el nombre de la empresa.
+</li><li><b>Escenario #2: Registro exitoso con datos válidos</b><br>
+Dado que que un futuro dueño de empresa ha completado todos los campos obligatorios con información válida<br>
+Cuando solicita el registro de su cuenta<br>
+Entonces el sistema crea una cuenta de usuario con el rol "Propietario" de tipo PYME<br>
+Y le informa que se ha enviado una comunicación para verificar su cuenta.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-15</td><td>Técnico de componentes eléctricos y/o servicios</td><td>Media</td><td>EP-01</td></tr><tr><th>Title</th><td colspan="3">Registro de cuentas para Técnicos</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>Técnico de componentes eléctricos y/o servicios</b>, quiero <b>registrarme para tener una cuenta en la aplicación</b>, para así <b>ofrecer mis productos y servicios a los usuarios</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Selección de rol de usuario</b><br>
+Dado que que una persona no registrada accede a la funcionalidad de registro<br>
+Cuando selecciona el rol "Técnico"<br>
+Entonces el sistema le presenta los campos requeridos para el perfil profesional.
+</li><li><b>Escenario #2: Registro exitoso con datos válidos</b><br>
+Dado que que un futuro técnico ha completado todos los campos obligatorios con información válida<br>
+Cuando solicita el registro de su cuenta<br>
+Entonces el sistema crea una cuenta de usuario con el rol "Técnico"<br>
+Y le informa que se ha enviado una comunicación para verificar su cuenta.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-16</td><td>usuario</td><td>Baja</td><td>EP-01</td></tr><tr><th>Title</th><td colspan="3">Verificación de cuenta por correo electrónico</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>usuario</b>, quiero <b>verificar mi cuenta a través de un enlace enviado por correo electrónico</b>, para así <b>confirmar mi identidad</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Envío de comunicación de verificación</b><br>
+Dado que que un usuario se ha registrado exitosamente<br>
+Cuando el proceso de registro finaliza<br>
+Entonces el sistema envía una comunicación electrónica a la dirección proporcionada<br>
+Y la comunicación contiene una instrucción y un medio único para verificar la cuenta.
+</li><li><b>Escenario #2: Verificación exitosa de cuenta</b><br>
+Dado que que un usuario ha recibido la comunicación de verificación<br>
+Cuando utiliza el medio de verificación proporcionado<br>
+Entonces su cuenta es marcada como verificada en el sistema<br>
+Y se le notifica que la verificación fue exitosa.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-17</td><td>usuario registrado</td><td>Baja</td><td>EP-01</td></tr><tr><th>Title</th><td colspan="3">Inicio de sesión de usuarios</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>usuario registrado</b>, quiero <b>iniciar sesión en la aplicación con mis credenciales</b>, para así <b>acceder a mi cuenta y utilizar las funcionalidades de la plataforma</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Inicio de sesión exitoso con credenciales válidas</b><br>
+Dado que que un usuario registrado y verificado se encuentra en la funcionalidad de acceso<br>
+Cuando ingresa sus credenciales correctas y solicita el acceso<br>
+Entonces el sistema valida las credenciales<br>
+Y le concede acceso a su panel personalizado según su rol.
+</li><li><b>Escenario #2: Intento de inicio de sesión con credenciales inválidas</b><br>
+Dado que que un usuario se encuentra en la funcionalidad de acceso<br>
+Cuando ingresa un correo electrónico y/o contraseña incorrectos<br>
+Entonces el sistema le niega el acceso<br>
+Y le informa que las credenciales son inválidas.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-18</td><td>usuario</td><td>Baja</td><td>EP-02</td></tr><tr><th>Title</th><td colspan="3">Validación de datos de registro</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>usuario</b>, quiero <b>recibir retroalimentación inmediata sobre la validez de los datos que ingresó durante el registro</b>, para así <b>corregir errores rápidamente</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Validación de formato de correo electrónico</b><br>
+Dado que que un usuario está completando el formulario de registro<br>
+Cuando ingresa un texto en el campo de correo electrónico que no tiene un formato válido<br>
+Entonces el sistema le informa que el formato del correo no es válido.
+</li><li><b>Escenario #2: Validación de correo electrónico ya registrado</b><br>
+Dado que que un usuario está en el formulario de registro<br>
+Cuando ingresa un correo electrónico que ya está registrado en el sistema<br>
+Entonces el sistema le informa que la dirección de correo ya está en uso.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-19</td><td>usuario</td><td>Baja</td><td>EP-02</td></tr><tr><th>Title</th><td colspan="3">Mensajes de éxito retroalimentación de registro</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>usuario</b>, quiero <b>recibir mensajes claros y accesibles al completar el registro sobre éxito</b>, para así <b>entender fácilmente el resultado de mis acciones</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Mensaje de éxito al completar el registro</b><br>
+Dado que que el usuario ha completado correctamente el proceso de registro<br>
+Cuando el sistema procesa la solicitud con éxito<br>
+Entonces el sistema muestra un mensaje de confirmación<br>
+Y informa sobre el siguiente paso (verificación de correo).
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-20</td><td>usuario</td><td>Baja</td><td>EP-02</td></tr><tr><th>Title</th><td colspan="3">Mensajes de error retroalimentación de registro</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>usuario</b>, quiero <b>recibir mensajes claros y accesibles al completar el registro sobre cualquier error a la hora de completar el formulario</b>, para así <b>entender fácilmente el resultado de mis acciones y saber cómo proceder</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Mensaje de error por problemas del sistema</b><br>
+Dado que que el usuario ha solicitado completar su registro<br>
+Cuando ocurre un error del sistema durante el procesamiento<br>
+Entonces el sistema muestra un mensaje de error genérico<br>
+Y informa que puede intentarlo de nuevo<br>
+Y los datos ingresados se conservan para facilitar un nuevo intento.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-21</td><td>usuario registrado</td><td>Baja</td><td>EP-03</td></tr><tr><th>Title</th><td colspan="3">Recuperación de Contraseña</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>usuario registrado</b>, quiero <b>recuperar mi contraseña en caso de olvidarla</b>, para así <b>volver a acceder a mi cuenta de manera segura</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Solicitud de recuperación con correo válido</b><br>
+Dado que que un usuario se encuentra en la página de recuperación de contraseña<br>
+Cuando ingresa el correo electrónico asociado a su cuenta<br>
+Entonces el sistema envía un correo con instrucciones y un enlace único de restablecimiento<br>
+Y muestra un mensaje de confirmación indicando que revise su correo.
+</li><li><b>Escenario #2: Finalización exitosa del restablecimiento</b><br>
+Dado que que un usuario ha seguido el enlace de restablecimiento<br>
+Cuando ingresa y confirma una nueva contraseña que cumple los requisitos de seguridad<br>
+Entonces la contraseña es actualizada en el sistema<br>
+Y recibe un mensaje de confirmación del cambio exitoso.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-22</td><td>usuario autenticado</td><td>Baja</td><td>EP-03</td></tr><tr><th>Title</th><td colspan="3">Cierre de Sesión</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>usuario autenticado</b>, quiero <b>cerrar mi sesión de forma segura</b>, para así <b>proteger mi cuenta cuando termine de usar la aplicación</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Cierre de sesión voluntario</b><br>
+Dado que que un usuario está autenticado en la aplicación<br>
+Cuando selecciona la opción de cierre de sesión<br>
+Entonces su sesión es terminada de forma segura<br>
+Y es redirigido a una pantalla pública (inicio de sesión o landing page).
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-23</td><td>propietario registrado</td><td>Baja</td><td>EP-03</td></tr><tr><th>Title</th><td colspan="3">Visualización de Perfil de Propietario</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>propietario registrado</b>, quiero <b>visualizar mi perfil</b>, para así <b>revisar mi información personal y preferencias almacenadas en el sistema</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Acceso al perfil personal</b><br>
+Dado que que un Propietario está autenticado en el sistema<br>
+Cuando solicita visualizar su perfil<br>
+Entonces se le presenta su información personal registrada, como nombre, correo y teléfono<br>
+Y visualiza sus preferencias de notificación configuradas.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-24</td><td>propietario registrado</td><td>Baja</td><td>EP-03</td></tr><tr><th>Title</th><td colspan="3">Edición de Perfil de Propietario</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>propietario registrado</b>, quiero <b>editar mi información personal y preferencias</b>, para así <b>mantener mi perfil actualizado y tener más control sobre este</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Edición exitosa de información personal</b><br>
+Dado que que un Propietario está en la funcionalidad de edición de perfil<br>
+Cuando modifica su información personal (ej. teléfono) y guarda los cambios<br>
+Entonces sus cambios se almacenan en el sistema<br>
+Y observa un mensaje de confirmación.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-25</td><td>Técnico registrado</td><td>Baja</td><td>EP-03</td></tr><tr><th>Title</th><td colspan="3">Visualización de Perfil de Técnico</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>Técnico registrado</b>, quiero <b>visualizar mi perfil profesional</b>, para así <b>revisar cómo se presenta mi información y servicios a los clientes potenciales</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Acceso al perfil profesional</b><br>
+Dado que que un Técnico está autenticado en el sistema<br>
+Cuando solicita visualizar su perfil<br>
+Entonces se le presenta su información profesional tal como la verían los clientes<br>
+Y puede revisar su descripción, certificaciones, portafolio y zonas de cobertura.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-26</td><td>Técnico registrado</td><td>Baja</td><td>EP-03</td></tr><tr><th>Title</th><td colspan="3">Edición de Perfil de Técnico</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>Técnico registrado</b>, quiero <b>editar mi información profesional, certificaciones y servicios ofrecidos</b>, para así <b>mantener mi perfil actualizado y atractivo para los clientes</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Edición de información profesional</b><br>
+Dado que que un Técnico está en la funcionalidad de edición de perfil<br>
+Cuando modifica su descripción, información de contacto o especialidades y guarda los cambios<br>
+Entonces sus cambios se almacenan y se reflejan en su perfil público.
+</li><li><b>Escenario #2: Gestión de certificaciones</b><br>
+Dado que que un Técnico está editando su perfil<br>
+Cuando añade una nueva certificación con su respectivo documento<br>
+Entonces la certificación se añade a su perfil y queda pendiente de validación.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-27</td><td>usuario de la plataforma</td><td>Media</td><td>EP-03</td></tr><tr><th>Title</th><td colspan="3">Entrar a un dashboard Personalizado</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>usuario de la plataforma</b>, quiero <b>acceder a un dashboard personalizado al iniciar sesión</b>, para así <b>visualizar de forma inmediata la información relevante según mi rol y actividad reciente</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Visualización del dashboard para Propietario</b><br>
+Dado que que un Propietario inicia sesión<br>
+Cuando accede a su panel principal<br>
+Entonces visualiza un resumen de sus servicios activos, sus próximas citas y notificaciones recientes.
+</li><li><b>Escenario #2: Visualización del dashboard para Técnico</b><br>
+Dado que que un Técnico inicia sesión<br>
+Cuando accede a su panel principal<br>
+Entonces visualiza su agenda de servicios del día, solicitudes pendientes y un resumen de sus estadísticas recientes.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-28</td><td>Técnico de servicios eléctricos</td><td>Baja</td><td>EP-07</td></tr><tr><th>Title</th><td colspan="3">Crear Portafolio Digital con Evidencias de Trabajo</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>Técnico de servicios eléctricos</b>, quiero <b>crear un portafolio digital dentro de mi perfil que incluya fotos, descripciones y referencias de trabajos anteriores</b>, para así <b>mostrar mi experiencia y generar mayor confianza en potenciales clientes</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Añadir un nuevo trabajo al portafolio</b><br>
+Dado que que un Técnico está gestionando su perfil<br>
+Cuando accede a la sección de Portafolio y añade un nuevo trabajo con imágenes y descripción<br>
+Entonces el trabajo se guarda y se muestra en su perfil público.
+</li><li><b>Escenario #2: Organización del portafolio</b><br>
+Dado que que un Técnico tiene varios trabajos en su portafolio<br>
+Cuando organiza sus trabajos por categorías<br>
+Entonces los cambios se reflejan en la vista pública, permitiendo a los clientes filtrar por dichas categorías.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-29</td><td>técnico registrado</td><td>Alta</td><td>EP-06</td></tr><tr><th>Title</th><td colspan="3">Configuración de Zona de Cobertura Geográfica</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>técnico registrado</b>, quiero <b>configurar mi zona de cobertura geográfica especificando radio de acción y ubicaciones donde ofrezco servicios</b>, para así <b>recibir solicitudes solo de clientes dentro de mi área de trabajo</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Definición de una zona de cobertura</b><br>
+Dado que que un Técnico está configurando su perfil operativo<br>
+Cuando define una o más áreas geográficas donde presta servicios<br>
+Entonces el sistema almacena estas zonas<br>
+Y las utilizará para filtrar las solicitudes de servicio que puede recibir.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-30</td><td>usuario de la plataforma</td><td>Media</td><td>EP-03</td></tr><tr><th>Title</th><td colspan="3">Configuración de Notificaciones Personalizadas</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>usuario de la plataforma</b>, quiero <b>configurar mis preferencias de notificaciones (email, SMS, push) y frecuencia</b>, para así <b>recibir información relevante sin ser saturado de mensajes</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Ajuste de preferencias de notificación</b><br>
+Dado que que un usuario (Propietario o Técnico) está en la configuración de su cuenta<br>
+Cuando ajusta qué tipo de notificaciones desea recibir y por qué canal (ej. email)<br>
+Entonces el sistema guarda sus preferencias<br>
+Y las futuras notificaciones se enviarán de acuerdo a esta configuración.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-31</td><td>técnico</td><td>Alta</td><td>EP-10</td></tr><tr><th>Title</th><td colspan="3">Crear Componente Eléctrico</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>técnico</b>, quiero <b>registrar nuevos componentes eléctricos en mi inventario</b>, para así <b>mantener un inventario completo de mi infraestructura eléctrica</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Registro de un nuevo componente</b><br>
+Dado que que un Técnico está gestionando su inventario<br>
+Cuando proporciona la información de un nuevo componente (nombre, marca, etc.)<br>
+Entonces el sistema registra el nuevo componente en el inventario del técnico.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-32</td><td>técnico</td><td>Alta</td><td>EP-10</td></tr><tr><th>Title</th><td colspan="3">Editar Componente Eléctrico</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>técnico</b>, quiero <b>modificar la información de los componentes eléctricos registrados</b>, para así <b>mantener actualizada la información técnica y de consumo</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Actualización de datos técnicos</b><br>
+Dado que que un Técnico visualiza su inventario<br>
+Cuando selecciona un componente y modifica sus características<br>
+Entonces los cambios se guardan correctamente.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-33</td><td>técnico</td><td>Alta</td><td>EP-10</td></tr><tr><th>Title</th><td colspan="3">Eliminar Componente Eléctrico</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>técnico</b>, quiero <b>eliminar componentes eléctricos de mi inventario</b>, para así <b>mantener actualizada mi configuración cuando retire o reemplace equipos</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Eliminación de componente</b><br>
+Dado que que un Técnico visualiza su inventario<br>
+Cuando selecciona un componente y solicita su eliminación<br>
+Entonces el sistema solicita confirmación<br>
+Y elimina el componente del inventario activo tras la confirmación.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-34</td><td>propietario</td><td>Alta</td><td>EP-10</td></tr><tr><th>Title</th><td colspan="3">Registro de Propiedad (Propietario)</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>propietario</b>, quiero <b>registrar una nueva propiedad en el sistema, incluyendo su dirección y geolocalización</b>, para así <b>solicitar servicios para ella</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Añadir una nueva propiedad</b><br>
+Dado que que un Propietario está gestionando sus activos<br>
+Cuando proporciona la información de una nueva propiedad, incluyendo su dirección<br>
+Entonces el sistema registra la propiedad y la asocia a su cuenta<br>
+Y la propiedad queda disponible para solicitar servicios.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-35</td><td>propietario</td><td>Media</td><td>EP-10</td></tr><tr><th>Title</th><td colspan="3">Edición de Información de Propiedad (Propietario)</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>propietario</b>, quiero <b>editar la información de mis propiedades registradas (ej. dirección, características)</b>, para así <b>mantenerla actualizada</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Actualización de datos de una propiedad</b><br>
+Dado que que un Propietario visualiza sus propiedades registradas<br>
+Cuando selecciona una propiedad y modifica su información<br>
+Entonces los cambios se guardan correctamente.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-36</td><td>propietario</td><td>Media</td><td>EP-10</td></tr><tr><th>Title</th><td colspan="3">Eliminación de Propiedad (Propietario)</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>propietario</b>, quiero <b>eliminar una propiedad de mi cuenta</b>, para así <b>registrar otra propiedad</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Eliminación de una propiedad</b><br>
+Dado que que un Propietario visualiza sus propiedades registradas<br>
+Cuando selecciona una propiedad y solicita su eliminación<br>
+Entonces el sistema solicita confirmación<br>
+Y elimina la propiedad de su cuenta tras la confirmación.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-37</td><td>Técnico</td><td>Alta</td><td>EP-10</td></tr><tr><th>Title</th><td colspan="3">Registro de Inventario de Componentes (Técnico)</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>Técnico</b>, quiero <b>registrar los componentes eléctricos que tengo en mi inventario, incluyendo cantidad y costo</b>, para así <b>controlar mi stock</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Añadir un componente al inventario con stock</b><br>
+Dado que que un Técnico está gestionando su inventario<br>
+Cuando registra un nuevo tipo de componente y especifica la cantidad inicial y el costo<br>
+Entonces el componente se añade a su inventario con el stock correspondiente.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-38</td><td>Técnico</td><td>Alta</td><td>EP-10</td></tr><tr><th>Title</th><td colspan="3">Actualización de Stock de Componentes (Técnico)</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>Técnico</b>, quiero <b>actualizar las cantidades de mis componentes en inventario después de una compra o uso en un servicio</b>, para así <b>mantener la precisión del stock</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Ajuste manual de stock</b><br>
+Dado que que un Técnico está gestionando su inventario<br>
+Cuando selecciona un componente y ajusta la cantidad de stock manualmente (ej. por una nueva compra)<br>
+Entonces la cantidad de stock del componente se actualiza.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-39</td><td>Técnico</td><td>Alta</td><td>EP-10</td></tr><tr><th>Title</th><td colspan="3">Configuración de Alertas de Stock Mínimo (Técnico)</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>Técnico</b>, quiero <b>definir umbrales de stock mínimo para mis componentes y recibir alertas cuando el stock alcance ese nivel</b>, para así <b>planificar reposiciones</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Establecer un umbral de stock mínimo</b><br>
+Dado que que un Técnico está gestionando un componente en su inventario<br>
+Cuando establece un umbral numérico de stock mínimo para ese componente<br>
+Entonces el sistema guarda esta configuración.
+</li><li><b>Escenario #2: Recepción de alerta</b><br>
+Dado que que un componente tiene un umbral de stock mínimo configurado<br>
+Cuando el stock de ese componente baja hasta o por debajo del umbral<br>
+Entonces el sistema envía una notificación al Técnico informando de la situación.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-40</td><td>propietario de PyME</td><td>Media</td><td>EP-04</td></tr><tr><th>Title</th><td colspan="3">Contratación de Servicios Eléctricos mediante Wizard</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>propietario de PyME</b>, quiero <b>contar con un proceso guiado paso a paso para contratar servicios eléctricos</b>, para así <b>solucionar mis problemas de forma rápida y sin complicaciones</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Completar proceso guiado</b><br>
+Dado que que un Propietario inicia el proceso de contratación<br>
+Cuando completa todos los pasos requeridos en el asistente (selección de propiedad, servicio, etc.)<br>
+Entonces el sistema genera una solicitud de servicio<br>
+Y le confirma que la solicitud ha sido creada y está pendiente de asignación.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-41</td><td>propietario con múltiples propiedades</td><td>Media</td><td>EP-04</td></tr><tr><th>Title</th><td colspan="3">Selección de Propiedad</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>propietario con múltiples propiedades</b>, quiero <b>seleccionar la propiedad específica donde necesito el servicio</b>, para así <b>que el sistema asigne al técnico más cercano a esa ubicación</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Selección de propiedad en la solicitud</b><br>
+Dado que que un Propietario con más de una propiedad inicia una solicitud de servicio<br>
+Cuando el sistema le solicita indicar para qué propiedad es el servicio<br>
+Entonces puede seleccionar una de sus propiedades registradas<br>
+Y la ubicación de esa propiedad será utilizada para la asignación del técnico.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-42</td><td>propietario solicitando un servicio</td><td>Media</td><td>EP-04</td></tr><tr><th>Title</th><td colspan="3">Carga Manual de Datos de Recibos Eléctricos (3-6 recibos)</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>propietario solicitando un servicio</b>, quiero <b>ingresar manualmente los datos clave de mi último recibo eléctrico durante el proceso de solicitud</b>, para así <b>registrar mi historial de consumo y permitir análisis a largo plazo en mi panel de Analytics</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Ingreso de datos del recibo</b><br>
+Dado que que un Propietario está en el proceso de solicitar un servicio<br>
+Cuando ingresa los datos de consumo (kWh, monto, período) de su recibo eléctrico<br>
+Entonces el sistema valida y asocia esta información a la solicitud<br>
+Y los datos quedan almacenados para su futuro análisis de consumo.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-43</td><td>propietario que ya ha seleccionado un servicio</td><td>Media</td><td>EP-04</td></tr><tr><th>Title</th><td colspan="3">Descripción Detallada del Problema Eléctrico</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>propietario que ya ha seleccionado un servicio</b>, quiero <b>añadir una descripción detallada de mi problema</b>, para así <b>que el técnico asignado conozca el contexto específico antes de su llegada</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Añadir detalles a la solicitud</b><br>
+Dado que que un Propietario está creando una solicitud de servicio<br>
+Cuando proporciona texto adicional describiendo el problema<br>
+Entonces esta descripción se adjunta a la solicitud y será visible para el técnico que sea asignado.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-44</td><td>propietario</td><td>Alta</td><td>EP-04</td></tr><tr><th>Title</th><td colspan="3">Selección de Servicio Específico del Catálogo</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>propietario</b>, después de seleccionar mi propiedad, quiero <b>ver una lista de servicios específicos disponibles en mi zona (ej: 'Instalación de tomacorriente', 'Diagnóstico General') y seleccionar el que necesito</b>, para así <b>que el sistema sepa exactamente qué trabajo solicitar y pueda automatizar la asignación</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Selección de un servicio del catálogo</b><br>
+Dado que que un Propietario ha seleccionado la propiedad para el servicio<br>
+Cuando el sistema le presenta el catálogo de servicios disponibles en su zona<br>
+Entonces puede seleccionar un servicio específico de la lista<br>
+Y la solicitud queda vinculada a ese servicio del catálogo.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-45</td><td>cliente</td><td>Alta</td><td>EP-04</td></tr><tr><th>Title</th><td colspan="3">Cancelación de servicios programados</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>cliente</b>, quiero <b>cancelar un servicio programado con anticipación</b>, para así <b>evitar cargos innecesarios</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Cancelación dentro del plazo permitido</b><br>
+Dado que que un Propietario tiene un servicio programado<br>
+Cuando solicita cancelarlo dentro del plazo permitido por las políticas<br>
+Entonces el sistema procesa la cancelación sin penalización<br>
+Y notifica tanto al Propietario como al Técnico asignado.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-46</td><td>propietario</td><td>Media</td><td>EP-04</td></tr><tr><th>Title</th><td colspan="3">Notificación de Asignación Automática de Técnico (Propietario)</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>propietario</b>, después de que mi solicitud de servicio es asignada automáticamente, quiero <b>recibir una notificación con la información del técnico asignado</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Recepción de notificación de asignación</b><br>
+Dado que que un Propietario ha creado una solicitud de servicio<br>
+Cuando el sistema asigna automáticamente un Técnico al servicio<br>
+Entonces el Propietario recibe una notificación<br>
+Y la notificación contiene la información del perfil del Técnico asignado.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-47</td><td>cliente</td><td>Alta</td><td>EP-05</td></tr><tr><th>Title</th><td colspan="3">Historial de servicios contratados</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>cliente</b>, quiero <b>ver un historial de los servicios que he contratado anteriormente</b>, para así <b>referencia futura</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Visualización de historial de servicios</b><br>
+Dado que que un Propietario accede a su historial de servicios<br>
+Cuando no aplica ningún filtro<br>
+Entonces visualiza todos los servicios contratados ordenados cronológicamente<br>
+Y para cada servicio puede ver detalles como fecha, técnico y estado.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-48</td><td>técnico registrado</td><td>Alta</td><td>EP-06</td></tr><tr><th>Title</th><td colspan="3">Configurar Horarios de Trabajo Semanales</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>técnico registrado</b>, quiero <b>configurar mis horarios de trabajo por día de la semana (ej: Lunes 8AM-6PM, Martes 10AM-4PM) y definir la duración promedio que me toma cada tipo de servicio</b>, para así <b>que el sistema pueda asignarme automáticamente trabajos solo en mis horarios laborales disponibles</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Establecer disponibilidad semanal</b><br>
+Dado que que un Técnico está configurando su agenda<br>
+Cuando define sus horas de trabajo para cada día de la semana<br>
+Entonces el sistema guarda esta disponibilidad como su horario laboral estándar<br>
+Y lo usará como criterio para la asignación automática de servicios.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-49</td><td>técnico registrado</td><td>Alta</td><td>EP-06</td></tr><tr><th>Title</th><td colspan="3">Modificar Horarios de Trabajo Existentes</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>técnico registrado</b>, quiero <b>modificar mis horarios de trabajo ya configurados (cambiar horas de inicio/fin, días laborales)</b>, para así <b>ajustar mi disponibilidad según cambios en mi situación personal o comercial</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Ajustar disponibilidad semanal</b><br>
+Dado que que un Técnico tiene un horario de trabajo configurado<br>
+Cuando modifica las horas de inicio o fin de un día laboral y guarda los cambios<br>
+Entonces el sistema actualiza su horario laboral estándar.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-50</td><td>técnico registrado</td><td>Alta</td><td>EP-06</td></tr><tr><th>Title</th><td colspan="3">Bloquear Fechas y Horarios Específicos</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>técnico registrado</b>, quiero <b>bloquear fechas específicas (vacaciones, emergencias) o horarios puntuales (citas médicas, otros compromisos) en mi calendario</b>, para así <b>evitar que el sistema me asigne trabajos durante esos períodos</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Bloquear un período de tiempo</b><br>
+Dado que que un Técnico está gestionando su agenda<br>
+Cuando selecciona una fecha o un rango de horas y lo marca como no disponible<br>
+Entonces el sistema registra este bloqueo<br>
+Y no le asignará servicios durante ese período.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-51</td><td>técnico registrado</td><td>Alta</td><td>EP-06</td></tr><tr><th>Title</th><td colspan="3">Visualizar Agenda de Trabajos Asignados Automáticamente</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>técnico registrado</b>, quiero <b>visualizar en un calendario todos los trabajos que el sistema me ha asignado automáticamente dentro de mis horarios disponibles</b>, para así <b>planificar mi día y ver mi carga de trabajo semanal</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Vista de agenda con trabajos asignados</b><br>
+Dado que que un Técnico accede a su agenda<br>
+Cuando tiene trabajos que le han sido asignados<br>
+Entonces visualiza estos trabajos en una vista de calendario<br>
+Y puede ver los detalles de cada servicio programado.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-52</td><td>técnico registrado</td><td>Media</td><td>EP-06</td></tr><tr><th>Title</th><td colspan="3">Configurar Tiempo de Traslado Entre Servicios</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>técnico registrado</b>, quiero <b>configurar el tiempo promedio que necesito para trasladarme entre ubicaciones en mi zona de cobertura</b>, para así <b>que el sistema considere estos intervalos al asignarme trabajos consecutivos</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Configurar buffer de traslado</b><br>
+Dado que que un Técnico está configurando su agenda<br>
+Cuando define un tiempo promedio de traslado (ej. 30 minutos)<br>
+Entonces el sistema considerará este intervalo de tiempo entre servicios consecutivos al momento de la asignación automática.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-53</td><td>técnico registrado</td><td>Alta</td><td>EP-11</td></tr><tr><th>Title</th><td colspan="3">Crear Servicios en Catálogo con Recetas de Componentes</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>técnico registrado</b>, quiero <b>crear nuevos servicios en mi catálogo especificando qué componentes eléctricos exactos necesito y en qué cantidades (receta)</b>, para así <b>que el sistema verifique automáticamente si tengo stock suficiente antes de asignarme ese tipo de trabajo</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Crear un servicio con receta</b><br>
+Dado que que un Técnico está gestionando su catálogo<br>
+Cuando crea un nuevo servicio y le asocia una "receta" (lista de componentes y cantidades de su inventario)<br>
+Entonces el servicio se guarda con su receta de componentes asociada<br>
+Y el sistema usará esta receta para validar el stock antes de la asignación.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-54</td><td>técnico registrado</td><td>Alta</td><td>EP-11</td></tr><tr><th>Title</th><td colspan="3">Modificar Servicios y sus Recetas de Componentes</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>técnico registrado</b>, quiero <b>modificar los servicios existentes en mi catálogo (precio, descripción, componentes necesarios)</b>, para así <b>mantener actualizada mi oferta y las recetas de materiales</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Actualizar una receta de servicio</b><br>
+Dado que que un Técnico está editando un servicio existente con receta<br>
+Cuando modifica la lista de componentes o sus cantidades<br>
+Entonces la receta del servicio se actualiza.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-55</td><td>técnico registrado</td><td>Alta</td><td>EP-11</td></tr><tr><th>Title</th><td colspan="3">Eliminar Servicios del Catálogo</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>técnico registrado</b>, quiero <b>eliminar servicios que ya no ofrezco de mi catálogo</b>, para así <b>evitar que el sistema me asigne trabajos que no puedo realizar</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Eliminación de un servicio</b><br>
+Dado que que un Técnico visualiza su catálogo de servicios<br>
+Cuando selecciona un servicio y solicita su eliminación<br>
+Entonces el servicio se elimina y ya no será ofrecido a los clientes.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-56</td><td>técnico registrado</td><td>Media</td><td>EP-06</td></tr><tr><th>Title</th><td colspan="3">Establecimiento Precios por Tipo de Servicio y Zona</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>técnico registrado</b>, quiero <b>establecer precios diferenciados por tipo de servicio y opcionalmente por zona dentro de mi área de cobertura</b>, para así <b>tener una estructura tarifaria clara y rentable</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Definir precio de un servicio</b><br>
+Dado que que un Técnico está creando o editando un servicio<br>
+Cuando establece un precio base para dicho servicio<br>
+Entonces ese precio se mostrará a los clientes como referencia.
+</li><li><b>Escenario #2: Definir precio diferenciado por zona (opcional)</b><br>
+Dado que que un Técnico ha definido múltiples zonas de cobertura<br>
+Cuando edita un servicio<br>
+Entonces puede opcionalmente establecer un precio diferente para una zona específica.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-57</td><td>propietario con suscripción Premium</td><td>Baja</td><td>EP-04</td></tr><tr><th>Title</th><td colspan="3">Beneficio de Solicitud Prioritaria</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>propietario con suscripción Premium</b>, al crear una solicitud de servicio, quiero <b>tener disponible y activar la opción de "marcar como prioritaria"</b>, para así <b>que mi solicitud tenga preferencia en el sistema de asignación y así resolver mi problema más rápidamente</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Marcar solicitud como prioritaria</b><br>
+Dado que que un Propietario con plan Premium está creando una solicitud<br>
+Cuando activa la opción de solicitud prioritaria<br>
+Entonces la solicitud es creada y marcada con alta prioridad para el proceso de asignación.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-58</td><td>propietario del plan Básico</td><td>Media</td><td>EP-04</td></tr><tr><th>Title</th><td colspan="3">Notificación de Límite de Solicitudes Alcanzado</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>propietario del plan Básico</b>, al intentar crear una solicitud que excede mi límite mensual (2), quiero <b>ser notificado claramente por el sistema y ver una opción directa para mejorar mi plan a Premium</b>, para así <b>entender las reglas del plan gratuito y continuar usando el servicio si lo necesito</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Bloqueo por límite de solicitudes</b><br>
+Dado que que un Propietario con plan Básico ya ha alcanzado su límite de solicitudes mensuales<br>
+Cuando intenta crear una nueva solicitud de servicio<br>
+Entonces el sistema le impide continuar<br>
+Y le informa que ha alcanzado su límite<br>
+Y le presenta la opción de actualizar a un plan superior.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-59</td><td>propietario y técnico</td><td>Media</td><td>EP-04</td></tr><tr><th>Title</th><td colspan="3">Seguimiento de Estados de Servicio en Tiempo Real</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>propietario y técnico</b>, quiero <b>ver el estado actual del servicio (programado, confirmado, en progreso, completado) actualizado en tiempo real</b>, para así <b>estar informado sobre el progreso del trabajo</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Visualización del estado del servicio</b><br>
+Dado que que un servicio ha sido asignado<br>
+Cuando el Propietario o el Técnico consultan los detalles del servicio<br>
+Entonces visualizan el estado actual del mismo (ej. "Programado").
+</li><li><b>Escenario #2: Actualización del estado</b><br>
+Dado que que un Técnico está ejecutando un servicio<br>
+Cuando actualiza el estado del servicio a "En Progreso"<br>
+Entonces el nuevo estado es visible tanto para él como para el Propietario.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-60</td><td>técnico ejecutando un servicio</td><td>Media</td><td>EP-07</td></tr><tr><th>Title</th><td colspan="3">Registro Fotográfico de Trabajos (Antes/Después)</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>técnico ejecutando un servicio</b>, quiero <b>tomar y subir fotografías del área de trabajo antes y después de la intervención</b>, para así <b>documentar el trabajo realizado y protegerme ante reclamos</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Adjuntar evidencia fotográfica</b><br>
+Dado que que un Técnico está gestionando un servicio activo<br>
+Cuando sube fotografías correspondientes al "antes" y "después" del trabajo<br>
+Entonces las imágenes quedan asociadas al registro del servicio como evidencia.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-61</td><td>técnico completando un servicio</td><td>Media</td><td>EP-07</td></tr><tr><th>Title</th><td colspan="3">Generación de Reportes Técnicos Estructurados</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>técnico completando un servicio</b>, quiero <b>generar un reporte técnico estructurado que incluya los componentes utilizados de la 'receta' original, los procedimientos realizados y recomendaciones</b>, para así <b>profesionalizar mi servicio y dejar constancia del trabajo</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Generar un reporte de servicio</b><br>
+Dado que que un Técnico ha completado un servicio<br>
+Cuando finaliza el trabajo y accede a la funcionalidad de reporte<br>
+Entonces puede documentar los componentes utilizados, el trabajo realizado y las recomendaciones para el cliente<br>
+Y este reporte queda asociado al historial del servicio.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-62</td><td>técnico que completa un servicio</td><td>Alta</td><td>EP-06</td></tr><tr><th>Title</th><td colspan="3">Actualización Automática de Inventario Post-Servicio</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>técnico que completa un servicio</b>, quiero <b>que el sistema descuente automáticamente del mi inventario los componentes que marqué como utilizados en el reporte técnico</b>, para así <b>mantener mi stock actualizado sin trabajo manual</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Descuento automático de stock</b><br>
+Dado que que un Técnico ha completado un servicio que tenía una "receta" de componentes<br>
+Cuando marca el servicio como "Completado" y confirma los componentes utilizados en el reporte<br>
+Entonces el sistema descuenta automáticamente las cantidades de esos componentes de su inventario.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-63</td><td>Técnico</td><td>Media</td><td>EP-06</td></tr><tr><th>Title</th><td colspan="3">Historial de Clientes Atendidos</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>Técnico</b>, quiero <b>acceder a un historial detallado de los clientes que he atendido</b>, para así <b>dar seguimiento a relaciones profesionales y mejorar mi servicio basado en experiencias previas</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Consulta de historial de clientes</b><br>
+Dado que que un Técnico ha completado servicios<br>
+Cuando accede a su historial de clientes<br>
+Entonces puede visualizar un listado de todos los clientes atendidos<br>
+Y para cada cliente, puede ver los servicios prestados.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-64</td><td>usuario</td><td>Baja</td><td>EP-07</td></tr><tr><th>Title</th><td colspan="3">Sistema de Calificación Post-Servicio</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>usuario</b>, quiero <b>calificar y dejar reseñas sobre los servicios que he utilizado</b>, para así <b>compartir mi experiencia con otros usuarios y proporcionar retroalimentación a los Técnicos</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Calificación del servicio</b><br>
+Dado que que un Propietario ha recibido un servicio que ya fue marcado como "Completado"<br>
+Cuando completa el formulario de calificación (puntuación y comentarios)<br>
+Entonces el sistema registra su calificación y la asocia al servicio y al perfil del Técnico.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-65</td><td>usuario</td><td>Baja</td><td>EP-07</td></tr><tr><th>Title</th><td colspan="3">Visualización de Calificaciones y Reseñas</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>usuario</b>, quiero <b>ver las calificaciones y reseñas dejadas por otros usuarios</b>, para así <b>tomar decisiones informadas sobre qué servicios utilizar</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Consulta de la reputación de un técnico</b><br>
+Dado que que un Propietario está explorando el perfil de un Técnico<br>
+Cuando accede a la sección de reseñas<br>
+Entonces visualiza la calificación promedio y los comentarios dejados por otros usuarios.
+</li></ul></td></tr><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr><tr><td>US-66</td><td>Técnico</td><td>Baja</td><td>EP-07</td></tr><tr><th>Title</th><td colspan="3">Retroalimentación directa de servicios</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>Técnico</b>, quiero <b>recibir retroalimentación directa sobre mis servicios</b>, para así <b>mejorar mi oferta</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario #1: Revisión de valoraciones recibidas</b><br>
+Dado que que un Técnico ha recibido valoraciones por sus servicios<br>
+Cuando accede a su sección de retroalimentación<br>
+Entonces puede ver todas las valoraciones recibidas de sus clientes<br>
+Y puede identificar los aspectos mejor y peor valorados.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-01</td><td>desarrollador</td><td>Alta</td><td>EP-12</td></tr><tr><th>Title</th><td colspan="3">Registrar Propiedad</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear un endpoint POST para registrar una propiedad asociada a un propietario</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Registro exitoso</b><br>
+Dado que el usuario está autenticado<br>
+Cuando envía un request POST con todos los datos válidos de su propiedad<br>
+Entonces el sistema responde con un estado 201 Created<br>
+Y el cuerpo de la respuesta incluye la propiedad recién creada.
+</li><li><b>Escenario 2: Faltan datos obligatorios</b><br>
+Dado que el usuario omite el campo "dirección"<br>
+Cuando intenta registrar la propiedad<br>
+Entonces el sistema responde con un error 400 Bad Request y un mensaje de validación.
+</li><li><b>Escenario 3: Usuario no autenticado</b><br>
+Dado que un usuario no autenticado intenta acceder al endpoint<br>
+Cuando envía un request POST<br>
+Entonces el sistema responde con un error 401 Unauthorized.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-02</td><td>desarrollador</td><td>Alta</td><td>EP-12</td></tr><tr><th>Title</th><td colspan="3">Obtener Propiedades por Propietario</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear un endpoint GET para listar todas las propiedades registradas por un propietario</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Propietario con propiedades</b><br>
+Dado que el propietario está autenticado y tiene propiedades registradas<br>
+Cuando consulta el endpoint<br>
+Entonces se devuelve un estado 200 OK y una lista con sus propiedades.
+</li><li><b>Escenario 2: Propietario sin propiedades</b><br>
+Dado que el propietario está autenticado pero no tiene propiedades registradas<br>
+Cuando consulta el endpoint<br>
+Entonces se devuelve un estado 200 OK y una lista vacía [].
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-03</td><td>desarrollador</td><td>Alta</td><td>EP-13</td></tr><tr><th>Title</th><td colspan="3">Crear Componente</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear un endpoint POST para que el técnico registre un nuevo componente en su inventario</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Creación exitosa</b><br>
+Dado que un técnico autenticado envía la información completa del componente<br>
+Cuando se recibe el request POST<br>
+Entonces el sistema responde con 201 Created y el nuevo componente.
+</li><li><b>Escenario 2: Componente duplicado</b><br>
+Dado que el técnico intenta crear un componente con un nombre que ya existe en su inventario<br>
+Cuando envía el request<br>
+Entonces el sistema responde con 409 Conflict y un mensaje de error.
+</li><li><b>Escenario 3: Acceso no autorizado por rol</b><br>
+Dado que un usuario con rol "Propietario" intenta crear un componente<br>
+Cuando envía el request<br>
+Entonces el sistema responde con un error 403 Forbidden.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-04</td><td>desarrollador</td><td>Alta</td><td>EP-13</td></tr><tr><th>Title</th><td colspan="3">Actualizar Stock de Componente</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear un endpoint PATCH para actualizar el stock de un componente del inventario del técnico</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Actualización exitosa</b><br>
+Dado que un técnico quiere modificar la cantidad de un componente existente<br>
+Cuando envía un nuevo valor de stock<br>
+Entonces se responde con 200 OK y se actualiza el stock en la base de datos.
+</li><li><b>Escenario 2: Componente inexistente</b><br>
+Dado que el técnico intenta actualizar un componente con un ID que no existe<br>
+Cuando envía el request<br>
+Entonces el sistema responde con un error 404 Not Found.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-05</td><td>desarrollador</td><td>Alta</td><td>EP-13</td></tr><tr><th>Title</th><td colspan="3">Crear Servicio de Técnico</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear un endpoint POST para que el técnico defina un nuevo servicio en su catálogo, incluyendo su "receta" de componentes</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Creación exitosa</b><br>
+Dado que un técnico autenticado envía datos válidos para un nuevo servicio y su receta<br>
+Cuando se recibe la solicitud POST<br>
+Entonces el sistema responde con 201 Created y el nuevo servicio.
+</li><li><b>Escenario 2: Faltan datos obligatorios</b><br>
+Dado que el técnico envía los datos del servicio pero sin la "receta"<br>
+Cuando se recibe la solicitud POST<br>
+Entonces el sistema responde con 400 Bad Request y un error de validación.
+</li><li><b>Escenario 3: Componente de la receta no existe</b><br>
+Dado que el técnico incluye en la receta un ID de componente que no es válido<br>
+Cuando se recibe la solicitud POST<br>
+Entonces el sistema responde con 400 Bad Request y un error específico.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-06</td><td>desarrollador</td><td>Alta</td><td>EP-14</td></tr><tr><th>Title</th><td colspan="3">Obtener Servicios por Zona</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear un endpoint GET que devuelva los servicios disponibles en una zona geográfica específica</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Servicios encontrados</b><br>
+Dado que un propietario consulta una zona con cobertura de técnicos<br>
+Cuando el frontend consulta con la ubicación de la propiedad<br>
+Entonces el sistema devuelve 200 OK y una lista de servicios únicos.
+</li><li><b>Escenario 2: Zona sin cobertura</b><br>
+Dado que la ubicación de la propiedad no está en la zona de cobertura de ningún técnico<br>
+Cuando se realiza la consulta<br>
+Entonces el sistema responde con 200 OK y una lista vacía [].
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-07</td><td>desarrollador</td><td>Alta</td><td>EP-14</td></tr><tr><th>Title</th><td colspan="3">Iniciar Flujo de Solicitud</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear un endpoint que valide el plan del propietario al iniciar una solicitud</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Usuario gratuito dentro del límite</b><br>
+Dado que un propietario con plan gratuito ha hecho 1 solicitud este mes<br>
+Cuando inicia una nueva solicitud<br>
+Entonces el sistema responde 200 OK y le permite continuar.
+</li><li><b>Escenario 2: Usuario gratuito alcanza el límite</b><br>
+Dado que el propietario con plan gratuito ya ha hecho 2 solicitudes este mes<br>
+Cuando inicia una nueva solicitud<br>
+Entonces el sistema responde 403 Forbidden y sugiere actualizar a Premium.
+</li><li><b>Escenario 3: Usuario Premium sin límites</b><br>
+Dado que un propietario con plan Premium ha hecho 5 solicitudes este mes<br>
+Cuando inicia una nueva solicitud<br>
+Entonces el sistema responde 200 OK y le permite continuar.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-08</td><td>desarrollador</td><td>Alta</td><td>EP-14</td></tr><tr><th>Title</th><td colspan="3">Enviar Solicitud de Servicio</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear un endpoint POST que registre los detalles de una solicitud de servicio</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Envío exitoso</b><br>
+Dado que el propietario ha completado el asistente<br>
+Cuando envía los datos finales de la solicitud<br>
+Entonces el sistema responde 201 Created y guarda la solicitud.
+</li><li><b>Escenario 2: Faltan datos de recibo</b><br>
+Dado que se omiten datos obligatorios del recibo<br>
+Cuando se envía la solicitud<br>
+Entonces el sistema responde 400 Bad Request con un error de validación.
+</li><li><b>Escenario 3: Usuario gratuito intenta usar prioridad</b><br>
+Dado que un propietario con plan gratuito marca la solicitud como prioritaria<br>
+Cuando envía la solicitud<br>
+Entonces el sistema responde 403 Forbidden y un mensaje de error.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-09</td><td>desarrollador</td><td>Alta</td><td>EP-14</td></tr><tr><th>Title</th><td colspan="3">Asignar Técnico Automáticamente</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>implementar la lógica para asignar automáticamente un técnico a una solicitud</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Asignación exitosa</b><br>
+Dado que hay una solicitud pendiente y un técnico compatible<br>
+Cuando se activa el proceso de asignación<br>
+Entonces se asigna el técnico a la solicitud y se actualiza su estado a "asignado".
+</li><li><b>Escenario 2: Ningún técnico compatible</b><br>
+Dado que ningún técnico cumple con los criterios de stock o agenda<br>
+Cuando se intenta asignar<br>
+Entonces la solicitud permanece en estado "pendiente" y se registra el fallo.
+</li><li><b>Escenario 3: Asignación con prioridad</b><br>
+Dado que hay una solicitud normal y una prioritaria, y un solo técnico disponible<br>
+Cuando se activa la asignación<br>
+Entonces el sistema asigna el técnico a la solicitud prioritaria primero.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-10</td><td>desarrollador</td><td>Alta</td><td>EP-13</td></tr><tr><th>Title</th><td colspan="3">Actualización Automática de Stock</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear un listener que reaccione al evento "Servicio Completado" para descontar el stock</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Descuento exitoso</b><br>
+Dado que un servicio es "Completado" y se publica el evento con los componentes usados<br>
+Cuando el listener recibe el evento<br>
+Entonces el sistema actualiza el inventario del técnico correctamente.
+</li><li><b>Escenario 2: El evento no contiene componentes</b><br>
+Dado que se recibe un evento "Servicio Completado" sin componentes listados<br>
+Cuando el listener lo procesa<br>
+Entonces el proceso termina exitosamente sin realizar cambios en el inventario.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-11</td><td>desarrollador</td><td>Baja</td><td>EP-15</td></tr><tr><th>Title</th><td colspan="3">Enviar Evaluación de Servicio</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear un endpoint POST para registrar una evaluación</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Evaluación exitosa</b><br>
+Dado que un servicio está "Completado"<br>
+Cuando el usuario envía una evaluación válida<br>
+Entonces se responde 201 Created y se guarda la evaluación.
+</li><li><b>Escenario 2: Servicio no completado</b><br>
+Dado que un usuario intenta evaluar un servicio "En progreso"<br>
+Cuando se envía el request<br>
+Entonces el sistema responde 403 Forbidden y un mensaje adecuado.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-12</td><td>desarrollador</td><td>Baja</td><td>EP-15</td></tr><tr><th>Title</th><td colspan="3">Obtener Evaluaciones por Técnico</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear un endpoint GET para obtener las evaluaciones de un técnico</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Técnico con evaluaciones</b><br>
+Dado que un técnico tiene evaluaciones registradas<br>
+Cuando se hace la consulta<br>
+Entonces el sistema responde 200 OK con la lista de evaluaciones.
+</li><li><b>Escenario 2: Técnico sin evaluaciones</b><br>
+Dado que el técnico aún no ha recibido evaluaciones<br>
+Cuando se hace la consulta<br>
+Entonces el sistema responde 200 OK con una lista vacía.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-13</td><td>desarrollador</td><td>Alta</td><td>EP-00</td></tr><tr><th>Title</th><td colspan="3">Conectar a Base de Datos</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>configurar la conexión a la base de datos PostgreSQL</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Conexión exitosa</b><br>
+Dado que las credenciales de la base de datos son correctas<br>
+Cuando se levanta el servidor<br>
+Entonces la conexión se establece sin errores.
+</li><li><b>Escenario 2: Credenciales incorrectas</b><br>
+Dado que la contraseña de la base de datos es incorrecta<br>
+Cuando el servidor intenta conectarse<br>
+Entonces el sistema lanza un error de autenticación y detiene el arranque.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-14</td><td>desarrollador</td><td>Baja</td><td>EP-09</td></tr><tr><th>Title</th><td colspan="3">Listener de Webhook de Stripe</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear un endpoint para recibir y procesar webhooks de Stripe</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Suscripción exitosa</b><br>
+Dado que un usuario completa un pago en Stripe<br>
+Cuando Stripe envía el evento "checkout.session.completed"<br>
+Entonces el sistema valida la firma y actualiza el estado del usuario a "Premium".
+</li><li><b>Escenario 2: Firma de Webhook inválida</b><br>
+Dado que se recibe un request con una firma de Stripe incorrecta<br>
+Cuando el sistema intenta validar el evento<br>
+Entonces rechaza el request con un error 400 Bad Request.
+</li><li><b>Escenario 3: Evento de cancelación de suscripción</b><br>
+Dado que un usuario cancela su plan desde el portal de Stripe<br>
+Cuando Stripe envía el evento "customer.subscription.deleted"<br>
+Entonces el sistema actualiza el estado del usuario a "Básico".
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-15</td><td>desarrollador</td><td>Baja</td><td>EP-09</td></tr><tr><th>Title</th><td colspan="3">Reinicio Mensual de Contador</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear una tarea programada (cron job) que se ejecute mensualmente</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Reseteo exitoso</b><br>
+Dado que es el primer día del mes<br>
+Cuando se ejecuta la tarea<br>
+Entonces el sistema reinicia el contador de solicitudes de todos los usuarios del plan gratuito.
+</li><li><b>Escenario 2: Tarea se ejecuta en día incorrecto</b><br>
+Dado que no es el primer día del mes<br>
+Cuando la tarea se ejecuta (por un error o test)<br>
+Entonces el proceso termina sin realizar ninguna acción.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-16</td><td>desarrollador</td><td>Baja</td><td>EP-09</td></tr><tr><th>Title</th><td colspan="3">Sesión de Portal de Stripe</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear un endpoint que genere una sesión para el Portal de Cliente de Stripe</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Generación exitosa</b><br>
+Dado que un usuario Premium autenticado solicita gestionar su plan<br>
+Cuando se consulta el endpoint<br>
+Entonces se genera y devuelve una URL única para el portal de Stripe.
+</li><li><b>Escenario 2: Usuario no suscrito</b><br>
+Dado que un usuario del plan gratuito intenta acceder al portal<br>
+Cuando se consulta el endpoint<br>
+Entonces el sistema responde 403 Forbidden.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-17</td><td>desarrollador</td><td>Baja</td><td>EP-01</td></tr><tr><th>Title</th><td colspan="3">Endpoint de Autenticación JWT</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear un endpoint de login que genere tokens JWT para permitir la autenticación segura de usuarios</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Login exitoso</b><br>
+Dado que se envía POST /api/auth/login con email y password válidos<br>
+Cuando se procesa la petición<br>
+Entonces el sistema retorna un token JWT<br>
+Y el token incluye el rol del usuario<br>
+Y retorna código 200.
+</li><li><b>Escenario 2: Credenciales inválidas</b><br>
+Dado que se envía POST /api/auth/login con credenciales incorrectas<br>
+Cuando se procesa la petición<br>
+Entonces el sistema retorna error 401<br>
+Y retorna mensaje de error apropiado.
+</li><li><b>Escenario 3: Validación de token</b><br>
+Dado que se envía una petición con token JWT en header Authorization<br>
+Cuando se valida el token<br>
+Entonces el sistema verifica la firma del token<br>
+Y retorna la información del usuario si es válido.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-18</td><td>desarrollador</td><td>Baja</td><td>EP-01</td></tr><tr><th>Title</th><td colspan="3">Endpoint de Registro de Usuarios</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear endpoints de registro diferenciados para permitir el registro de propietarios y técnicos</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Registro exitoso de propietario</b><br>
+Dado que se envía POST /api/auth/register/owner con datos válidos<br>
+Cuando se procesa la petición<br>
+Entonces el sistema crea el usuario con rol "owner"<br>
+Y encripta la contraseña<br>
+Y retorna código 201<br>
+Y retorna el usuario creado (sin contraseña).
+</li><li><b>Escenario 2: Registro exitoso de técnico</b><br>
+Dado que se envía POST /api/auth/register/technician con datos válidos<br>
+Cuando se procesa la petición<br>
+Entonces el sistema crea el usuario con rol "technician"<br>
+Y almacena las certificaciones básicas<br>
+Y retorna código 201.
+</li><li><b>Escenario 3: Email duplicado</b><br>
+Dado que se intenta registrar con email ya existente<br>
+Cuando se procesa la petición<br>
+Entonces el sistema retorna error 409<br>
+Y retorna mensaje indicando email duplicado.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-19</td><td>desarrollador</td><td>Baja</td><td>EP-02</td></tr><tr><th>Title</th><td colspan="3">Verificación de Email</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear endpoints para verificar emails de usuarios para completar el proceso de registro</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Generar token de verificación</b><br>
+Dado que se registra un nuevo usuario<br>
+Cuando se completa el registro<br>
+Entonces el sistema genera un token de verificación<br>
+Y almacena el token en base de datos<br>
+Y marca el usuario como "no verificado".
+</li><li><b>Escenario 2: Verificar email</b><br>
+Dado que se envía GET /api/auth/verify/{token}<br>
+Cuando se procesa la petición con token válido<br>
+Entonces el sistema marca el usuario como verificado<br>
+Y retorna código 200<br>
+Y retorna mensaje de confirmación.
+</li><li><b>Escenario 3: Token inválido</b><br>
+Dado que se envía un token de verificación inválido<br>
+Cuando se procesa la petición<br>
+Entonces el sistema retorna error 400<br>
+Y retorna mensaje de token inválido.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-20</td><td>desarrollador</td><td>Baja</td><td>EP-03</td></tr><tr><th>Title</th><td colspan="3">Middleware de Autorización</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear middleware de autorización para controlar acceso a endpoints según roles de usuario</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Acceso autorizado</b><br>
+Dado que un usuario con rol correcto accede a un endpoint protegido<br>
+Cuando el middleware verifica los permisos<br>
+Entonces el sistema permite continuar con la petición<br>
+Y pasa al siguiente middleware o controlador.
+</li><li><b>Escenario 2: Acceso denegado por rol</b><br>
+Dado que un usuario sin permisos accede a endpoint restringido<br>
+Cuando el middleware verifica los permisos<br>
+Entonces el sistema retorna error 403<br>
+Y retorna mensaje de acceso denegado.
+</li><li><b>Escenario 3: Token faltante</b><br>
+Dado que se accede a endpoint protegido sin token<br>
+Cuando el middleware verifica autenticación<br>
+Entonces el sistema retorna error 401<br>
+Y retorna mensaje de token requerido.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-21</td><td>desarrollador</td><td>Baja</td><td>EP-03</td></tr><tr><th>Title</th><td colspan="3">Recuperación de Contraseña</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear endpoints para recuperación de contraseña para permitir a usuarios restablecer sus credenciales</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Solicitar recuperación</b><br>
+Dado que se envía POST /api/auth/forgot-password con email válido<br>
+Cuando se procesa la petición<br>
+Entonces el sistema genera un token de recuperación<br>
+Y almacena el token con expiración<br>
+Y retorna código 200.
+</li><li><b>Escenario 2: Restablecer contraseña</b><br>
+Dado que se envía POST /api/auth/reset-password con token y nueva contraseña<br>
+Cuando se procesa la petición con token válido<br>
+Entonces el sistema actualiza la contraseña encriptada<br>
+Y elimina el token de recuperación<br>
+Y retorna código 200.
+</li><li><b>Escenario 3: Token expirado</b><br>
+Dado que se intenta usar un token de recuperación expirado<br>
+Cuando se procesa la petición<br>
+Entonces el sistema retorna error 400<br>
+Y retorna mensaje de token expirado.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-22</td><td>desarrollador</td><td>Baja</td><td>EP-03</td></tr><tr><th>Title</th><td colspan="3">Endpoints de Gestión de Perfiles</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear endpoints CRUD para gestión de perfiles para permitir a usuarios actualizar su información personal</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Obtener perfil</b><br>
+Dado que se envía GET /api/users/profile con token válido<br>
+Cuando se procesa la petición<br>
+Entonces el sistema retorna la información del usuario<br>
+Y omite campos sensibles como contraseña<br>
+Y retorna código 200.
+</li><li><b>Escenario 2: Actualizar perfil</b><br>
+Dado que se envía PUT /api/users/profile con datos válidos<br>
+Cuando se procesa la petición<br>
+Entonces el sistema actualiza los campos permitidos<br>
+Y retorna el perfil actualizado<br>
+Y retorna código 200.
+</li><li><b>Escenario 3: Datos inválidos</b><br>
+Dado que se envían datos inválidos en actualización<br>
+Cuando se validan los datos<br>
+Entonces el sistema retorna error 400<br>
+Y retorna lista de errores de validación por campo.
+</li></ul></td></tr><tr><th>Story ID</th><th>Role</th><th>Priority</th><th>Epic</th></tr><tr><td>TS-23</td><td>desarrollador</td><td>Baja</td><td>EP-04</td></tr><tr><th>Title</th><td colspan="3">Sistema de Notificaciones Básico</td></tr><tr><th colspan=4>Description</th></tr><tr><td colspan=4>
+Como un <b>desarrollador</b>, quiero <b>crear un servicio básico de notificaciones para enviar emails simples a los usuarios</b>.
+</td></tr><tr><th colspan=4>Acceptance Criteria</th></tr><tr><td colspan=4><ul><li><b>Escenario 1: Enviar email simple</b><br>
+Dado que se requiere enviar un email<br>
+Cuando se llama al servicio de notificaciones<br>
+Entonces el sistema envía el email usando configuración SMTP<br>
+Y registra el envío en logs<br>
+Y retorna confirmación de envío.
+</li><li><b>Escenario 2: Configurar preferencias</b><br>
+Dado que se envía PUT /api/users/notifications con preferencias<br>
+Cuando se procesa la petición<br>
+Entonces el sistema actualiza las preferencias del usuario<br>
+Y retorna código 200.
+</li><li><b>Escenario 3: Error en envío</b><br>
+Dado que falla el envío de email<br>
+Cuando se detecta el error<br>
+Entonces el sistema registra el error en logs<br>
+Y retorna error apropiado al llamador.
+</li></ul></td></tr></table>
 
 
 ## 3.3. Product Backlog
 
 El Product Backlog reúne y prioriza las historias de usuario identificadas para ElectroLink. Los elementos de prioridad alta se atienden primero porque sostienen los procesos principales de registro de activos, contratación, agenda y gestión de servicios. Las estimaciones iniciales utilizan puntos de historia y pueden ajustarse durante el refinamiento del equipo.
 
-| Orden | Story ID | Título | Epic | Prioridad | Story Points |
+| Orden|Story ID|Título|Epic|Prioridad|Story Points |
 |---:|---|---|---|---|---:|
-| 1 | US-05 | Navegación sin errores | EP-08 | Alta | 5 |
-| 2 | US-29 | Configuración de zona de cobertura geográfica | EP-06 | Alta | 8 |
-| 3 | US-31 | Crear componente eléctrico | EP-10 | Alta | 5 |
-| 4 | US-32 | Editar componente eléctrico | EP-10 | Alta | 5 |
-| 5 | US-33 | Eliminar componente eléctrico | EP-10 | Alta | 3 |
-| 6 | US-34 | Registro de propiedad | EP-10 | Alta | 5 |
-| 7 | US-37 | Registro de inventario de componentes | EP-10 | Alta | 8 |
-| 8 | US-38 | Actualización de stock de componentes | EP-10 | Alta | 5 |
-| 9 | US-39 | Alertas de stock mínimo | EP-10 | Alta | 5 |
-| 10 | US-44 | Selección de servicio del catálogo | EP-04 | Alta | 5 |
-| 11 | US-45 | Cancelación de servicios programados | EP-04 | Alta | 5 |
-| 12 | US-47 | Historial de servicios contratados | EP-05 | Alta | 5 |
-| 13 | US-48 | Configurar horarios semanales | EP-06 | Alta | 5 |
-| 14 | US-49 | Modificar horarios de trabajo | EP-06 | Alta | 3 |
-| 15 | US-50 | Bloquear fechas y horarios | EP-06 | Alta | 5 |
-| 16 | US-51 | Visualizar agenda de trabajos asignados | EP-06 | Alta | 8 |
-| 17 | US-53 | Crear servicios con recetas de componentes | EP-11 | Alta | 8 |
-| 18 | US-54 | Modificar servicios y recetas | EP-11 | Alta | 5 |
-| 19 | US-55 | Eliminar servicios del catálogo | EP-11 | Alta | 3 |
-| 20 | US-62 | Actualización de inventario posterior al servicio | EP-06 | Alta | 8 |
-| 21 | US-01 | Visualización de características y beneficios | EP-08 | Media | 3 |
-| 22 | US-02 | Visualización de testimonios | EP-08 | Media | 3 |
-| 23 | US-03 | Adaptabilidad a diferentes dispositivos | EP-08 | Media | 5 |
-| 24 | US-04 | Visualización de una sección principal | EP-08 | Media | 3 |
-| 25 | US-08 | Información de la startup | EP-08 | Media | 2 |
-| 26 | US-09 | Misión de la startup | EP-08 | Media | 2 |
-| 27 | US-10 | Visión de la startup | EP-08 | Media | 2 |
-| 28 | US-11 | Información detallada de los servicios | EP-08 | Media | 3 |
-| 29 | US-12 | Planes de suscripción disponibles | EP-08 | Media | 3 |
-| 30 | US-13 | Registro de cuenta como dueño de hogar | EP-01 | Media | 5 |
-| 31 | US-14 | Registro de cuenta como dueño de empresa | EP-01 | Media | 5 |
-| 32 | US-15 | Registro de cuenta para técnicos | EP-01 | Media | 5 |
-| 33 | US-27 | Dashboard personalizado | EP-03 | Media | 8 |
-| 34 | US-30 | Notificaciones personalizadas | EP-03 | Media | 5 |
-| 35 | US-35 | Edición de propiedad | EP-10 | Media | 3 |
-| 36 | US-36 | Eliminación de propiedad | EP-10 | Media | 3 |
-| 37 | US-40 | Contratación mediante asistente guiado | EP-04 | Media | 8 |
-| 38 | US-41 | Selección de propiedad | EP-04 | Media | 3 |
-| 39 | US-42 | Carga manual de recibos eléctricos | EP-04 | Media | 5 |
-| 40 | US-43 | Descripción detallada del problema | EP-04 | Media | 3 |
-| 41 | US-46 | Notificación de asignación de técnico | EP-04 | Media | 5 |
-| 42 | US-52 | Configurar tiempo de traslado | EP-06 | Media | 3 |
-| 43 | US-56 | Precios por tipo de servicio y zona | EP-06 | Media | 5 |
-| 44 | US-58 | Notificación de límite de solicitudes | EP-04 | Media | 3 |
-| 45 | US-59 | Seguimiento de estados del servicio | EP-04 | Media | 8 |
-| 46 | US-60 | Registro fotográfico antes y después | EP-07 | Media | 5 |
-| 47 | US-61 | Reportes técnicos estructurados | EP-07 | Media | 8 |
-| 48 | US-63 | Historial de clientes atendidos | EP-06 | Media | 5 |
-| 49 | US-06 | Navegación mediante encabezado | EP-08 | Baja | 2 |
-| 50 | US-07 | Visualización del pie de página | EP-08 | Baja | 2 |
-| 51 | US-16 | Verificación de cuenta por correo | EP-01 | Baja | 5 |
-| 52 | US-17 | Inicio de sesión | EP-01 | Baja | 5 |
-| 53 | US-18 | Validación de datos de registro | EP-02 | Baja | 3 |
-| 54 | US-19 | Mensajes de éxito del registro | EP-02 | Baja | 2 |
-| 55 | US-20 | Mensajes de error del registro | EP-02 | Baja | 2 |
-| 56 | US-21 | Recuperación de contraseña | EP-03 | Baja | 5 |
-| 57 | US-22 | Cierre de sesión | EP-03 | Baja | 2 |
-| 58 | US-23 | Visualización del perfil de propietario | EP-03 | Baja | 3 |
-| 59 | US-24 | Edición del perfil de propietario | EP-03 | Baja | 3 |
-| 60 | US-25 | Visualización del perfil de técnico | EP-03 | Baja | 3 |
-| 61 | US-26 | Edición del perfil de técnico | EP-03 | Baja | 3 |
-| 62 | US-28 | Portafolio digital con evidencias | EP-07 | Baja | 5 |
-| 63 | US-57 | Beneficio de solicitud prioritaria | EP-04 | Baja | 3 |
-| 64 | US-64 | Calificación posterior al servicio | EP-07 | Baja | 3 |
-| 65 | US-65 | Visualización de calificaciones y reseñas | EP-07 | Baja | 3 |
-| 66 | US-66 | Retroalimentación directa del servicio | EP-07 | Baja | 3 |
+| 1|US-05|Navegación sin errores|EP-08|Alta|5 |
+| 2|US-29|Configuración de zona de cobertura geográfica|EP-06|Alta|8 |
+| 3|US-31|Crear componente eléctrico|EP-10|Alta|5 |
+| 4|US-32|Editar componente eléctrico|EP-10|Alta|5 |
+| 5|US-33|Eliminar componente eléctrico|EP-10|Alta|3 |
+| 6|US-34|Registro de propiedad|EP-10|Alta|5 |
+| 7|US-37|Registro de inventario de componentes|EP-10|Alta|8 |
+| 8|US-38|Actualización de stock de componentes|EP-10|Alta|5 |
+| 9|US-39|Alertas de stock mínimo|EP-10|Alta|5 |
+| 10|US-44|Selección de servicio del catálogo|EP-04|Alta|5 |
+| 11|US-45|Cancelación de servicios programados|EP-04|Alta|5 |
+| 12|US-47|Historial de servicios contratados|EP-05|Alta|5 |
+| 13|US-48|Configurar horarios semanales|EP-06|Alta|5 |
+| 14|US-49|Modificar horarios de trabajo|EP-06|Alta|3 |
+| 15|US-50|Bloquear fechas y horarios|EP-06|Alta|5 |
+| 16|US-51|Visualizar agenda de trabajos asignados|EP-06|Alta|8 |
+| 17|US-53|Crear servicios con recetas de componentes|EP-11|Alta|8 |
+| 18|US-54|Modificar servicios y recetas|EP-11|Alta|5 |
+| 19|US-55|Eliminar servicios del catálogo|EP-11|Alta|3 |
+| 20|US-62|Actualización de inventario posterior al servicio|EP-06|Alta|8 |
+| 21|US-01|Visualización de características y beneficios|EP-08|Media|3 |
+| 22|US-02|Visualización de testimonios|EP-08|Media|3 |
+| 23|US-03|Adaptabilidad a diferentes dispositivos|EP-08|Media|5 |
+| 24|US-04|Visualización de una sección principal|EP-08|Media|3 |
+| 25|US-08|Información de la startup|EP-08|Media|2 |
+| 26|US-09|Misión de la startup|EP-08|Media|2 |
+| 27|US-10|Visión de la startup|EP-08|Media|2 |
+| 28|US-11|Información detallada de los servicios|EP-08|Media|3 |
+| 29|US-12|Planes de suscripción disponibles|EP-08|Media|3 |
+| 30|US-13|Registro de cuenta como dueño de hogar|EP-01|Media|5 |
+| 31|US-14|Registro de cuenta como dueño de empresa|EP-01|Media|5 |
+| 32|US-15|Registro de cuenta para técnicos|EP-01|Media|5 |
+| 33|US-27|Dashboard personalizado|EP-03|Media|8 |
+| 34|US-30|Notificaciones personalizadas|EP-03|Media|5 |
+| 35|US-35|Edición de propiedad|EP-10|Media|3 |
+| 36|US-36|Eliminación de propiedad|EP-10|Media|3 |
+| 37|US-40|Contratación mediante asistente guiado|EP-04|Media|8 |
+| 38|US-41|Selección de propiedad|EP-04|Media|3 |
+| 39|US-42|Carga manual de recibos eléctricos|EP-04|Media|5 |
+| 40|US-43|Descripción detallada del problema|EP-04|Media|3 |
+| 41|US-46|Notificación de asignación de técnico|EP-04|Media|5 |
+| 42|US-52|Configurar tiempo de traslado|EP-06|Media|3 |
+| 43|US-56|Precios por tipo de servicio y zona|EP-06|Media|5 |
+| 44|US-58|Notificación de límite de solicitudes|EP-04|Media|3 |
+| 45|US-59|Seguimiento de estados del servicio|EP-04|Media|8 |
+| 46|US-60|Registro fotográfico antes y después|EP-07|Media|5 |
+| 47|US-61|Reportes técnicos estructurados|EP-07|Media|8 |
+| 48|US-63|Historial de clientes atendidos|EP-06|Media|5 |
+| 49|US-06|Navegación mediante encabezado|EP-08|Baja|2 |
+| 50|US-07|Visualización del pie de página|EP-08|Baja|2 |
+| 51|US-16|Verificación de cuenta por correo|EP-01|Baja|5 |
+| 52|US-17|Inicio de sesión|EP-01|Baja|5 |
+| 53|US-18|Validación de datos de registro|EP-02|Baja|3 |
+| 54|US-19|Mensajes de éxito del registro|EP-02|Baja|2 |
+| 55|US-20|Mensajes de error del registro|EP-02|Baja|2 |
+| 56|US-21|Recuperación de contraseña|EP-03|Baja|5 |
+| 57|US-22|Cierre de sesión|EP-03|Baja|2 |
+| 58|US-23|Visualización del perfil de propietario|EP-03|Baja|3 |
+| 59|US-24|Edición del perfil de propietario|EP-03|Baja|3 |
+| 60|US-25|Visualización del perfil de técnico|EP-03|Baja|3 |
+| 61|US-26|Edición del perfil de técnico|EP-03|Baja|3 |
+| 62|US-28|Portafolio digital con evidencias|EP-07|Baja|5 |
+| 63|US-57|Beneficio de solicitud prioritaria|EP-04|Baja|3 |
+| 64|US-64|Calificación posterior al servicio|EP-07|Baja|3 |
+| 65|US-65|Visualización de calificaciones y reseñas|EP-07|Baja|3 |
+| 66|US-66|Retroalimentación directa del servicio|EP-07|Baja|3 |
 
 El tablero de Product Backlog de ElectroLink en Trello: https://trello.com/b/vEA621A6/electrolink-product-backlog, refleja este mismo conjunto de historias y utiliza las columnas **Product Backlog**, **Sprint Backlog**, **En progreso**, **En revisión** y **Terminado**.
 
@@ -5224,14 +2078,14 @@ El logotipo combina el nombre ElectroLink con un símbolo reconocible. La versi�
 
 #### Paleta cromática
 
-| Color | Código | Aplicación principal |
+| Color|Código|Aplicación principal |
 |---|---|---|
-| Azul institucional | `#0B5CAD` | Botones primarios, encabezados y navegación |
-| Celeste | `#3DADFF` | Acentos, enlaces y estados informativos |
-| Azul muy claro | `#E8EEF7` | Fondos secundarios y tarjetas |
-| Amarillo suave | `#FFE492` | Destacados y llamados de atención |
-| Azul grisáceo | `#2E3A59` | Texto principal e iconografía |
-| Blanco | `#FFFFFF` | Superficies y contraste |
+| Azul institucional|`#0B5CAD`|Botones primarios, encabezados y navegación |
+| Celeste|`#3DADFF`|Acentos, enlaces y estados informativos |
+| Azul muy claro|`#E8EEF7`|Fondos secundarios y tarjetas |
+| Amarillo suave|`#FFE492`|Destacados y llamados de atención |
+| Azul grisáceo|`#2E3A59`|Texto principal e iconografía |
+| Blanco|`#FFFFFF`|Superficies y contraste |
 
 #### Tipografía e iconografía
 
@@ -5271,31 +2125,31 @@ Se utiliza una organización jerárquica complementada por categorías. Desde el
 
 Las etiquetas se redactan con vocabulario cotidiano y orientado a la acción. Se evitan términos técnicos internos y se mantiene el mismo nombre para una función en todas las plataformas.
 
-| Etiqueta | Significado |
+| Etiqueta|Significado |
 |---|---|
-| Inicio | Resumen de actividad y accesos frecuentes |
-| Servicios | Categorías y prestaciones disponibles |
-| Técnicos | Profesionales que pueden atender una solicitud |
-| Solicitudes | Servicios pedidos y su estado actual |
-| Agenda | Fechas disponibles y atenciones programadas |
-| Historial | Trabajos concluidos o cancelados |
-| Suscripción | Plan y beneficios del técnico |
-| Perfil | Datos personales, preferencias y seguridad |
-| Ayuda | Preguntas frecuentes y canales de soporte |
-| Cerrar sesión | Finalización segura de la sesión activa |
+| Inicio|Resumen de actividad y accesos frecuentes |
+| Servicios|Categorías y prestaciones disponibles |
+| Técnicos|Profesionales que pueden atender una solicitud |
+| Solicitudes|Servicios pedidos y su estado actual |
+| Agenda|Fechas disponibles y atenciones programadas |
+| Historial|Trabajos concluidos o cancelados |
+| Suscripción|Plan y beneficios del técnico |
+| Perfil|Datos personales, preferencias y seguridad |
+| Ayuda|Preguntas frecuentes y canales de soporte |
+| Cerrar sesión|Finalización segura de la sesión activa |
 
 ### 4.2.3. SEO Tags and Meta Tags
 
 La landing page emplea metadatos descriptivos para mejorar su presentación en buscadores y al compartir enlaces.
 
-| Elemento | Propuesta |
+| Elemento|Propuesta |
 |---|---|
-| `title` | ElectroLink | Encuentra técnicos de confianza |
-| `description` | Plataforma para solicitar y gestionar servicios técnicos de forma sencilla y segura. |
-| `keywords` | servicios técnicos, electricistas, mantenimiento, técnicos de confianza |
-| `robots` | index, follow |
-| Open Graph | Título, descripción, imagen de marca y URL canónica |
-| Twitter Card | Tarjeta de resumen con imagen destacada |
+| `title`|ElectroLink|Encuentra técnicos de confianza |
+| `description`|Plataforma para solicitar y gestionar servicios técnicos de forma sencilla y segura. |
+| `keywords`|servicios técnicos, electricistas, mantenimiento, técnicos de confianza |
+| `robots`|index, follow |
+| Open Graph|Título, descripción, imagen de marca y URL canónica |
+| Twitter Card|Tarjeta de resumen con imagen destacada |
 
 Cada página pública debe contar con un título único, descripción pertinente, jerarquía correcta de encabezados y texto alternativo en imágenes relevantes.
 
@@ -5475,20 +2329,20 @@ El modelo mantiene a `ServiceRequest` como eje del proceso de contratación. Una
 
 ### 4.9.2. Class Dictionary
 
-| Clase | Atributos principales | Responsabilidad y relaciones |
+| Clase|Atributos principales|Responsabilidad y relaciones |
 |---|---|---|
-| `User` | id, name, email, role, status | Mantiene la identidad y credenciales; origina los perfiles de cliente o técnico. |
-| `ClientProfile` | phone, address, preferences | Completa los datos del cliente y agrupa sus propiedades y solicitudes. |
-| `ProviderProfile` | bio, rating, availability, verified | Describe al técnico, su reputación y disponibilidad. |
-| `Property` | address, type, description | Identifica el lugar donde se prestará el servicio; pertenece a un cliente. |
-| `ServiceCatalog` | name, category, basePrice | Define los servicios que pueden buscarse y contratarse. |
-| `ServiceRequest` | description, status, scheduledAt, address | Registra la necesidad del cliente y controla su ciclo de vida. |
-| `ServiceAssignment` | acceptedAt, assignmentStatus | Vincula una solicitud aceptada con el técnico responsable. |
-| `ServiceExecution` | startedAt, finishedAt, notes, evidence | Documenta el desarrollo y cierre del trabajo. |
-| `Review` | score, comment, createdAt | Conserva la valoración del cliente después de una atención. |
-| `Subscription` | plan, status, startedAt, expiresAt | Administra el plan y beneficios asociados al técnico. |
-| `PaymentRecord` | amount, currency, status, externalId | Registra el resultado de una operación de pago. |
-| `Notification` | channel, message, status, sentAt | Comunica eventos relevantes a clientes y técnicos. |
+| `User`|id, name, email, role, status|Mantiene la identidad y credenciales; origina los perfiles de cliente o técnico. |
+| `ClientProfile`|phone, address, preferences|Completa los datos del cliente y agrupa sus propiedades y solicitudes. |
+| `ProviderProfile`|bio, rating, availability, verified|Describe al técnico, su reputación y disponibilidad. |
+| `Property`|address, type, description|Identifica el lugar donde se prestará el servicio; pertenece a un cliente. |
+| `ServiceCatalog`|name, category, basePrice|Define los servicios que pueden buscarse y contratarse. |
+| `ServiceRequest`|description, status, scheduledAt, address|Registra la necesidad del cliente y controla su ciclo de vida. |
+| `ServiceAssignment`|acceptedAt, assignmentStatus|Vincula una solicitud aceptada con el técnico responsable. |
+| `ServiceExecution`|startedAt, finishedAt, notes, evidence|Documenta el desarrollo y cierre del trabajo. |
+| `Review`|score, comment, createdAt|Conserva la valoración del cliente después de una atención. |
+| `Subscription`|plan, status, startedAt, expiresAt|Administra el plan y beneficios asociados al técnico. |
+| `PaymentRecord`|amount, currency, status, externalId|Registra el resultado de una operación de pago. |
+| `Notification`|channel, message, status, sentAt|Comunica eventos relevantes a clientes y técnicos. |
 
 ## 4.10. Database Design
 
@@ -5514,35 +2368,35 @@ Una administración deficiente de la configuración del software puede provocar 
 
 **Project Management**
 
-| Plataforma    | Descripción                                                                                                                                                                                                                                                                                           | Enlace                       |
+| Plataforma|Descripción|Enlace |
 |---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------|
-| Notion        | Esta plataforma de gestión de proyectos ofrece funcionalidades para el seguimiento detallado del progreso de cada tarea a lo largo de su ciclo de vida, además de permitir la designación clara de responsables para cada actividad dentro del equipo de trabajo.                                      | https://app.notion.com/p/Dise-o-ff0933e887b082f3baea01896284d980?source=copy_link           |
-| Uxpressia     | Herramienta en línea que ayuda en el proceso de
+| Notion|Esta plataforma de gestión de proyectos ofrece funcionalidades para el seguimiento detallado del progreso de cada tarea a lo largo de su ciclo de vida, además de permitir la designación clara de responsables para cada actividad dentro del equipo de trabajo.|https://app.notion.com/p/Dise-o-ff0933e887b082f3baea01896284d980?source=copy_link |
+| Uxpressia|Herramienta en línea que ayuda en el proceso de
 mapeo.                                                                                                                                                                                                                                             | https://uxpressia.com/      |
-| Canva         | Es una aplicación web de diseño y comunicación visual donde los usuarios pueden diseñar lo que deseen y publicarlo. Cuenta con diversos formatos y estilos de creación para todo tipo de trabajo.                                                                                                    | https://www.canva.com      |
-| C4 Model      | Sistema de notación visual para arquitectos de software y equipos de desarrollo que ayuda a describir la arquitectura de un sistema de software en diferentes niveles de abstracción.                                                                                                                    | https://c4model.com            |
+| Canva|Es una aplicación web de diseño y comunicación visual donde los usuarios pueden diseñar lo que deseen y publicarlo. Cuenta con diversos formatos y estilos de creación para todo tipo de trabajo.|https://www.canva.com |
+| C4 Model|Sistema de notación visual para arquitectos de software y equipos de desarrollo que ayuda a describir la arquitectura de un sistema de software en diferentes niveles de abstracción.|https://c4model.com |
 
 **Product UX/UI Desing**
 
-| Plataforma | Descripción                                                                                                                                                                                                                            | Link                                                    |
+| Plataforma|Descripción|Link |
 |------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
-| Figma      | Herramienta para el diseño de productos digitales que fomenta la colaboración, agiliza el flujo de trabajo y permite crear experiencias de usuario efectivas y visualmente atractivas.                                                 | https://www.figma.com |
+| Figma|Herramienta para el diseño de productos digitales que fomenta la colaboración, agiliza el flujo de trabajo y permite crear experiencias de usuario efectivas y visualmente atractivas.|https://www.figma.com |
 
 **Software Development**
 
-| Plataforma           | Descripción                                                                                                                                                                                                                            | Link                                                |
+| Plataforma|Descripción|Link |
 |---------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------|
-| HTML                | Sirve para definir la estructura y el contenido de una página web.                                                                                                                                                                      | https://www.w3schools.com/html/default.asp                                      |
-| CSS                 | Se encarga de la presentación visual y el estilo de la página web.                                                                                                                                                                       | https://www.w3schools.com/css/default.asp                                       |
-| JS                  | Añade interactividad y dinamismo a la página web.                                                                                                                                                                                        | https://www.w3schools.com/js/default.asp                               |
-| Visual Studio Code  | Entorno de desarrollo que facilita la escritura, edición, depuración y gestión de código para una amplia gama de lenguajes y proyectos.                                                                                                    | https://code.visualstudio.com          |
+| HTML|Sirve para definir la estructura y el contenido de una página web.|https://www.w3schools.com/html/default.asp |
+| CSS|Se encarga de la presentación visual y el estilo de la página web.|https://www.w3schools.com/css/default.asp |
+| JS|Añade interactividad y dinamismo a la página web.|https://www.w3schools.com/js/default.asp |
+| Visual Studio Code|Entorno de desarrollo que facilita la escritura, edición, depuración y gestión de código para una amplia gama de lenguajes y proyectos.|https://code.visualstudio.com |
 
 **Software Documentation**
 
-| Plataforma | Descripción                                             | Link                                                              |
+| Plataforma|Descripción|Link |
 |------------|---------------------------------------------------------|-------------------------------------------------------------------|
-| GitHub     | Gestión de la documentación en función a repositorios y organizaciones | https://github.com          |
-| Markdown   | Formato base para la presentación y documentación del proyecto | https://markdown.es/                     |
+| GitHub|Gestión de la documentación en función a repositorios y organizaciones|https://github.com |
+| Markdown|Formato base para la presentación y documentación del proyecto|https://markdown.es/ |
 <br>
 
 ### 5.1.2. Source Code Management.
@@ -5683,11 +2537,11 @@ Para definir la presentación visual de los diferentes componentes se utilizará
 
 Con el objetivo de preservar la legibilidad, consistencia y mantenibilidad del código fuente, se adoptarán estándares reconocidos para cada uno de los lenguajes utilizados en el proyecto.
 
-| Lenguaje       | Estándar o guía considerada                                                                                                                                                                                                                                                                                         | Finalidad                                                                                                                                                                                        |
-| :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **JavaScript** | **[Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)** o **[Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)**. Durante el inicio de la implementación se seleccionará una de estas alternativas como estándar definitivo.                                       | Mantener una sintaxis consistente y aprovechar adecuadamente las características modernas de ES6+, incluyendo criterios para espaciado, uso de comillas, declaraciones y estructuras de control. |
-| **TypeScript** | **[TypeScript Recommended Coding Practices](https://www.typescriptlang.org/docs/handbook/declaration-files/do-s-and-don-ts.html)**, complementadas con el estándar de JavaScript seleccionado.                                                                                                                      | Aplicar buenas prácticas propias de TypeScript, especialmente en el uso de tipos, interfaces, inferencia y reducción del uso innecesario de `any`.                                               |
-| **Java**       | **[Oracle Code Conventions for the Java Programming Language](https://www.oracle.com/java/technologies/javase/codeconventions-contents.html)** o **[Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)**. Uno de estos estándares será definido como referencia principal para el equipo. | Uniformizar la organización de clases, declaraciones, comentarios, documentación mediante Javadoc y formato general del código.                                                                  |
+| Lenguaje|Estándar o guía considerada|Finalidad |
+| :-------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **JavaScript**|**[Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)** o **[Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)**. Durante el inicio de la implementación se seleccionará una de estas alternativas como estándar definitivo.|Mantener una sintaxis consistente y aprovechar adecuadamente las características modernas de ES6+, incluyendo criterios para espaciado, uso de comillas, declaraciones y estructuras de control. |
+| **TypeScript**|**[TypeScript Recommended Coding Practices](https://www.typescriptlang.org/docs/handbook/declaration-files/do-s-and-don-ts.html)**, complementadas con el estándar de JavaScript seleccionado.|Aplicar buenas prácticas propias de TypeScript, especialmente en el uso de tipos, interfaces, inferencia y reducción del uso innecesario de `any`. |
+| **Java**|**[Oracle Code Conventions for the Java Programming Language](https://www.oracle.com/java/technologies/javase/codeconventions-contents.html)** o **[Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)**. Uno de estos estándares será definido como referencia principal para el equipo.|Uniformizar la organización de clases, declaraciones, comentarios, documentación mediante Javadoc y formato general del código. |
 
 ---
 
@@ -5695,14 +2549,14 @@ Con el objetivo de preservar la legibilidad, consistencia y mantenibilidad del c
 
 Se adoptarán reglas de nomenclatura consistentes para los distintos elementos que conforman el código. Estas convenciones buscan facilitar la lectura, comprensión y mantenimiento de la solución por parte de todos los integrantes del equipo.
 
-| Elemento                    | Convención y ejemplo                                                | Lenguajes aplicables         | Uso                                                                                               |
-| :-------------------------- | :------------------------------------------------------------------ | :--------------------------- | :------------------------------------------------------------------------------------------------ |
-| **Variables y propiedades** | `camelCase`, por ejemplo: `nombreUsuario`, `maxRetries`             | JavaScript, TypeScript, Java | Se empleará para variables y atributos cuyo valor pueda cambiar durante la ejecución.             |
-| **Constantes**              | `SCREAMING_SNAKE_CASE`, por ejemplo: `MAX_SIZE`, `API_KEY`          | JavaScript, TypeScript, Java | Se utilizará para valores constantes o inmutables definidos a nivel global, de módulo o de clase. |
-| **Funciones y métodos**     | `camelCase`, por ejemplo: `calcularTotal`, `guardarDatos`           | JavaScript, TypeScript, Java | Identificará operaciones, funciones y comportamientos dentro de la aplicación.                    |
-| **Clases e interfaces**     | `PascalCase`, por ejemplo: `UsuarioService`, `AuthInterface`        | TypeScript, Java             | Será utilizado para clases, interfaces, tipos y enumeraciones.                                    |
-| **Paquetes**                | `lowercase`, por ejemplo: `com.empresa.app.utils`                   | Java                         | Permitirá organizar los paquetes utilizando únicamente caracteres en minúscula.                   |
-| **Archivos fuente**         | `PascalCase`, por ejemplo: `UserService.ts`, `MainApplication.java` | TypeScript, Java             | Se aplicará principalmente a archivos asociados a una clase, servicio o componente relevante.     |
+| Elemento|Convención y ejemplo|Lenguajes aplicables|Uso |
+| :--------------------------|:------------------------------------------------------------------|:---------------------------|:------------------------------------------------------------------------------------------------ |
+| **Variables y propiedades**|`camelCase`, por ejemplo: `nombreUsuario`, `maxRetries`|JavaScript, TypeScript, Java|Se empleará para variables y atributos cuyo valor pueda cambiar durante la ejecución. |
+| **Constantes**|`SCREAMING_SNAKE_CASE`, por ejemplo: `MAX_SIZE`, `API_KEY`|JavaScript, TypeScript, Java|Se utilizará para valores constantes o inmutables definidos a nivel global, de módulo o de clase. |
+| **Funciones y métodos**|`camelCase`, por ejemplo: `calcularTotal`, `guardarDatos`|JavaScript, TypeScript, Java|Identificará operaciones, funciones y comportamientos dentro de la aplicación. |
+| **Clases e interfaces**|`PascalCase`, por ejemplo: `UsuarioService`, `AuthInterface`|TypeScript, Java|Será utilizado para clases, interfaces, tipos y enumeraciones. |
+| **Paquetes**|`lowercase`, por ejemplo: `com.empresa.app.utils`|Java|Permitirá organizar los paquetes utilizando únicamente caracteres en minúscula. |
+| **Archivos fuente**|`PascalCase`, por ejemplo: `UserService.ts`, `MainApplication.java`|TypeScript, Java|Se aplicará principalmente a archivos asociados a una clase, servicio o componente relevante. |
 
 ---
 
@@ -5751,16 +2605,16 @@ Este procedimiento permite mantener una versión publicada de la Landing Page al
 
 #### Sprint Planning 1
 
-| Sprint #       | Sprint 1 | |                                                            |                                                                                                                   |                     |                   |            |
+| Sprint #|Sprint 1|||||| |
 |----------------|----------|---|------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|---------------------|-------------------|------------|
-| **User Story** | | **Work-Item/task** |                                                            |                                                                                                                   |                     |                   |            |
-| **ID**         | **Title** | **Id** | **Title**                                                  | **Description**                                                                                                   | **Estimation(Hrs)** | **Assigned To**   | **Status** |
-| **US-08**      | Ver Información del Startup | T001 | Actualización de startup                                   | Actualizar la información sobre los miembros de la startup pertenecientes al proyecto                             | 1                   | Leonardo Prieto  | Done       |
-| **US-27**      | Entrar a un dashboard Personalizado | T001 | Mejorar la visualización del dashboard para el propietario | Mejorar el estilo y la estructura funcional del dashboard orientado para el tipo de usuario "Homeowner"           | 1                   | Ivo Machado     | Done       |
-|                | | T002 | Mejorar la visualización del dashboard para el proveedor   | Mejorar el estilo y la estructura funcional del dashboard orientado para el tipo de usuario "Provider/Technician" | 2                   | Juan Wang     | Done       |
-| **US-13**      | Registro de cuentas como Dueño de Hogar | T001 | Mejorar la visualización del formulario                        | Actualizar la estructura y estilos del formulario de la sección 'Sign up'                                         | 1                   | Jorge Retuerto  | Done       |
-| **US-17**      | Inicio de sesión de usuarios | T001 | Mejorar la visualización del formulario | Actualizar la estructura y estilos del formulario de la sección 'Sign in'                                         | 1                   | Leonardo Prieto | Done       |
-| **TS-13**      | Conectar a Base de Datos | T001 | Desplegar el Backend                                       | Actualizar el despliegue de los servicios web (Backend)                                                           | 1                   | Ivo Machado      | Done       |
+| **User Story**|| **Work-Item/task**||||||
+| **ID**|**Title**|**Id**|**Title**|**Description**|**Estimation(Hrs)**|**Assigned To**|**Status** |
+| **US-08**|Ver Información del Startup|T001|Actualización de startup|Actualizar la información sobre los miembros de la startup pertenecientes al proyecto|1|Leonardo Prieto|Done |
+| **US-27**|Entrar a un dashboard Personalizado|T001|Mejorar la visualización del dashboard para el propietario|Mejorar el estilo y la estructura funcional del dashboard orientado para el tipo de usuario "Homeowner"|1|Ivo Machado|Done |
+||| T002|Mejorar la visualización del dashboard para el proveedor|Mejorar el estilo y la estructura funcional del dashboard orientado para el tipo de usuario "Provider/Technician"|2|Juan Wang|Done |
+| **US-13**|Registro de cuentas como Dueño de Hogar|T001|Mejorar la visualización del formulario|Actualizar la estructura y estilos del formulario de la sección 'Sign up'|1|Jorge Retuerto|Done |
+| **US-17**|Inicio de sesión de usuarios|T001|Mejorar la visualización del formulario|Actualizar la estructura y estilos del formulario de la sección 'Sign in'|1|Leonardo Prieto|Done |
+| **TS-13**|Conectar a Base de Datos|T001|Desplegar el Backend|Actualizar el despliegue de los servicios web (Backend)|1|Ivo Machado|Done |
 
 #### Sprint Planning 2
 
@@ -5768,27 +2622,27 @@ El segundo sprint se centra en la verificación del backend de ElectroLink y en 
 
 El trabajo de 6.1.1 y 6.1.3 comparte los casos de negocio que se desean verificar, pero utiliza enfoques distintos: las pruebas unitarias aíslan entidades y servicios, mientras que los escenarios BDD describen el comportamiento observable. Los reportes de Karate de 6.1.2 y los archivos `.feature` de 6.1.3 son evidencias complementarias de la definición y ejecución de esos escenarios.
 
-| Campo | Detalle |
+| Campo|Detalle |
 |---|---|
-| Sprint | 2 |
-| Sprint Goal | Verificar las reglas y los comportamientos del backend y documentar las evidencias de pruebas correspondientes a 6.1.1, 6.1.2 y 6.1.3. |
-| Equipo | Ivo Machado, Leonardo Prieto, Juan Wang y Jorge Retuerto. |
-| Alcance | Pruebas unitarias, corrección de defectos detectados, pruebas de integración con Karate, escenarios BDD y actualización de evidencias de colaboración. |
-| Fuera del alcance de esta planificación | Core System Tests (6.1.4), análisis estático y prácticas DevOps. |
+| Sprint|2 |
+| Sprint Goal|Verificar las reglas y los comportamientos del backend y documentar las evidencias de pruebas correspondientes a 6.1.1, 6.1.2 y 6.1.3. |
+| Equipo|Ivo Machado, Leonardo Prieto, Juan Wang y Jorge Retuerto. |
+| Alcance|Pruebas unitarias, corrección de defectos detectados, pruebas de integración con Karate, escenarios BDD y actualización de evidencias de colaboración. |
+| Fuera del alcance de esta planificación|Core System Tests (6.1.4), análisis estático y prácticas DevOps. |
 
 **Sprint Backlog 2**
 
 Las tareas relacionadas con inventario se vinculan con US-37 y US-38 del Product Backlog. Los identificadores `SP2-Txx` identifican tareas del sprint y no nuevas historias de usuario. Las horas que no constan en el registro del equipo se dejan sin estimación; tampoco se atribuyen responsables individuales sin una asignación confirmada.
 
-| Historia / apartado | Work item | Título | Descripción y entregable | Estimación (horas) | Responsable | Estado |
+| Historia / apartado|Work item|Título|Descripción y entregable|Estimación (horas)|Responsable|Estado |
 |---|---|---|---|---|---|---|
-| US-37 / US-38 · 6.1.1 | SP2-T01 | Verificar entidades y value objects | Comprobar la creación y modificación de componentes, la validez de identificadores y cantidades, y las operaciones de stock del inventario. Evidencia: `ComponentEntitiesTest`. | No registrada | Equipo de desarrollo | Done: evidencia incorporada |
-| US-37 / US-38 · 6.1.1 | SP2-T02 | Verificar servicios Command y Query | Probar creación, actualización, eliminación y consultas de componentes e inventarios, incluyendo duplicados y recursos inexistentes, con JUnit 5, Mockito y AssertJ. | No registrada | Equipo de desarrollo | Done: evidencia incorporada |
-| US-38 · 6.1.1 | SP2-T03 | Corregir defectos de actualización de stock | Corregir el valor de retorno de `updateStockItem` y conservar el umbral vigente cuando `newAlertThreshold` es `null`; comprobar los casos afectados con pruebas. | No registrada | Equipo de desarrollo | Done: correcciones documentadas |
-| 6.1.2 | SP2-T04 | Ejecutar pruebas de integración con Karate | Ejecutar los escenarios de la API y recoger los reportes de Karate con las respuestas y verificaciones de los casos evaluados. | No registrada | Equipo de desarrollo | Done: Assets partes 1 y 2 y SDP con reportes Karate ejecutados contra el backend real |
-| 6.1.3 | SP2-T05 | Documentar escenarios BDD | Presentar los archivos `.feature` con sus precondiciones, acciones y resultados esperados, manteniendo correspondencia con los comportamientos de la API verificados en 6.1.2. | No registrada | Equipo de desarrollo | Done: features Gherkin y evidencias Karate de Assets y SDP incorporados |
-| 6.1.1–6.1.3 | SP2-T06 | Consolidar evidencias de validación | Organizar resultados, capturas y archivos de pruebas en sus apartados, diferenciando las pruebas unitarias, los reportes de integración y los escenarios BDD. | No registrada | Equipo de desarrollo | Done: unitarias y evidencias Karate/Gherkin de Assets y SDP incorporadas |
-| 5.2.8 | SP2-T07 | Actualizar insights de colaboración | Incorporar la captura de contribuciones suministrada por el equipo y describir el alcance temporal de las métricas mostradas. | No registrada | Equipo de desarrollo | Done: evidencia incorporada |
+| US-37 / US-38 · 6.1.1|SP2-T01|Verificar entidades y value objects|Comprobar la creación y modificación de componentes, la validez de identificadores y cantidades, y las operaciones de stock del inventario. Evidencia: `ComponentEntitiesTest`.|No registrada|Equipo de desarrollo|Done: evidencia incorporada |
+| US-37 / US-38 · 6.1.1|SP2-T02|Verificar servicios Command y Query|Probar creación, actualización, eliminación y consultas de componentes e inventarios, incluyendo duplicados y recursos inexistentes, con JUnit 5, Mockito y AssertJ.|No registrada|Equipo de desarrollo|Done: evidencia incorporada |
+| US-38 · 6.1.1|SP2-T03|Corregir defectos de actualización de stock|Corregir el valor de retorno de `updateStockItem` y conservar el umbral vigente cuando `newAlertThreshold` es `null`; comprobar los casos afectados con pruebas.|No registrada|Equipo de desarrollo|Done: correcciones documentadas |
+| 6.1.2|SP2-T04|Ejecutar pruebas de integración con Karate|Ejecutar los escenarios de la API y recoger los reportes de Karate con las respuestas y verificaciones de los casos evaluados.|No registrada|Equipo de desarrollo|Done: Assets partes 1 y 2 y SDP con reportes Karate ejecutados contra el backend real |
+| 6.1.3|SP2-T05|Documentar escenarios BDD|Presentar los archivos `.feature` con sus precondiciones, acciones y resultados esperados, manteniendo correspondencia con los comportamientos de la API verificados en 6.1.2.|No registrada|Equipo de desarrollo|Done: features Gherkin y evidencias Karate de Assets y SDP incorporados |
+| 6.1.1–6.1.3|SP2-T06|Consolidar evidencias de validación|Organizar resultados, capturas y archivos de pruebas en sus apartados, diferenciando las pruebas unitarias, los reportes de integración y los escenarios BDD.|No registrada|Equipo de desarrollo|Done: unitarias y evidencias Karate/Gherkin de Assets y SDP incorporadas |
+| 5.2.8|SP2-T07|Actualizar insights de colaboración|Incorporar la captura de contribuciones suministrada por el equipo y describir el alcance temporal de las métricas mostradas.|No registrada|Equipo de desarrollo|Done: evidencia incorporada |
 
 **Tablero del Sprint 2 en Trello**
 
@@ -5964,88 +2818,88 @@ En esta sección se documenta la API RESTful del backend de ElectroLink. Para ca
 
 **Autenticación:** los endpoints de `/api/v1/authentication/**` y los de `/api/v1/profiles/**` son públicos, salvo `/api/v1/profiles/me`. El resto exige un token JWT en la cabecera `Authorization: Bearer <token>`, que se obtiene con `POST /api/v1/authentication/sign-in`. Las respuestas se envían en formato JSON.
 
-| Método HTTP | Endpoint | Descripción | Ejemplo de uso |
+| Método HTTP|Endpoint|Descripción|Ejemplo de uso |
 |---|---|---|---|
-| **Authentication** | | | |
-| POST | `/api/v1/authentication/sign-up` | Registra un nuevo usuario con sus roles | Crear una cuenta de técnico o de dueño de hogar |
-| POST | `/api/v1/authentication/sign-in` | Inicia sesión y devuelve el token JWT | Autenticarse para consumir los endpoints protegidos |
-| **Users** | | | |
-| GET | `/api/v1/users` | Obtiene todos los usuarios | Listar las cuentas registradas |
-| GET | `/api/v1/users/{userId}` | Obtiene un usuario por su identificador | Consultar los roles de un usuario |
-| GET | `/api/v1/users/me` | Obtiene el usuario autenticado | Mostrar los datos de la sesión actual |
-| **Roles** | | | |
-| GET | `/api/v1/roles` | Obtiene los roles disponibles | Elegir el rol durante el registro |
-| **Profiles** | | | |
-| POST | `/api/v1/profiles` | Crea un perfil de dueño de hogar o de técnico | Completar el perfil después del registro |
-| GET | `/api/v1/profiles` | Obtiene todos los perfiles | Listar los perfiles de la plataforma |
-| GET | `/api/v1/profiles/{profileId}` | Obtiene un perfil por su identificador | Ver el perfil de un técnico |
-| GET | `/api/v1/profiles/me` | Obtiene el perfil del usuario autenticado | Cargar el perfil propio al iniciar sesión |
-| GET | `/api/v1/profiles/search` | Busca perfiles por `email`, `role` o `firstName` y `lastName` | Buscar técnicos por rol |
-| PUT | `/api/v1/profiles/{profileId}` | Actualiza un perfil | Modificar la dirección o la certificación |
-| DELETE | `/api/v1/profiles/{profileId}` | Elimina un perfil | Dar de baja un perfil |
-| **Property Management** | | | |
-| GET | `/api/v1/properties` | Obtiene todas las propiedades | Listar los inmuebles registrados |
-| GET | `/api/v1/properties/{propertyId}` | Obtiene una propiedad por su identificador | Ver la dirección de una vivienda |
-| GET | `/api/v1/properties/owner/{ownerId}` | Obtiene las propiedades de un propietario | Mostrar las viviendas de un dueño de hogar |
-| POST | `/api/v1/properties` | Registra una propiedad | Agregar la vivienda que necesita el servicio |
-| PUT | `/api/v1/properties/{propertyId}` | Actualiza una propiedad | Corregir el distrito de una vivienda |
-| DELETE | `/api/v1/properties/{propertyId}` | Elimina una propiedad | Retirar una vivienda que ya no se usa |
-| **Component Types** | | | |
-| GET | `/api/v1/component-types` | Obtiene los tipos de componentes | Clasificar los materiales eléctricos |
-| POST | `/api/v1/component-types` | Registra un tipo de componente | Crear la categoría "Interruptor" |
-| **Component Management** | | | |
-| GET | `/api/v1/components` | Obtiene todos los componentes | Ver el catálogo de componentes eléctricos |
-| GET | `/api/v1/components/{componentId}` | Obtiene un componente por su identificador | Consultar el detalle de un breaker |
-| POST | `/api/v1/components` | Registra un componente (nombre único) | Agregar un componente al catálogo |
-| PUT | `/api/v1/components/{componentId}` | Actualiza el nombre y la descripción de un componente | Corregir la descripción de un cable |
-| DELETE | `/api/v1/components/{componentId}` | Elimina un componente que no esté en ningún stock | Retirar un componente descontinuado |
-| **Technician Inventories** | | | |
-| POST | `/api/v1/technician-inventories` | Crea el inventario del técnico autenticado (se crea automáticamente al registrar el perfil de técnico) | Inicializar el inventario de un técnico |
-| GET | `/api/v1/technician-inventories/technician/{technicianId}` | Obtiene el inventario de un técnico | Revisar los materiales disponibles |
-| GET | `/api/v1/technician-inventories/low-stock` | Obtiene los inventarios con algún componente por debajo de 5 unidades | Alertar al técnico para reponer stock |
-| POST | `/api/v1/technician-inventories/technician/{technicianId}/stocks` | Agrega un componente al stock (suma la cantidad si ya existe) | Registrar la compra de 10 breakers |
-| GET | `/api/v1/technician-inventories/technician/{technicianId}/stocks/{componentId}` | Obtiene el detalle de stock de un componente | Consultar cuántas unidades quedan |
-| PUT | `/api/v1/technician-inventories/technician/{technicianId}/stocks/{componentId}` | Actualiza la cantidad y el umbral de alerta | Ajustar el stock después de un servicio |
-| DELETE | `/api/v1/technician-inventories/technician/{technicianId}/stocks/{componentId}` | Retira un componente del stock | Quitar un material que ya no se usa |
-| **Services** | | | |
-| GET | `/api/v1/services` | Obtiene el catálogo de servicios | Mostrar los servicios ofrecidos |
-| GET | `/api/v1/services/{serviceId}` | Obtiene un servicio por su identificador | Ver el detalle de un servicio |
-| POST | `/api/v1/services` | Registra un servicio | Publicar un nuevo servicio eléctrico |
-| PUT | `/api/v1/services/{serviceId}` | Actualiza un servicio | Modificar el precio base o la descripción |
-| DELETE | `/api/v1/services/{serviceId}` | Elimina un servicio | Retirar un servicio del catálogo |
-| **Requests** | | | |
-| POST | `/api/v1/requests` | Crea una solicitud de servicio | El dueño de hogar solicita una reparación |
-| GET | `/api/v1/requests/{id}` | Obtiene una solicitud por su identificador | Ver el estado de una solicitud |
-| GET | `/api/v1/requests/clients/{clientId}/requests` | Obtiene las solicitudes de un cliente | Historial de solicitudes del dueño de hogar |
-| PUT | `/api/v1/requests/{id}` | Actualiza una solicitud | Modificar la descripción del problema |
-| DELETE | `/api/v1/requests/{id}` | Elimina una solicitud | Cancelar una solicitud |
-| **Schedules** | | | |
-| POST | `/api/v1/schedules` | Registra un horario de disponibilidad | El técnico publica su disponibilidad |
-| GET | `/api/v1/technicians/{technicianId}/schedules` | Obtiene los horarios de un técnico | Elegir una fecha para el servicio |
-| PUT | `/api/v1/schedules/{scheduleId}` | Actualiza un horario | Cambiar el rango de atención |
-| DELETE | `/api/v1/schedules/{scheduleId}` | Elimina un horario | Retirar un turno no disponible |
-| **Service Operations** | | | |
-| POST | `/api/v1/service-operations` | Crea una operación de servicio para un técnico | Iniciar la atención de una solicitud |
-| GET | `/api/v1/service-operations` | Obtiene todas las operaciones | Supervisar los servicios en curso |
-| GET | `/api/v1/service-operations/{serviceOperationId}` | Obtiene una operación por su identificador | Consultar el estado de una atención |
-| GET | `/api/v1/service-operations/technicians/{technicianId}` | Obtiene las operaciones de un técnico | Ver la agenda de trabajos del técnico |
-| PUT | `/api/v1/service-operations/status` | Actualiza el estado de una operación | Marcar un servicio como completado |
-| **Reports** | | | |
-| POST | `/api/v1/reports` | Registra un reporte de una solicitud | Reportar un incidente durante el servicio |
-| GET | `/api/v1/reports` | Obtiene todos los reportes | Revisar los reportes registrados |
-| GET | `/api/v1/reports/{reportId}` | Obtiene un reporte por su identificador | Ver el detalle de un reporte |
-| GET | `/api/v1/reports/requests/{requestId}` | Obtiene los reportes de una solicitud | Historial de reportes de un servicio |
-| DELETE | `/api/v1/reports/{reportId}` | Elimina un reporte | Retirar un reporte registrado por error |
-| **Report Photos** | | | |
-| POST | `/api/v1/photos` | Adjunta una foto a un reporte | Subir la evidencia de un trabajo realizado |
-| **Ratings** | | | |
-| POST | `/api/v1/ratings` | Registra la calificación de un servicio | El cliente califica al técnico |
-| PUT | `/api/v1/ratings` | Actualiza una calificación | Corregir el puntaje o el comentario |
-| GET | `/api/v1/ratings` | Obtiene todas las calificaciones | Revisar la reputación general |
-| GET | `/api/v1/ratings/{ratingId}` | Obtiene una calificación por su identificador | Ver el detalle de una calificación |
-| GET | `/api/v1/ratings/technicians/{technicianId}` | Obtiene las calificaciones de un técnico | Mostrar la reputación del técnico |
-| GET | `/api/v1/ratings/requests/{requestId}` | Obtiene las calificaciones de una solicitud | Ver la calificación de un servicio concreto |
-| DELETE | `/api/v1/ratings/{ratingId}` | Elimina una calificación | Retirar una calificación indebida |
+| **Authentication**||||
+| POST|`/api/v1/authentication/sign-up`|Registra un nuevo usuario con sus roles|Crear una cuenta de técnico o de dueño de hogar |
+| POST|`/api/v1/authentication/sign-in`|Inicia sesión y devuelve el token JWT|Autenticarse para consumir los endpoints protegidos |
+| **Users**||||
+| GET|`/api/v1/users`|Obtiene todos los usuarios|Listar las cuentas registradas |
+| GET|`/api/v1/users/{userId}`|Obtiene un usuario por su identificador|Consultar los roles de un usuario |
+| GET|`/api/v1/users/me`|Obtiene el usuario autenticado|Mostrar los datos de la sesión actual |
+| **Roles**||||
+| GET|`/api/v1/roles`|Obtiene los roles disponibles|Elegir el rol durante el registro |
+| **Profiles**||||
+| POST|`/api/v1/profiles`|Crea un perfil de dueño de hogar o de técnico|Completar el perfil después del registro |
+| GET|`/api/v1/profiles`|Obtiene todos los perfiles|Listar los perfiles de la plataforma |
+| GET|`/api/v1/profiles/{profileId}`|Obtiene un perfil por su identificador|Ver el perfil de un técnico |
+| GET|`/api/v1/profiles/me`|Obtiene el perfil del usuario autenticado|Cargar el perfil propio al iniciar sesión |
+| GET|`/api/v1/profiles/search`|Busca perfiles por `email`, `role` o `firstName` y `lastName`|Buscar técnicos por rol |
+| PUT|`/api/v1/profiles/{profileId}`|Actualiza un perfil|Modificar la dirección o la certificación |
+| DELETE|`/api/v1/profiles/{profileId}`|Elimina un perfil|Dar de baja un perfil |
+| **Property Management**||||
+| GET|`/api/v1/properties`|Obtiene todas las propiedades|Listar los inmuebles registrados |
+| GET|`/api/v1/properties/{propertyId}`|Obtiene una propiedad por su identificador|Ver la dirección de una vivienda |
+| GET|`/api/v1/properties/owner/{ownerId}`|Obtiene las propiedades de un propietario|Mostrar las viviendas de un dueño de hogar |
+| POST|`/api/v1/properties`|Registra una propiedad|Agregar la vivienda que necesita el servicio |
+| PUT|`/api/v1/properties/{propertyId}`|Actualiza una propiedad|Corregir el distrito de una vivienda |
+| DELETE|`/api/v1/properties/{propertyId}`|Elimina una propiedad|Retirar una vivienda que ya no se usa |
+| **Component Types**||||
+| GET|`/api/v1/component-types`|Obtiene los tipos de componentes|Clasificar los materiales eléctricos |
+| POST|`/api/v1/component-types`|Registra un tipo de componente|Crear la categoría "Interruptor" |
+| **Component Management**||||
+| GET|`/api/v1/components`|Obtiene todos los componentes|Ver el catálogo de componentes eléctricos |
+| GET|`/api/v1/components/{componentId}`|Obtiene un componente por su identificador|Consultar el detalle de un breaker |
+| POST|`/api/v1/components`|Registra un componente (nombre único)|Agregar un componente al catálogo |
+| PUT|`/api/v1/components/{componentId}`|Actualiza el nombre y la descripción de un componente|Corregir la descripción de un cable |
+| DELETE|`/api/v1/components/{componentId}`|Elimina un componente que no esté en ningún stock|Retirar un componente descontinuado |
+| **Technician Inventories**||||
+| POST|`/api/v1/technician-inventories`|Crea el inventario del técnico autenticado (se crea automáticamente al registrar el perfil de técnico)|Inicializar el inventario de un técnico |
+| GET|`/api/v1/technician-inventories/technician/{technicianId}`|Obtiene el inventario de un técnico|Revisar los materiales disponibles |
+| GET|`/api/v1/technician-inventories/low-stock`|Obtiene los inventarios con algún componente por debajo de 5 unidades|Alertar al técnico para reponer stock |
+| POST|`/api/v1/technician-inventories/technician/{technicianId}/stocks`|Agrega un componente al stock (suma la cantidad si ya existe)|Registrar la compra de 10 breakers |
+| GET|`/api/v1/technician-inventories/technician/{technicianId}/stocks/{componentId}`|Obtiene el detalle de stock de un componente|Consultar cuántas unidades quedan |
+| PUT|`/api/v1/technician-inventories/technician/{technicianId}/stocks/{componentId}`|Actualiza la cantidad y el umbral de alerta|Ajustar el stock después de un servicio |
+| DELETE|`/api/v1/technician-inventories/technician/{technicianId}/stocks/{componentId}`|Retira un componente del stock|Quitar un material que ya no se usa |
+| **Services**||||
+| GET|`/api/v1/services`|Obtiene el catálogo de servicios|Mostrar los servicios ofrecidos |
+| GET|`/api/v1/services/{serviceId}`|Obtiene un servicio por su identificador|Ver el detalle de un servicio |
+| POST|`/api/v1/services`|Registra un servicio|Publicar un nuevo servicio eléctrico |
+| PUT|`/api/v1/services/{serviceId}`|Actualiza un servicio|Modificar el precio base o la descripción |
+| DELETE|`/api/v1/services/{serviceId}`|Elimina un servicio|Retirar un servicio del catálogo |
+| **Requests**||||
+| POST|`/api/v1/requests`|Crea una solicitud de servicio|El dueño de hogar solicita una reparación |
+| GET|`/api/v1/requests/{id}`|Obtiene una solicitud por su identificador|Ver el estado de una solicitud |
+| GET|`/api/v1/requests/clients/{clientId}/requests`|Obtiene las solicitudes de un cliente|Historial de solicitudes del dueño de hogar |
+| PUT|`/api/v1/requests/{id}`|Actualiza una solicitud|Modificar la descripción del problema |
+| DELETE|`/api/v1/requests/{id}`|Elimina una solicitud|Cancelar una solicitud |
+| **Schedules**||||
+| POST|`/api/v1/schedules`|Registra un horario de disponibilidad|El técnico publica su disponibilidad |
+| GET|`/api/v1/technicians/{technicianId}/schedules`|Obtiene los horarios de un técnico|Elegir una fecha para el servicio |
+| PUT|`/api/v1/schedules/{scheduleId}`|Actualiza un horario|Cambiar el rango de atención |
+| DELETE|`/api/v1/schedules/{scheduleId}`|Elimina un horario|Retirar un turno no disponible |
+| **Service Operations**||||
+| POST|`/api/v1/service-operations`|Crea una operación de servicio para un técnico|Iniciar la atención de una solicitud |
+| GET|`/api/v1/service-operations`|Obtiene todas las operaciones|Supervisar los servicios en curso |
+| GET|`/api/v1/service-operations/{serviceOperationId}`|Obtiene una operación por su identificador|Consultar el estado de una atención |
+| GET|`/api/v1/service-operations/technicians/{technicianId}`|Obtiene las operaciones de un técnico|Ver la agenda de trabajos del técnico |
+| PUT|`/api/v1/service-operations/status`|Actualiza el estado de una operación|Marcar un servicio como completado |
+| **Reports**||||
+| POST|`/api/v1/reports`|Registra un reporte de una solicitud|Reportar un incidente durante el servicio |
+| GET|`/api/v1/reports`|Obtiene todos los reportes|Revisar los reportes registrados |
+| GET|`/api/v1/reports/{reportId}`|Obtiene un reporte por su identificador|Ver el detalle de un reporte |
+| GET|`/api/v1/reports/requests/{requestId}`|Obtiene los reportes de una solicitud|Historial de reportes de un servicio |
+| DELETE|`/api/v1/reports/{reportId}`|Elimina un reporte|Retirar un reporte registrado por error |
+| **Report Photos**||||
+| POST|`/api/v1/photos`|Adjunta una foto a un reporte|Subir la evidencia de un trabajo realizado |
+| **Ratings**||||
+| POST|`/api/v1/ratings`|Registra la calificación de un servicio|El cliente califica al técnico |
+| PUT|`/api/v1/ratings`|Actualiza una calificación|Corregir el puntaje o el comentario |
+| GET|`/api/v1/ratings`|Obtiene todas las calificaciones|Revisar la reputación general |
+| GET|`/api/v1/ratings/{ratingId}`|Obtiene una calificación por su identificador|Ver el detalle de una calificación |
+| GET|`/api/v1/ratings/technicians/{technicianId}`|Obtiene las calificaciones de un técnico|Mostrar la reputación del técnico |
+| GET|`/api/v1/ratings/requests/{requestId}`|Obtiene las calificaciones de una solicitud|Ver la calificación de un servicio concreto |
+| DELETE|`/api/v1/ratings/{ratingId}`|Elimina una calificación|Retirar una calificación indebida |
 
 ### 5.2.8. Team Collaboration Insights
 
@@ -6057,13 +2911,13 @@ Durante el Sprint 1, el equipo trabajó en la Landing Page, el Frontend y el Bac
 
 La captura muestra el panel de contribuciones de GitHub con el intervalo indicado del 4 de julio al 3 de octubre de 2026. En los perfiles visibles se registran los siguientes valores:
 
-| Usuario de GitHub | Commits | Líneas añadidas | Líneas eliminadas |
+| Usuario de GitHub|Commits|Líneas añadidas|Líneas eliminadas |
 |---|---:|---:|---:|
-| Wuux1 | 30 | 5 541 | 108 |
-| jwd3t | 14 | 345 | 36 |
-| ivommb11 | 12 | 397 | 38 |
-| Calin1407 | 2 | 15 | 26 |
-| **Total de los perfiles visibles** | **58** | **6 298** | **208** |
+| Wuux1|30|5 541|108 |
+| jwd3t|14|345|36 |
+| ivommb11|12|397|38 |
+| Calin1407|2|15|26 |
+| **Total de los perfiles visibles**|**58**|**6 298**|**208** |
 
 Estos valores reflejan las contribuciones acumuladas mostradas en la captura, no exclusivamente las tareas del Sprint 2. La mayor concentración de actividad se observa en septiembre, con aportes adicionales al final del intervalo. El número de commits y las líneas modificadas describen la actividad registrada, pero no permiten determinar por sí solos qué integrante realizó cada prueba, la dificultad de las tareas o su calidad. Los commits posteriores al 3 de octubre no están representados en esta evidencia.
 
@@ -6101,13 +2955,13 @@ Las pruebas unitarias verifican de forma aislada la lógica de las entidades del
 
 **Herramientas**
 
-| Herramienta | Uso |
+| Herramienta|Uso |
 |---|---|
-| JUnit 5 | Framework de ejecución de pruebas |
-| JUnit Jupiter Assertions | Aserciones de Properties, Component Types y SDP (`assertEquals`, `assertTrue`, `assertThrows`, entre otras) |
-| Mockito | Mocks de los repositorios JPA (`@Mock`, `@InjectMocks`) |
-| AssertJ | Aserciones de Components y Technician Inventory (`assertThat`, `assertThatThrownBy`) |
-| Maven Surefire | Ejecución con `./mvnw test` |
+| JUnit 5|Framework de ejecución de pruebas |
+| JUnit Jupiter Assertions|Aserciones de Properties, Component Types y SDP (`assertEquals`, `assertTrue`, `assertThrows`, entre otras) |
+| Mockito|Mocks de los repositorios JPA (`@Mock`, `@InjectMocks`) |
+| AssertJ|Aserciones de Components y Technician Inventory (`assertThat`, `assertThatThrownBy`) |
+| Maven Surefire|Ejecución con `./mvnw test` |
 
 Los repositorios se simulan con Mockito, por lo que las pruebas no requieren base de datos ni levantar el contexto de Spring.
 
@@ -6115,13 +2969,13 @@ Los repositorios se simulan con Mockito, por lo que las pruebas no requieren bas
 
 Esta parte corresponde al integrante 1 y verifica los servicios de aplicación Command y Query encargados de administrar propiedades y tipos de componentes. Las pruebas utilizan JUnit Jupiter, `MockitoExtension`, `@Mock`, `@InjectMocks` y el patrón AAA.
 
-| Clase bajo prueba | Archivo de pruebas | Casos |
+| Clase bajo prueba|Archivo de pruebas|Casos |
 |---|---|---|
-| `PropertyCommandServiceImpl` | `PropertyCommandServiceImplTest` | 5 |
-| `PropertyQueryServiceImpl` | `PropertyQueryServiceImplTest` | 4 |
-| `ComponentTypeCommandServiceImpl` | `ComponentTypeCommandServiceImplTest` | 7 |
-| `ComponentTypeQueryServiceImpl` | `ComponentTypeQueryServiceImplTest` | 3 |
-| **Total** | | **19** |
+| `PropertyCommandServiceImpl`|`PropertyCommandServiceImplTest`|5 |
+| `PropertyQueryServiceImpl`|`PropertyQueryServiceImplTest`|4 |
+| `ComponentTypeCommandServiceImpl`|`ComponentTypeCommandServiceImplTest`|7 |
+| `ComponentTypeQueryServiceImpl`|`ComponentTypeQueryServiceImplTest`|3 |
+| **Total**|| **19** |
 
 Resultado de la ejecución del **9 de octubre de 2026**: **19 pruebas, 0 fallos, 0 errores y 0 omitidas**. Backend evaluado: rama `develop`, commit base `a88070e` más los cambios locales de esta adaptación, sin commit en el momento de la captura. Los hashes SHA-256 de los archivos evaluados se registran junto con la evidencia.
 
@@ -6147,12 +3001,12 @@ Las siguientes capturas corresponden a ejecuciones reales de cada clase desde In
 
 **Casos cubiertos**
 
-| Clase | Escenarios verificados |
+| Clase|Escenarios verificados |
 |---|---|
-| `PropertyCommandServiceImpl` | Crear una propiedad verifica sus datos y devuelve el identificador; actualizar una existente modifica dirección, región y distrito; actualizar una inexistente devuelve `Optional` vacío y no guarda; Delete elimina una existente mediante `delete`, devuelve `true` y no llama a `save`; si no existe devuelve `false` y no elimina. |
-| `PropertyQueryServiceImpl` | Buscar por id existente e inexistente; listar propiedades por propietario; listar todas las propiedades. |
-| `ComponentTypeCommandServiceImpl` | Crear devuelve el identificador; rechazar nombre duplicado sin guardar; actualizar el nombre de un tipo existente; actualizar uno inexistente devuelve vacío; eliminar un tipo existente no utilizado; devolver `false` si no existe; rechazar la eliminación cuando el tipo está en uso. |
-| `ComponentTypeQueryServiceImpl` | Buscar por id existente e inexistente; listar todos los tipos de componentes. |
+| `PropertyCommandServiceImpl`|Crear una propiedad verifica sus datos y devuelve el identificador; actualizar una existente modifica dirección, región y distrito; actualizar una inexistente devuelve `Optional` vacío y no guarda; Delete elimina una existente mediante `delete`, devuelve `true` y no llama a `save`; si no existe devuelve `false` y no elimina. |
+| `PropertyQueryServiceImpl`|Buscar por id existente e inexistente; listar propiedades por propietario; listar todas las propiedades. |
+| `ComponentTypeCommandServiceImpl`|Crear devuelve el identificador; rechazar nombre duplicado sin guardar; actualizar el nombre de un tipo existente; actualizar uno inexistente devuelve vacío; eliminar un tipo existente no utilizado; devolver `false` si no existe; rechazar la eliminación cuando el tipo está en uso. |
+| `ComponentTypeQueryServiceImpl`|Buscar por id existente e inexistente; listar todos los tipos de componentes. |
 
 **Ejemplo de prueba con el patrón AAA**
 
@@ -6184,15 +3038,15 @@ Como evidencia complementaria de una ejecución separada con Maven, se conservan
 
 #### Bounded Context Assets — Parte 2 (Components y Technician Inventory)
 
-| Clase bajo prueba | Archivo de pruebas | Casos |
+| Clase bajo prueba|Archivo de pruebas|Casos |
 |---|---|---|
-| `ComponentCommandServiceImpl` | `ComponentCommandServiceImplTest` | 6 |
-| `ComponentQueryServiceImpl` | `ComponentQueryServiceImplTest` | 7 |
-| `TechnicianInventoryCommandServiceImpl` | `TechnicianInventoryCommandServiceImplTest` | 13 |
-| `TechnicianInventoryQueryServiceImpl` | `TechnicianInventoryQueryServiceImplTest` | 6 |
-| `Component`, `ComponentId`, `ComponentStock`, `TechnicianInventory` | `ComponentEntitiesTest` | 16 |
-| `AssetsRestExceptionHandler` | `AssetsRestExceptionHandlerTest` | 3 |
-| **Total** | | **51** |
+| `ComponentCommandServiceImpl`|`ComponentCommandServiceImplTest`|6 |
+| `ComponentQueryServiceImpl`|`ComponentQueryServiceImplTest`|7 |
+| `TechnicianInventoryCommandServiceImpl`|`TechnicianInventoryCommandServiceImplTest`|13 |
+| `TechnicianInventoryQueryServiceImpl`|`TechnicianInventoryQueryServiceImplTest`|6 |
+| `Component`, `ComponentId`, `ComponentStock`, `TechnicianInventory`|`ComponentEntitiesTest`|16 |
+| `AssetsRestExceptionHandler`|`AssetsRestExceptionHandlerTest`|3 |
+| **Total**|| **51** |
 
 Resultado de la ejecución: 51 pruebas, 0 fallos, 0 errores. Las capturas de IntelliJ corresponden a las 47 pruebas iniciales; las 4 pruebas añadidas junto con las correcciones de 6.1.2 (`ComponentEntitiesTest` y `AssetsRestExceptionHandlerTest`) se muestran en la ejecución de Maven que sigue a las capturas.
 
@@ -6224,14 +3078,14 @@ Ejecución con Maven de las 51 pruebas del bounded context, incluidas las 4 aña
 
 **Casos cubiertos**
 
-| Clase | Escenarios verificados |
+| Clase|Escenarios verificados |
 |---|---|
-| `ComponentCommandServiceImpl` | Crear componente nuevo devuelve su `ComponentId`; crear con nombre duplicado lanza `IllegalStateException` y no guarda; actualizar componente existente cambia nombre y descripción; actualizar uno inexistente devuelve vacío; eliminar existente devuelve `true`; eliminar inexistente devuelve `false` sin borrar. |
-| `ComponentQueryServiceImpl` | Búsqueda por id (existente e inexistente); listar todos; filtrar por tipo; buscar por lista de ids; buscar por nombre aplicando el límite; búsqueda por nombre sin coincidencias. |
-| `TechnicianInventoryCommandServiceImpl` | Crear inventario y rechazar duplicado por técnico; agregar stock (éxito, inventario inexistente, componente inexistente); actualizar stock (éxito, umbral `null`, inventario inexistente, componente fuera del inventario, cantidad negativa); eliminar stock (éxito, componente ausente, inventario inexistente). |
-| `TechnicianInventoryQueryServiceImpl` | Inventario por técnico (existente e inexistente); inventarios con stock bajo (con y sin resultados); detalle de stock de un componente (existente e inexistente). |
-| Entidades y value objects | `Component` se crea activo, se actualiza y se desactiva; `ComponentId` rechaza `null`, cero y negativos; `ComponentStock` rechaza cantidad y umbral negativos; `TechnicianInventory` agrega, actualiza y quita ítems de stock, y suma la cantidad cuando se agrega un componente que ya está en el inventario. |
-| `AssetsRestExceptionHandler` | `IllegalStateException` → 409, `EntityNotFoundException` → 404 e `IllegalArgumentException` → 400, con el mensaje de la excepción. |
+| `ComponentCommandServiceImpl`|Crear componente nuevo devuelve su `ComponentId`; crear con nombre duplicado lanza `IllegalStateException` y no guarda; actualizar componente existente cambia nombre y descripción; actualizar uno inexistente devuelve vacío; eliminar existente devuelve `true`; eliminar inexistente devuelve `false` sin borrar. |
+| `ComponentQueryServiceImpl`|Búsqueda por id (existente e inexistente); listar todos; filtrar por tipo; buscar por lista de ids; buscar por nombre aplicando el límite; búsqueda por nombre sin coincidencias. |
+| `TechnicianInventoryCommandServiceImpl`|Crear inventario y rechazar duplicado por técnico; agregar stock (éxito, inventario inexistente, componente inexistente); actualizar stock (éxito, umbral `null`, inventario inexistente, componente fuera del inventario, cantidad negativa); eliminar stock (éxito, componente ausente, inventario inexistente). |
+| `TechnicianInventoryQueryServiceImpl`|Inventario por técnico (existente e inexistente); inventarios con stock bajo (con y sin resultados); detalle de stock de un componente (existente e inexistente). |
+| Entidades y value objects|`Component` se crea activo, se actualiza y se desactiva; `ComponentId` rechaza `null`, cero y negativos; `ComponentStock` rechaza cantidad y umbral negativos; `TechnicianInventory` agrega, actualiza y quita ítems de stock, y suma la cantidad cuando se agrega un componente que ya está en el inventario. |
+| `AssetsRestExceptionHandler`|`IllegalStateException` → 409, `EntityNotFoundException` → 404 e `IllegalArgumentException` → 400, con el mensaje de la excepción. |
 
 **Ejemplo de prueba con el patrón AAA**
 
@@ -6260,28 +3114,28 @@ void createComponent_whenNameExists_throwsIllegalStateException() {
 
 Las pruebas unitarias de Monitoring cubren los cuatro Command Services y los tres Query Services. Utilizan **JUnit Jupiter 5**, **Mockito** y el patrón **Arrange / Act / Assert**; los repositorios y el `EntityManager` se simulan, por lo que esta ejecución no necesita PostgreSQL ni un contexto de Spring.
 
-| Clase bajo prueba | Archivo de pruebas | Casos |
+| Clase bajo prueba|Archivo de pruebas|Casos |
 |---|---|---:|
-| `ServiceOperationCommandServiceImpl` | `ServiceOperationCommandServiceImplTest` | 5 |
-| `RatingCommandServiceImpl` | `RatingCommandServiceImplTest` | 7 |
-| `ReportCommandServiceImpl` | `ReportCommandServiceImplTest` | 5 |
-| `ReportPhotoCommandServiceImpl` | `ReportPhotoCommandServiceImplTest` | 2 |
-| `ServiceOperationQueryServiceImpl` | `ServiceOperationQueryServiceImplTest` | 4 |
-| `ReportQueryServiceImpl` | `ReportQueryServiceImplTest` | 4 |
-| `RatingQueryServiceImpl` | `RatingQueryServiceImplTest` | 5 |
-| **Total** | | **32** |
+| `ServiceOperationCommandServiceImpl`|`ServiceOperationCommandServiceImplTest`|5 |
+| `RatingCommandServiceImpl`|`RatingCommandServiceImplTest`|7 |
+| `ReportCommandServiceImpl`|`ReportCommandServiceImplTest`|5 |
+| `ReportPhotoCommandServiceImpl`|`ReportPhotoCommandServiceImplTest`|2 |
+| `ServiceOperationQueryServiceImpl`|`ServiceOperationQueryServiceImplTest`|4 |
+| `ReportQueryServiceImpl`|`ReportQueryServiceImplTest`|4 |
+| `RatingQueryServiceImpl`|`RatingQueryServiceImplTest`|5 |
+| **Total**|| **32** |
 
 **Resultado verificado:** 32 pruebas ejecutadas, 32 aprobadas, 0 fallos, 0 errores y 0 omitidas. El backend evaluado corresponde a la rama [`feature/monitoring-tests`, commit `c4e3b82`](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/c4e3b821c145c50c8e00b86921d145ee4146cea1). Los resultados por clase de Maven Surefire se conservan en [assets/evidence/cap6/monitoring](assets/evidence/cap6/monitoring/).
 
 **Casos cubiertos**
 
-| Servicio | Verificaciones |
+| Servicio|Verificaciones |
 |---|---|
-| Service Operation Command | Creación con los datos del comando; cambio a `COMPLETED` con asignación de `completedAt`; cambio a `IN_PROGRESS` sin fecha de finalización; rechazo de una operación inexistente y de un estado desconocido. |
-| Rating Command | Creación para una operación completada; rechazo de operación pendiente o inexistente; actualización de puntuación y comentario; eliminación; rechazo de actualización y eliminación cuando la calificación no existe. |
-| Report Command | Creación cuando existe la operación; rechazo si no existe; eliminación de reporte existente e inexistente; persistencia de la foto asociada al reporte. |
-| Report Photo Command | Asociación de una foto a un reporte existente y rechazo cuando el reporte no existe. |
-| Query Services | Listados generales, búsquedas por ID existente e inexistente, reportes y calificaciones por request, y operaciones y calificaciones por técnico. |
+| Service Operation Command|Creación con los datos del comando; cambio a `COMPLETED` con asignación de `completedAt`; cambio a `IN_PROGRESS` sin fecha de finalización; rechazo de una operación inexistente y de un estado desconocido. |
+| Rating Command|Creación para una operación completada; rechazo de operación pendiente o inexistente; actualización de puntuación y comentario; eliminación; rechazo de actualización y eliminación cuando la calificación no existe. |
+| Report Command|Creación cuando existe la operación; rechazo si no existe; eliminación de reporte existente e inexistente; persistencia de la foto asociada al reporte. |
+| Report Photo Command|Asociación de una foto a un reporte existente y rechazo cuando el reporte no existe. |
+| Query Services|Listados generales, búsquedas por ID existente e inexistente, reportes y calificaciones por request, y operaciones y calificaciones por técnico. |
 
 **Evidencia de ejecución (IntelliJ IDEA)**
 
@@ -6329,15 +3183,15 @@ Resumen de los tres Query Services (13 pruebas):
 
 Se incorporan las pruebas implementadas por **Calin** para los servicios de aplicación Command y Query del bounded context SDP. Utilizan **JUnit Jupiter y Mockito**, con preparación de datos y repositorios simulados, ejecución del servicio y comprobación de resultados e interacciones siguiendo AAA. No levantan Spring Boot ni PostgreSQL.
 
-| Clase bajo prueba | Archivo de pruebas | Casos |
+| Clase bajo prueba|Archivo de pruebas|Casos |
 |---|---|---|
-| `RequestCommandServiceImpl` | `RequestCommandServiceImplTest` | 4 |
-| `RequestQueryServiceImpl` | `RequestQueryServiceImplTest` | 2 |
-| `ScheduleCommandServiceImpl` | `ScheduleCommandServiceImplTest` | 5 |
-| `ScheduleQueryServiceImpl` | `ScheduleQueryServiceImplTest` | 2 |
-| `ServiceCommandServiceImpl` | `ServiceCommandServiceImplTest` | 5 |
-| `ServiceQueryServiceImpl` | `ServiceQueryServiceImplTest` | 2 |
-| **Total SDP** | | **20** |
+| `RequestCommandServiceImpl`|`RequestCommandServiceImplTest`|4 |
+| `RequestQueryServiceImpl`|`RequestQueryServiceImplTest`|2 |
+| `ScheduleCommandServiceImpl`|`ScheduleCommandServiceImplTest`|5 |
+| `ScheduleQueryServiceImpl`|`ScheduleQueryServiceImplTest`|2 |
+| `ServiceCommandServiceImpl`|`ServiceCommandServiceImplTest`|5 |
+| `ServiceQueryServiceImpl`|`ServiceQueryServiceImplTest`|2 |
+| **Total SDP**|| **20** |
 
 **Ejecución verificada el 9 de octubre de 2026:** 20 pruebas, 0 fallos, 0 errores y 0 omitidas, sobre `develop` del backend, commit base `a88070e` más los cambios locales de Karate registrados mediante SHA-256. Se ejecutaron las seis clases existentes sin modificar sus pruebas ni el código de negocio.
 
@@ -6371,14 +3225,14 @@ Las siguientes capturas se obtuvieron ejecutando las seis clases directamente en
 
 **Casos cubiertos y límites**
 
-| Clase | Comportamientos comprobados |
+| Clase|Comportamientos comprobados |
 |---|---|
-| Request Command | Crear guarda y devuelve la solicitud simulada; actualizar una solicitud inexistente lanza excepción y no guarda; eliminar una existente llama a `delete`; eliminar una inexistente lanza excepción y no elimina. |
-| Request Query | Consultar una solicitud existente por id y listar solicitudes por cliente, verificando la consulta al repositorio. |
-| Schedule Command | Crear guarda y devuelve el id; actualizar una existente consulta y guarda; actualizar una inexistente lanza excepción; eliminar una existente llama a `deleteById`; eliminar una inexistente lanza excepción sin borrar. |
-| Schedule Query | Consultar un horario existente por id y listar los horarios de un técnico. |
-| Service Command | Crear guarda y devuelve el id; actualizar una existente invoca `updateFrom` y guarda; actualizar una inexistente lanza excepción y no guarda; eliminar una existente llama a `deleteById`; eliminar una inexistente lanza excepción sin borrar. |
-| Service Query | Consultar un servicio existente por id y listar el catálogo completo. |
+| Request Command|Crear guarda y devuelve la solicitud simulada; actualizar una solicitud inexistente lanza excepción y no guarda; eliminar una existente llama a `delete`; eliminar una inexistente lanza excepción y no elimina. |
+| Request Query|Consultar una solicitud existente por id y listar solicitudes por cliente, verificando la consulta al repositorio. |
+| Schedule Command|Crear guarda y devuelve el id; actualizar una existente consulta y guarda; actualizar una inexistente lanza excepción; eliminar una existente llama a `deleteById`; eliminar una inexistente lanza excepción sin borrar. |
+| Schedule Query|Consultar un horario existente por id y listar los horarios de un técnico. |
+| Service Command|Crear guarda y devuelve el id; actualizar una existente invoca `updateFrom` y guarda; actualizar una inexistente lanza excepción y no guarda; eliminar una existente llama a `deleteById`; eliminar una inexistente lanza excepción sin borrar. |
+| Service Query|Consultar un servicio existente por id y listar el catálogo completo. |
 
 No se atribuye cobertura de actualización exitosa de Requests ni de consultas inexistentes o listas vacías a las seis clases: esos casos no están implementados. Las verificaciones con Mockito tampoco demuestran persistencia real ni restricciones de acceso por rol.
 
@@ -6422,13 +3276,13 @@ La autoría se verificó en el historial del backend: [3bb4a17 — unitarias de 
 
 **Regresión del Avance 2 (10/11/2026).** Se ejecutaron las suites conservadas del Trabajo Parcial sobre `develop` (`5391df7`), con Spring Boot y PostgreSQL 17.11 en un entorno local aislado. Las cifras siguientes cuentan **escenarios HTTP** de Karate 2.1.2, no métodos JUnit:
 
-| Suite | Escenarios ejecutados | Aprobados | Fallidos |
+| Suite|Escenarios ejecutados|Aprobados|Fallidos |
 |---|---:|---:|---:|
-| Properties y Component Types | 13 | 13 | 0 |
-| Components y Technician Inventory | 33 | 33 | 0 |
-| SDP: Requests, Schedules y Services | 9 | 9 | 0 |
-| Monitoring: solicitudes sin JWT | 4 | 4 | 0 |
-| **Total** | **59** | **59** | **0** |
+| Properties y Component Types|13|13|0 |
+| Components y Technician Inventory|33|33|0 |
+| SDP: Requests, Schedules y Services|9|9|0 |
+| Monitoring: solicitudes sin JWT|4|4|0 |
+| **Total**|**59**|**59**|**0** |
 
 En la primera corrida, el runner de inventario quedó omitido por tiempo de espera al consultar la documentación OpenAPI; se ejecutó por separado, después de confirmar que Swagger respondía. La corrida de Monitoring solo comprueba el rechazo sin JWT. La validación de sus flujos autenticados sigue pendiente. Véase el [resumen de los reportes de Karate](assets/evidence/cap6/av2/karate-http.json), que excluye credenciales y cuerpos HTTP.
 
@@ -6444,22 +3298,22 @@ Esta evidencia reemplaza la ejecución anterior con mock. Los escenarios crean s
 
 **Herramientas**
 
-| Herramienta | Uso |
+| Herramienta|Uso |
 |---|---|
-| Karate 2.1.2 | Peticiones HTTP, verificación de códigos de estado y aserciones sobre JSON |
-| JUnit Jupiter | Ejecución del runner y verificación del resultado de los escenarios |
-| Spring Boot + PostgreSQL 17.11 | Aplicación y persistencia reales |
-| JWT | Autenticación dinámica de las solicitudes de prueba |
-| Maven Surefire | Ejecución del método seleccionado y generación del resultado JUnit |
-| Reporte HTML de Karate | Resumen y detalle de escenarios y pasos ejecutados |
+| Karate 2.1.2|Peticiones HTTP, verificación de códigos de estado y aserciones sobre JSON |
+| JUnit Jupiter|Ejecución del runner y verificación del resultado de los escenarios |
+| Spring Boot + PostgreSQL 17.11|Aplicación y persistencia reales |
+| JWT|Autenticación dinámica de las solicitudes de prueba |
+| Maven Surefire|Ejecución del método seleccionado y generación del resultado JUnit |
+| Reporte HTML de Karate|Resumen y detalle de escenarios y pasos ejecutados |
 
 **Resultados de ejecución**
 
-| Feature | Escenarios ejecutados | Aprobados | Fallidos | Omitidos |
+| Feature|Escenarios ejecutados|Aprobados|Fallidos|Omitidos |
 |---|---|---|---|---|
-| `properties.feature` | 10 | 10 | 0 | 0 |
-| `component-types.feature` | 3 | 3 | 0 | 0 |
-| **Total** | **13** | **13** | **0** | **0** |
+| `properties.feature`|10|10|0|0 |
+| `component-types.feature`|3|3|0|0 |
+| **Total**|**13**|**13**|**0**|**0** |
 
 La ejecución del **9 de octubre de 2026**, sobre el árbol de trabajo registrado en 6.1.1, completó los 13 escenarios mediante HTTP real; no corresponde a un `dryRun`. En la ejecución conjunta de la parte 1, Surefire registra **20 métodos JUnit**: 19 unitarios y un runner Karate. Su reporte interno registra **13 escenarios Karate**. No se afirma que toda la suite del equipo haya sido ejecutada en conjunto.
 
@@ -6479,13 +3333,13 @@ Detalle de `component-types.feature` — 3 escenarios:
 
 **Escenarios verificados contra el backend real**
 
-| Recurso | Escenarios | Respuestas esperadas |
+| Recurso|Escenarios|Respuestas esperadas |
 |---|---|---|
-| Properties — consultas | Listar todas, filtrar por propietario, buscar por UUID generado y buscar un UUID inexistente | `200` y presencia de los datos preparados; `404` para id inexistente |
-| Properties — creación | Crear con datos válidos, volver a consultar y enviar datos obligatorios ausentes | `201`, persistencia comprobada por `GET`; `400` para datos inválidos |
-| Properties — actualización | Actualizar una existente, volver a consultar y actualizar una inexistente | `200` y cambios persistidos; `404` para inexistente |
-| Properties — eliminación | Eliminar una creada por el escenario y eliminar una inexistente | `204`, seguido de `GET 404` para confirmar eliminación efectiva; `404` para inexistente |
-| Component Types | Listar, crear un nombre único y verificarlo en el catálogo, y enviar JSON malformado | `200`, `201` y presencia del registro persistido; `400` para JSON malformado |
+| Properties — consultas|Listar todas, filtrar por propietario, buscar por UUID generado y buscar un UUID inexistente|`200` y presencia de los datos preparados; `404` para id inexistente |
+| Properties — creación|Crear con datos válidos, volver a consultar y enviar datos obligatorios ausentes|`201`, persistencia comprobada por `GET`; `400` para datos inválidos |
+| Properties — actualización|Actualizar una existente, volver a consultar y actualizar una inexistente|`200` y cambios persistidos; `404` para inexistente |
+| Properties — eliminación|Eliminar una creada por el escenario y eliminar una inexistente|`204`, seguido de `GET 404` para confirmar eliminación efectiva; `404` para inexistente |
+| Component Types|Listar, crear un nombre único y verificarlo en el catálogo, y enviar JSON malformado|`200`, `201` y presencia del registro persistido; `400` para JSON malformado |
 
 **Defectos detectados y corregidos:** además de la eliminación de Properties, las solicitudes inválidas podían terminar en el endpoint de error y devolver `401` en lugar del `400` documentado. Se incorporó `PropertyCatalogRestExceptionHandler`, limitado a `PropertyController` y `ComponentTypeController`, para responder directamente `400` ante errores de validación y JSON malformado. No se deshabilitó la autenticación ni se hicieron públicos los endpoints. No se afirma que el nombre vacío de un Component Type esté validado: ese caso del mock fue reemplazado por una solicitud JSON malformada que la API real sí rechaza.
 
@@ -6512,12 +3366,12 @@ Se conserva una [copia del reporte HTML de Karate](assets/evidence/cap6/assets-p
 
 **Herramientas**
 
-| Herramienta | Uso |
+| Herramienta|Uso |
 |---|---|
-| Karate 2.1.2 (`io.karatelabs`) | Peticiones HTTP, aserciones sobre las respuestas y reporte HTML |
-| JUnit 5 | Runner que ejecuta los features (`Runner.path(...).parallel(5)`) |
-| PostgreSQL 16 (Docker) | Base de datos de la aplicación durante las pruebas |
-| Maven Surefire | Ejecución con `./mvnw test` |
+| Karate 2.1.2 (`io.karatelabs`)|Peticiones HTTP, aserciones sobre las respuestas y reporte HTML |
+| JUnit 5|Runner que ejecuta los features (`Runner.path(...).parallel(5)`) |
+| PostgreSQL 16 (Docker)|Base de datos de la aplicación durante las pruebas |
+| Maven Surefire|Ejecución con `./mvnw test` |
 
 **Estrategia de ejecución**
 
@@ -6529,15 +3383,15 @@ Se sigue el método presentado en clase: la API se levanta por separado en `http
 
 **Organización de los archivos** (`src/test/resources/com/hampcoders/electrolink/assets/integration/`)
 
-| Archivo | Tipo | Propósito |
+| Archivo|Tipo|Propósito |
 |---|---|---|
-| `components.feature` | Feature | 14 escenarios sobre `/api/v1/components` |
-| `technician-inventories.feature` | Feature | 19 escenarios sobre `/api/v1/technician-inventories` |
-| `support/create-technician.feature` | Helper `@ignore` | Registra un usuario `ROLE_TECHNICIAN`, crea su perfil de técnico e inicia sesión; devuelve `token` y `technicianId` |
-| `support/create-user.feature` | Helper `@ignore` | Registra un usuario sin perfil (para el caso 403) |
-| `support/create-component-type.feature` | Helper `@ignore` | Crea un tipo de componente con nombre único |
-| `support/create-component.feature` | Helper `@ignore` | Crea un tipo y un componente con nombre único |
-| `ComponentInventoryKarateTest.java` | Runner JUnit 5 | Ejecuta los dos features en paralelo y genera el reporte HTML |
+| `components.feature`|Feature|14 escenarios sobre `/api/v1/components` |
+| `technician-inventories.feature`|Feature|19 escenarios sobre `/api/v1/technician-inventories` |
+| `support/create-technician.feature`|Helper `@ignore`|Registra un usuario `ROLE_TECHNICIAN`, crea su perfil de técnico e inicia sesión; devuelve `token` y `technicianId` |
+| `support/create-user.feature`|Helper `@ignore`|Registra un usuario sin perfil (para el caso 403) |
+| `support/create-component-type.feature`|Helper `@ignore`|Crea un tipo de componente con nombre único |
+| `support/create-component.feature`|Helper `@ignore`|Crea un tipo y un componente con nombre único |
+| `ComponentInventoryKarateTest.java`|Runner JUnit 5|Ejecuta los dos features en paralelo y genera el reporte HTML |
 
 **Autenticación y datos de prueba**
 
@@ -6575,11 +3429,11 @@ Consulta del detalle de stock de un componente (`GET /technician/{id}/stocks/{co
 
 Estos defectos no aparecían en las pruebas unitarias, porque allí los repositorios están simulados. Solo se manifestaron al ejecutar la API real con PostgreSQL.
 
-| Defecto | Síntoma en la API real | Corrección |
+| Defecto|Síntoma en la API real|Corrección |
 |---|---|---|
-| La consulta `findByTechnicianInventoryIdAndComponentUid` comparaba el id del inventario (UUID) con el id del técnico (Long) | `GET /technician/{id}/stocks/{componentId}` nunca devolvía el detalle (error de tipos en Hibernate) | Nueva consulta `findByTechnicianIdAndComponentUid`, que filtra por `technicianInventory.technicianId` |
-| `InventoryStockList.addItem` siempre añadía un ítem nuevo | Agregar dos veces el mismo componente creaba dos filas de stock | Si el componente ya está en el inventario se suma la cantidad (`ComponentStock.increaseQuantity`) y se actualiza el umbral |
-| No había manejo de excepciones en los controladores; Spring reenviaba los errores a `/error`, una ruta protegida | Duplicados, recursos inexistentes y validaciones respondían `401 Unauthorized` | `AssetsRestExceptionHandler` (solo para `ComponentController` y `TechnicianInventoryController`) devuelve 409, 404 y 400 con un cuerpo `{"message": ...}` |
+| La consulta `findByTechnicianInventoryIdAndComponentUid` comparaba el id del inventario (UUID) con el id del técnico (Long)|`GET /technician/{id}/stocks/{componentId}` nunca devolvía el detalle (error de tipos en Hibernate)|Nueva consulta `findByTechnicianIdAndComponentUid`, que filtra por `technicianInventory.technicianId` |
+| `InventoryStockList.addItem` siempre añadía un ítem nuevo|Agregar dos veces el mismo componente creaba dos filas de stock|Si el componente ya está en el inventario se suma la cantidad (`ComponentStock.increaseQuantity`) y se actualiza el umbral |
+| No había manejo de excepciones en los controladores; Spring reenviaba los errores a `/error`, una ruta protegida|Duplicados, recursos inexistentes y validaciones respondían `401 Unauthorized`|`AssetsRestExceptionHandler` (solo para `ComponentController` y `TechnicianInventoryController`) devuelve 409, 404 y 400 con un cuerpo `{"message": ...}` |
 
 **Comportamientos observados**
 
@@ -6589,24 +3443,24 @@ Estos defectos no aparecían en las pruebas unitarias, porque allí los reposito
 
 **Commits relacionados**
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| Repository|Branch|Commit Id|Commit Message|Commit Message Body|Committed on (Date) |
 |---|---|---|---|---|---|
-| G2-Diseno-de-Experimentos/ElectroLink-Backend | feature/assets-karate-integration | [7a810e8](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/7a810e8) | fix: find stock item by technician id | — | 08/10/2026 |
-| G2-Diseno-de-Experimentos/ElectroLink-Backend | feature/assets-karate-integration | [c9313b6](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/c9313b6) | fix: merge stock when adding a component already in inventory | — | 08/10/2026 |
-| G2-Diseno-de-Experimentos/ElectroLink-Backend | feature/assets-karate-integration | [da8773f](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/da8773f) | feat: map component and inventory errors to http status codes | — | 08/10/2026 |
-| G2-Diseno-de-Experimentos/ElectroLink-Backend | feature/assets-karate-integration | [65c673a](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/65c673a) | test: add karate integration scenarios for components and technician inventory | — | 08/10/2026 |
+| G2-Diseno-de-Experimentos/ElectroLink-Backend|feature/assets-karate-integration|[7a810e8](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/7a810e8)|fix: find stock item by technician id|—|08/10/2026 |
+| G2-Diseno-de-Experimentos/ElectroLink-Backend|feature/assets-karate-integration|[c9313b6](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/c9313b6)|fix: merge stock when adding a component already in inventory|—|08/10/2026 |
+| G2-Diseno-de-Experimentos/ElectroLink-Backend|feature/assets-karate-integration|[da8773f](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/da8773f)|feat: map component and inventory errors to http status codes|—|08/10/2026 |
+| G2-Diseno-de-Experimentos/ElectroLink-Backend|feature/assets-karate-integration|[65c673a](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/65c673a)|test: add karate integration scenarios for components and technician inventory|—|08/10/2026 |
 
 #### Bounded Context Monitoring — Service Operations, Reports, Photos y Ratings
 
 Se crearon cuatro archivos Karate 2.1.2 y un runner JUnit específico, `MonitoringKarateTest`, para los endpoints `/api/v1/service-operations`, `/api/v1/reports`, `/api/v1/photos` y `/api/v1/ratings`. La URL se configura con `MONITORING_BASE_URL` o `-Dmonitoring.baseUrl`; el valor predeterminado es `http://localhost:8091`. El JWT se proporciona mediante `MONITORING_JWT` o `-Dmonitoring.jwt`, sin guardarlo en el repositorio. Los escenarios que necesitan datos preexistentes utilizan `MONITORING_REQUEST_ID`, `MONITORING_TECHNICIAN_ID` y `MONITORING_REPORT_ID`.
 
-| Feature | Escenarios definidos | Cobertura prevista |
+| Feature|Escenarios definidos|Cobertura prevista |
 |---|---:|---|
-| `service-operations.feature` | 5 | Acceso sin token, listado autenticado, ID inexistente, creación y finalización con `completedAt`, consulta por técnico. |
-| `reports.feature` | 5 | Acceso sin token, listado, ID inexistente, creación/consulta/eliminación y consulta por request. |
-| `photos.feature` | 3 | Acceso sin token, asociación a un reporte y rechazo de reporte inexistente. |
-| `ratings.feature` | 5 | Acceso sin token, listado, ID inexistente, creación/actualización/eliminación y consultas por request y técnico. |
-| **Total** | **18** | |
+| `service-operations.feature`|5|Acceso sin token, listado autenticado, ID inexistente, creación y finalización con `completedAt`, consulta por técnico. |
+| `reports.feature`|5|Acceso sin token, listado, ID inexistente, creación/consulta/eliminación y consulta por request. |
+| `photos.feature`|3|Acceso sin token, asociación a un reporte y rechazo de reporte inexistente. |
+| `ratings.feature`|5|Acceso sin token, listado, ID inexistente, creación/actualización/eliminación y consultas por request y técnico. |
+| **Total**|**18**||
 
 **Ejecución HTTP real (09/10/2026):** con Spring Boot en `localhost:8091` y PostgreSQL local de pruebas, `MonitoringKarateTest#monitoringEndpoints` ejecutó los cuatro escenarios sin JWT. Los cuatro pasaron y comprobaron `401 Unauthorized` en cada endpoint; Surefire registró 1 método JUnit aprobado, sin errores ni omisiones. El runner también había parseado los cuatro features y sus 18 escenarios con `dryRun`, que no cuenta como ejecución HTTP.
 
@@ -6640,12 +3494,12 @@ Calin implementó originalmente tres features Karate en el commit [073f348](http
 
 Los fixtures Java comprueban los códigos de creación y devuelven los ids/payloads a Karate. Los features realizan GET, PUT y DELETE reales y comprueban las consultas posteriores. El runner limpia en `finally` solamente las solicitudes, horarios, servicios y propiedades creados por esta ejecución, incluso ante un fallo. Las cuentas de prueba permanecen en la base aislada porque no existe endpoint para eliminarlas.
 
-| Feature | Escenarios ejecutados | Verificaciones |
+| Feature|Escenarios ejecutados|Verificaciones |
 |---|---|---|
-| [request.feature](assets/evidence/cap6/sdp-calin/features/request.feature) | 3 | Registro real `201` en preparación; consulta por id y cliente `200`; actualización y eliminación `200`, seguida de consulta `404`; consulta sin token `401`. |
-| [schedules.feature](assets/evidence/cap6/sdp-calin/features/schedules.feature) | 3 | Registro real `200` en preparación; consulta por técnico `200` con día y horas; actualización `200` y valores persistidos; eliminación `200` y ausencia en la lista; consulta sin token `401`. |
-| [services.feature](assets/evidence/cap6/sdp-calin/features/services.feature) | 3 | Registro real `200` en preparación; consulta por id y catálogo `200`; actualización `200` con nombre/precio persistidos; eliminación `200` seguida de consulta `404`; consulta sin token `401`. |
-| **Total SDP** | **9** | **9 aprobados, 0 fallidos y 0 omitidos** |
+| [request.feature](assets/evidence/cap6/sdp-calin/features/request.feature)|3|Registro real `201` en preparación; consulta por id y cliente `200`; actualización y eliminación `200`, seguida de consulta `404`; consulta sin token `401`. |
+| [schedules.feature](assets/evidence/cap6/sdp-calin/features/schedules.feature)|3|Registro real `200` en preparación; consulta por técnico `200` con día y horas; actualización `200` y valores persistidos; eliminación `200` y ausencia en la lista; consulta sin token `401`. |
+| [services.feature](assets/evidence/cap6/sdp-calin/features/services.feature)|3|Registro real `200` en preparación; consulta por id y catálogo `200`; actualización `200` con nombre/precio persistidos; eliminación `200` seguida de consulta `404`; consulta sin token `401`. |
+| **Total SDP**|**9**|**9 aprobados, 0 fallidos y 0 omitidos** |
 
 **Resultado de ejecución real — 9 de octubre de 2026**
 
@@ -6698,11 +3552,11 @@ Los mismos archivos `properties.feature` y `component-types.feature` ejecutados 
 
 **Precondiciones:** `AssetsKarateIT` registra un usuario único y obtiene un JWT real. El `Background` configura la URL y la autenticación; los escenarios preparan sus propios registros, usan los UUID devueltos por la API y comprueban las consecuencias mediante consultas posteriores.
 
-| Feature | Comportamientos expresados | Casos ejecutados |
+| Feature|Comportamientos expresados|Casos ejecutados |
 |---|---|---|
-| Properties | Consultar todas y por propietario; buscar existentes e inexistentes; registrar, validar datos obligatorios, actualizar y eliminar con comprobación de persistencia | 10 |
-| Component Types | Consultar el catálogo, registrar un nombre único y rechazar JSON malformado | 3 |
-| **Total** | **Los mismos escenarios Karate de 6.1.2, no una ejecución adicional** | **13 aprobados** |
+| Properties|Consultar todas y por propietario; buscar existentes e inexistentes; registrar, validar datos obligatorios, actualizar y eliminar con comprobación de persistencia|10 |
+| Component Types|Consultar el catálogo, registrar un nombre único y rechazar JSON malformado|3 |
+| **Total**|**Los mismos escenarios Karate de 6.1.2, no una ejecución adicional**|**13 aprobados** |
 
 **Ejemplo literal del feature de Properties**
 
@@ -6753,14 +3607,14 @@ Los [features de Properties](assets/evidence/cap6/assets-parte1/features/propert
 
 **Relación entre escenarios y User Stories**
 
-| User Story | Feature | Escenarios |
+| User Story|Feature|Escenarios |
 |---|---|---|
-| US-31 Crear componente eléctrico | `components.feature` | Ciclo de vida completo (Outline × 2), listado, nombre duplicado (409), datos inválidos (Outline × 3, 400), sin token (401) |
-| US-32 Editar componente eléctrico | `components.feature` | Actualización en el ciclo de vida, nombre vacío (400), componente inexistente (404), id no positivo (400) |
-| US-33 Eliminar componente eléctrico | `components.feature` | Eliminación en el ciclo de vida, componente inexistente (404), componente en uso en un stock (409) |
-| US-37 Registro de inventario de componentes | `technician-inventories.feature` | Inventario creado al registrar el perfil técnico, inventario duplicado (409), usuario sin perfil (403), técnico inexistente (404), agregar componente, sumar cantidad, datos inválidos (Outline × 2), componente o técnico inexistente (Outline × 2), detalle de stock, quitar componente, sin token (401) |
-| US-38 Actualización de stock de componentes | `technician-inventories.feature` | Actualizar cantidad y umbral, componente fuera del inventario (404), cantidad negativa (400) |
-| US-39 Alertas de stock mínimo | `technician-inventories.feature` | El inventario aparece en `/low-stock` con cantidad menor a 5 y no aparece con stock suficiente |
+| US-31 Crear componente eléctrico|`components.feature`|Ciclo de vida completo (Outline × 2), listado, nombre duplicado (409), datos inválidos (Outline × 3, 400), sin token (401) |
+| US-32 Editar componente eléctrico|`components.feature`|Actualización en el ciclo de vida, nombre vacío (400), componente inexistente (404), id no positivo (400) |
+| US-33 Eliminar componente eléctrico|`components.feature`|Eliminación en el ciclo de vida, componente inexistente (404), componente en uso en un stock (409) |
+| US-37 Registro de inventario de componentes|`technician-inventories.feature`|Inventario creado al registrar el perfil técnico, inventario duplicado (409), usuario sin perfil (403), técnico inexistente (404), agregar componente, sumar cantidad, datos inválidos (Outline × 2), componente o técnico inexistente (Outline × 2), detalle de stock, quitar componente, sin token (401) |
+| US-38 Actualización de stock de componentes|`technician-inventories.feature`|Actualizar cantidad y umbral, componente fuera del inventario (404), cantidad negativa (400) |
+| US-39 Alertas de stock mínimo|`technician-inventories.feature`|El inventario aparece en `/low-stock` con cantidad menor a 5 y no aparece con stock suficiente |
 
 **Ejemplo: escenario con datos (Scenario Outline) — `components.feature`**
 
@@ -6851,13 +3705,13 @@ Los cuatro archivos `.feature` de Monitoring describen el comportamiento de Serv
 
 **Precondiciones:** el `Background` configura `baseUrl`, cuyo valor predeterminado es `http://localhost:8091`. Los escenarios `@auth` requieren un JWT suministrado mediante `MONITORING_JWT` o `-Dmonitoring.jwt`; los marcados además con `@seeded` requieren IDs de request, técnico y reporte preparados en la base de pruebas. Ninguna credencial ni token se incluye en estos archivos.
 
-| Feature | Escenarios definidos | Comportamientos descritos | HTTP aprobado |
+| Feature|Escenarios definidos|Comportamientos descritos|HTTP aprobado |
 |---|---:|---|---:|
-| [`service-operations.feature`](assets/evidence/cap6/monitoring/features/service-operations.feature) | 5 | Acceso sin JWT, listado, ID inexistente, creación y transición a `COMPLETED` con `completedAt`, consulta por técnico | 1 (`401`) |
-| [`reports.feature`](assets/evidence/cap6/monitoring/features/reports.feature) | 5 | Acceso sin JWT, listado, ID inexistente, creación/consulta/eliminación y búsqueda por request | 1 (`401`) |
-| [`photos.feature`](assets/evidence/cap6/monitoring/features/photos.feature) | 3 | Rechazo sin JWT, asociación de foto a reporte y reporte inexistente | 1 (`401`) |
-| [`ratings.feature`](assets/evidence/cap6/monitoring/features/ratings.feature) | 5 | Acceso sin JWT, listado, ID inexistente, ciclo de creación/actualización/eliminación para una operación completada y búsquedas por request y técnico | 1 (`401`) |
-| **Total** | **18** | **Los mismos escenarios Karate descritos en 6.1.2** | **4 aprobados** |
+| [`service-operations.feature`](assets/evidence/cap6/monitoring/features/service-operations.feature)|5|Acceso sin JWT, listado, ID inexistente, creación y transición a `COMPLETED` con `completedAt`, consulta por técnico|1 (`401`) |
+| [`reports.feature`](assets/evidence/cap6/monitoring/features/reports.feature)|5|Acceso sin JWT, listado, ID inexistente, creación/consulta/eliminación y búsqueda por request|1 (`401`) |
+| [`photos.feature`](assets/evidence/cap6/monitoring/features/photos.feature)|3|Rechazo sin JWT, asociación de foto a reporte y reporte inexistente|1 (`401`) |
+| [`ratings.feature`](assets/evidence/cap6/monitoring/features/ratings.feature)|5|Acceso sin JWT, listado, ID inexistente, ciclo de creación/actualización/eliminación para una operación completada y búsquedas por request y técnico|1 (`401`) |
+| **Total**|**18**|**Los mismos escenarios Karate descritos en 6.1.2**|**4 aprobados** |
 
 **Ejemplo literal ejecutado — acceso sin JWT en `photos.feature`:**
 
@@ -6957,22 +3811,22 @@ Las pruebas de sistema observan el comportamiento de ElectroLink desde las inter
 
 #### Entorno y alcance
 
-| Componente | Configuración evaluada |
+| Componente|Configuración evaluada |
 |---|---|
-| Backend | [ElectroLink-Backend, `5391df7`](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/5391df7e91861cf5797ed8b65cc1770bdf402add), Spring Boot y PostgreSQL 17.11 en un entorno local aislado. |
-| Frontend | [Electrolink-Frontend, `e44a087`](https://github.com/G2-Diseno-de-Experimentos/Electrolink-Frontend/commit/e44a087335c9baf3dcc5b65f1158cd60c1d99f6f), rama `develop`, compilada en modo desarrollo. En la copia de pruebas solo se cambió la URL de la API para apuntar al backend local. |
-| Ejecución | 10/11/2026, Edge en modo headless con Playwright 1.58.2. Cuentas y direcciones de prueba sin datos reales. |
-| Límites | La API no se simuló. Se bloquearon las solicitudes a terceros; no se evaluaron los mapas externos, las fuentes externas ni la geocodificación. No se ejecutó la app nativa. |
+| Backend|[ElectroLink-Backend, `5391df7`](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/5391df7e91861cf5797ed8b65cc1770bdf402add), Spring Boot y PostgreSQL 17.11 en un entorno local aislado. |
+| Frontend|[Electrolink-Frontend, `e44a087`](https://github.com/G2-Diseno-de-Experimentos/Electrolink-Frontend/commit/e44a087335c9baf3dcc5b65f1158cd60c1d99f6f), rama `develop`, compilada en modo desarrollo. En la copia de pruebas solo se cambió la URL de la API para apuntar al backend local. |
+| Ejecución|10/11/2026, Edge en modo headless con Playwright 1.58.2. Cuentas y direcciones de prueba sin datos reales. |
+| Límites|La API no se simuló. Se bloquearon las solicitudes a terceros; no se evaluaron los mapas externos, las fuentes externas ni la geocodificación. No se ejecutó la app nativa. |
 
 #### Casos ejecutados
 
-| ID | Procedimiento | Resultado esperado | Resultado observado |
+| ID|Procedimiento|Resultado esperado|Resultado observado |
 |---|---|---|---|
-| ST-API-01 · US-34 a US-36 | Iniciar sesión, registrar una propiedad, consultarla, editarla, volver a consultarla y eliminarla. Comprobar también el acceso sin sesión. | La API rechaza la consulta anónima; persiste altas y cambios; el registro eliminado deja de existir. | **Aprobado.** Sin sesión: 401. Alta: 201. Consulta y edición: 200, con datos persistidos. Baja: 204; consulta posterior: 404. |
-| ST-WEB-01 · Acceso | Completar el formulario de inicio de sesión con una cuenta sintética de propietario. | Autenticación exitosa y navegación al panel del propietario. | **Aprobado.** La API devolvió 200 y Angular abrió el panel de propietario. |
-| ST-WEB-02 · US-34 | Preparar una propiedad por API, ingresar al módulo Propiedades, seleccionar el registro y recargar. | El registro se visualiza en la lista y el detalle, y permanece tras recargar. | **Aprobado.** La lista y el detalle mostraron el dato persistido. El alta se hizo como preparación por API, no mediante el mapa del formulario web. |
-| ST-WEB-03 · Registro | Pulsar «Regístrate» en el formulario de inicio de sesión. | El enlace abre el formulario de registro. | **Falló.** La navegación terminó en la página inicial en lugar de abrir el formulario. |
-| ST-WEB-04 · Privacidad | Crear una propiedad para una cuenta sintética y revisar el módulo Propiedades desde una segunda cuenta en una sesión separada. | La segunda cuenta no recibe ni visualiza la propiedad de la primera. | **Falló.** La API entregó el registro a la segunda cuenta y la interfaz lo mostró. |
+| ST-API-01 · US-34 a US-36|Iniciar sesión, registrar una propiedad, consultarla, editarla, volver a consultarla y eliminarla. Comprobar también el acceso sin sesión.|La API rechaza la consulta anónima; persiste altas y cambios; el registro eliminado deja de existir.|**Aprobado.** Sin sesión: 401. Alta: 201. Consulta y edición: 200, con datos persistidos. Baja: 204; consulta posterior: 404. |
+| ST-WEB-01 · Acceso|Completar el formulario de inicio de sesión con una cuenta sintética de propietario.|Autenticación exitosa y navegación al panel del propietario.|**Aprobado.** La API devolvió 200 y Angular abrió el panel de propietario. |
+| ST-WEB-02 · US-34|Preparar una propiedad por API, ingresar al módulo Propiedades, seleccionar el registro y recargar.|El registro se visualiza en la lista y el detalle, y permanece tras recargar.|**Aprobado.** La lista y el detalle mostraron el dato persistido. El alta se hizo como preparación por API, no mediante el mapa del formulario web. |
+| ST-WEB-03 · Registro|Pulsar «Regístrate» en el formulario de inicio de sesión.|El enlace abre el formulario de registro.|**Falló.** La navegación terminó en la página inicial en lugar de abrir el formulario. |
+| ST-WEB-04 · Privacidad|Crear una propiedad para una cuenta sintética y revisar el módulo Propiedades desde una segunda cuenta en una sesión separada.|La segunda cuenta no recibe ni visualiza la propiedad de la primera.|**Falló.** La API entregó el registro a la segunda cuenta y la interfaz lo mostró. |
 
 **Balance:** 5 casos ejecutados, 3 aprobados y 2 fallidos. Estos resultados no certifican la totalidad de los procesos de ElectroLink. La [suite reproducible](scripts/run-av2-system-tests.cjs) y el [registro de la ejecución](assets/evidence/cap6/av2/system-tests.json) conservan el alcance y las versiones. Las capturas se tomaron automáticamente, sin cursor.
 
@@ -6982,10 +3836,10 @@ Las pruebas de sistema observan el comportamiento de ElectroLink desde las inter
 
 #### Casos móviles diseñados, no ejecutados
 
-| ID | Flujo en Flutter | Precondición | Criterio de aceptación |
+| ID|Flujo en Flutter|Precondición|Criterio de aceptación |
 |---|---|---|---|
-| ST-MOB-01 | Desde el panel del propietario, elegir la categoría del servicio, seleccionar una propiedad y completar la confirmación de solicitud. | Compilación Android vinculada a la API de pruebas; propietario, propiedad y servicio de prueba disponibles. | La app confirma el registro y una consulta posterior muestra la solicitud asociada al propietario y a la propiedad seleccionada. |
-| ST-MOB-02 | Como técnico, abrir Inventario, agregar un componente y comprobar la cantidad después de volver a ingresar. | Cuenta técnica y componente disponibles; backend de pruebas con inventario habilitado. | El componente y la cantidad se muestran correctamente después de recargar los datos; el inventario de otra cuenta no se modifica. |
+| ST-MOB-01|Desde el panel del propietario, elegir la categoría del servicio, seleccionar una propiedad y completar la confirmación de solicitud.|Compilación Android vinculada a la API de pruebas; propietario, propiedad y servicio de prueba disponibles.|La app confirma el registro y una consulta posterior muestra la solicitud asociada al propietario y a la propiedad seleccionada. |
+| ST-MOB-02|Como técnico, abrir Inventario, agregar un componente y comprobar la cantidad después de volver a ingresar.|Cuenta técnica y componente disponibles; backend de pruebas con inventario habilitado.|El componente y la cantidad se muestran correctamente después de recargar los datos; el inventario de otra cuenta no se modifica. |
 
 ## 6.2. Static testing & Verification
 
@@ -6995,24 +3849,24 @@ La revisión del Avance 2 cubre el backend Java en `5391df7` y una revisión foc
 
 #### 6.2.1.1. Coding standard & Code conventions
 
-| Aspecto | Convención o criterio |
+| Aspecto|Convención o criterio |
 |---|---|
-| Nombres | `PascalCase` en clases y tipos, `camelCase` en variables y métodos, y `UPPER_SNAKE_CASE` en constantes. |
-| Organización | Paquetes en minúsculas y separación por contexto y capa: dominio, aplicación, infraestructura e interfaces REST. |
-| Formato Java | Reglas de Google Java Style en `google_checks.xml`: sangría, imports, longitud de línea y documentación, entre otras. |
-| Pruebas | Nombres que describen el comportamiento, con preparación, acción y aserción separadas; se evita mezclar validaciones no relacionadas en un solo caso. |
+| Nombres|`PascalCase` en clases y tipos, `camelCase` en variables y métodos, y `UPPER_SNAKE_CASE` en constantes. |
+| Organización|Paquetes en minúsculas y separación por contexto y capa: dominio, aplicación, infraestructura e interfaces REST. |
+| Formato Java|Reglas de Google Java Style en `google_checks.xml`: sangría, imports, longitud de línea y documentación, entre otras. |
+| Pruebas|Nombres que describen el comportamiento, con preparación, acción y aserción separadas; se evita mezclar validaciones no relacionadas en un solo caso. |
 
 Se ejecutó `mvn -B checkstyle:check` con Maven Checkstyle Plugin **3.6.0** y motor **9.3**. El XML listó **318 archivos**, **0 errores** y **2 474 advertencias**. Como el POM usa `violationSeverity=error`, el objetivo finalizó satisfactoriamente; eso no implica conformidad completa.
 
-| Regla | Advertencias |
+| Regla|Advertencias |
 |---|---:|
-| Sangría (`Indentation`) | 1 262 |
-| Javadoc de tipos (`MissingJavadocType`) | 293 |
-| Orden de imports (`CustomImportOrder`) | 292 |
-| Longitud de línea (`LineLength`) | 189 |
-| Javadoc de métodos (`MissingJavadocMethod`) | 148 |
-| Otras reglas | 290 |
-| **Total** | **2 474** |
+| Sangría (`Indentation`)|1 262 |
+| Javadoc de tipos (`MissingJavadocType`)|293 |
+| Orden de imports (`CustomImportOrder`)|292 |
+| Longitud de línea (`LineLength`)|189 |
+| Javadoc de métodos (`MissingJavadocMethod`)|148 |
+| Otras reglas|290 |
+| **Total**|**2 474** |
 
 Para reducir la deuda sin dificultar las revisiones, se prioriza corregir el estilo en los archivos modificados por cada cambio, empezando por sangría e imports. La revisión de estilo no reemplaza la evaluación funcional ni de seguridad.
 
@@ -7020,19 +3874,19 @@ Para reducir la deuda sin dificultar las revisiones, se prioriza corregir el est
 
 Después de compilar la copia de `develop` con `release 21`, se ejecutó el objetivo `spotbugs:spotbugs` del plugin Maven **4.10.5.0**, con SpotBugs **4.10.5**, Find Security Bugs **1.14.0**, esfuerzo máximo y umbral bajo. Se analizaron **320 clases** y se registraron **132 avisos**, sin errores del analizador ni clases faltantes.
 
-| Categoría del analizador | Avisos | Interpretación |
+| Categoría del analizador|Avisos|Interpretación |
 |---|---:|---|
-| Security | 80 | Incluye 65 entradas `SPRING_ENDPOINT`; son puntos de entrada que requieren revisión, no 65 vulnerabilidades comprobadas. |
-| Malicious code | 40 | Principalmente exposición de referencias mutables; el nombre de la categoría no demuestra código malicioso. |
-| Bad practice | 9 | Prácticas que conviene revisar por mantenibilidad y robustez. |
-| Correctness, I18N y Style | 3 | Un aviso en cada categoría. |
-| **Total** | **132** | **44 de prioridad 2 y 88 de prioridad 3.** |
+| Security|80|Incluye 65 entradas `SPRING_ENDPOINT`; son puntos de entrada que requieren revisión, no 65 vulnerabilidades comprobadas. |
+| Malicious code|40|Principalmente exposición de referencias mutables; el nombre de la categoría no demuestra código malicioso. |
+| Bad practice|9|Prácticas que conviene revisar por mantenibilidad y robustez. |
+| Correctness, I18N y Style|3|Un aviso en cada categoría. |
+| **Total**|**132**|**44 de prioridad 2 y 88 de prioridad 3.** |
 
-| Hallazgo | Evidencia y valoración | Acción propuesta |
+| Hallazgo|Evidencia y valoración|Acción propuesta |
 |---|---|---|
-| AV2-CQ-01 · Variable local innecesaria | `DLS_DEAD_LOCAL_STORE` en `ReportPhotoCommandServiceImpl.handle`: se asigna el reporte a una variable que no vuelve a leerse. La consulta sí valida que el reporte exista. | Eliminar la asignación innecesaria, conservando la validación. |
-| AV2-CS-01 · Privacidad de propiedades | La revisión de la pantalla y de `PropertyController` mostró que la lista general no se limita al propietario autenticado. **ST-WEB-04** confirmó que una segunda cuenta sintética recibe y visualiza el registro de la primera. | Aplicar el control de titularidad en el backend y probar los accesos permitidos y denegados; usar en la web la consulta correspondiente a la sesión. |
-| AV2-CS-02 · Datos de sesión en consola | La revisión de `SignInComponent` mostró que imprime la respuesta completa del login, que contiene el JWT. No se copiaron tokens a la evidencia. | Eliminar el log o limitarlo a datos que no identifiquen la sesión. |
+| AV2-CQ-01 · Variable local innecesaria|`DLS_DEAD_LOCAL_STORE` en `ReportPhotoCommandServiceImpl.handle`: se asigna el reporte a una variable que no vuelve a leerse. La consulta sí valida que el reporte exista.|Eliminar la asignación innecesaria, conservando la validación. |
+| AV2-CS-01 · Privacidad de propiedades|La revisión de la pantalla y de `PropertyController` mostró que la lista general no se limita al propietario autenticado. **ST-WEB-04** confirmó que una segunda cuenta sintética recibe y visualiza el registro de la primera.|Aplicar el control de titularidad en el backend y probar los accesos permitidos y denegados; usar en la web la consulta correspondiente a la sesión. |
+| AV2-CS-02 · Datos de sesión en consola|La revisión de `SignInComponent` mostró que imprime la respuesta completa del login, que contiene el JWT. No se copiaron tokens a la evidencia.|Eliminar el log o limitarlo a datos que no identifiquen la sesión. |
 
 El [resumen de análisis estático](assets/evidence/cap6/av2/static-analysis.json) contiene categorías, reglas y ubicaciones. El análisis es una revisión de código y bytecode; no se ejecutó un escaneo de vulnerabilidades de dependencias ni una auditoría de producción.
 
@@ -7042,11 +3896,11 @@ Además de esta revisión puntual, el pipeline de Jenkins analiza cada cambio en
 
 Se revisaron los cambios previos de Leonardo y los flujos que se volvieron a ejecutar para el Avance 2. Se trata de una **revisión técnica del código y de las evidencias**. No se registran aprobaciones de pares sin un enlace o acta que las confirme.
 
-| Revisión | Evidencia revisada | Decisión y seguimiento |
+| Revisión|Evidencia revisada|Decisión y seguimiento |
 |---|---|---|
-| RV-01 · Eliminación de propiedades | [Corrección `b4c5a20`](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/b4c5a2063995bbf596e055544c9d6630a3da5979), regresión de `PropertyCommandServiceImplTest` y ST-API-01. | **Verificada.** La prueba de sistema confirmó la baja y que el registro ya no se consulta. |
-| RV-02 · Datos y ambiente de integración | [Migración a HTTP real `d0f7403`](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/d0f7403235ff323e5fa486477a1b0560493b9216) y [regresión SDP `65f9cff`](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/65f9cff26b4b1b12a73e0978719d8cf86f75ac15). | **Verificada dentro del alcance.** Se mantuvieron la base aislada y las sesiones sintéticas, separando las ejecuciones HTTP de los `dryRun`. |
-| RV-03 · Navegación y autorización | ST-WEB-03, ST-WEB-04 y AV2-CS-02. | **Abierta.** Corregir el enlace de registro, el alcance de la consulta de propiedades y el registro del JWT en consola. Adjuntar el cambio y repetir las pruebas antes de cerrar. |
+| RV-01 · Eliminación de propiedades|[Corrección `b4c5a20`](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/b4c5a2063995bbf596e055544c9d6630a3da5979), regresión de `PropertyCommandServiceImplTest` y ST-API-01.|**Verificada.** La prueba de sistema confirmó la baja y que el registro ya no se consulta. |
+| RV-02 · Datos y ambiente de integración|[Migración a HTTP real `d0f7403`](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/d0f7403235ff323e5fa486477a1b0560493b9216) y [regresión SDP `65f9cff`](https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend/commit/65f9cff26b4b1b12a73e0978719d8cf86f75ac15).|**Verificada dentro del alcance.** Se mantuvieron la base aislada y las sesiones sintéticas, separando las ejecuciones HTTP de los `dryRun`. |
+| RV-03 · Navegación y autorización|ST-WEB-03, ST-WEB-04 y AV2-CS-02.|**Abierta.** Corregir el enlace de registro, el alcance de la consulta de propiedades y el registro del JWT en consola. Adjuntar el cambio y repetir las pruebas antes de cerrar. |
 
 ## 6.3. Validation Interviews
 
@@ -7099,10 +3953,10 @@ Se revisaron los cambios previos de Leonardo y los flujos que se volvieron a eje
 
 ### 6.3.2. Registro de Entrevistas
 
-| Participante | Duración y evidencia | Aportes sobre el producto |
+| Participante|Duración y evidencia|Aportes sobre el producto |
 |---|---|---|
-| Leonardo Prieto | 6 min 28 s. Inicio: 00:00. **Enlace de la entrevista pendiente.** | Entendió que ElectroLink pone en contacto a clientes y técnicos eléctricos. La interfaz le transmitió confianza y destacó la disponibilidad y la búsqueda por cercanía como criterios para elegir un técnico. Sugirió incorporar un chat en tiempo real y sumar imágenes e información visual. |
-| Piero Tenorio Medina | 7 min 53 s; inicio: 00:00. [Video de la entrevista](https://youtu.be/Epc6R8F4hjE). | Comprendió el propósito de la plataforma, valoró la gestión de componentes y encontró útil poder agregarlos al inventario. La interfaz le transmitió confianza, aunque propuso reorganizar las secciones, mejorar la paleta de colores y presentar los componentes en tablas. |
+| Leonardo Prieto|6 min 28 s. Inicio: 00:00. **Enlace de la entrevista pendiente.**|Entendió que ElectroLink pone en contacto a clientes y técnicos eléctricos. La interfaz le transmitió confianza y destacó la disponibilidad y la búsqueda por cercanía como criterios para elegir un técnico. Sugirió incorporar un chat en tiempo real y sumar imágenes e información visual. |
+| Piero Tenorio Medina|7 min 53 s; inicio: 00:00. [Video de la entrevista](https://youtu.be/Epc6R8F4hjE).|Comprendió el propósito de la plataforma, valoró la gestión de componentes y encontró útil poder agregarlos al inventario. La interfaz le transmitió confianza, aunque propuso reorganizar las secciones, mejorar la paleta de colores y presentar los componentes en tablas. |
 
 ### 6.3.3. Evaluaciones según heurísticas
 
@@ -7119,30 +3973,30 @@ Se evaluaron el diseño y la accesibilidad de ElectroLink Web. Se identificaron 
 
 **Hallazgos de la evaluación heurística**
 
-| ID | Hallazgo | Severidad | Principio afectado |
+| ID|Hallazgo|Severidad|Principio afectado |
 |---|---|---:|---|
-| UX-2025-01 | Volver al inicio requiere recorrer de nuevo las páginas largas. | 2 | Control del usuario. |
-| UX-2025-02 | Algunos recursos visuales informativos no tienen una alternativa accesible. | 3 | Accesibilidad e inclusión. |
-| UX-2025-03 | Las acciones principales no destacan lo suficiente frente a las secundarias. | 2 | Jerarquía visual. |
-| UX-2025-04 | Los accesos de cliente y proveedor se distinguen poco visualmente. | 2 | Consistencia y estándares. |
-| UX-2025-05 | No resulta evidente qué gana el técnico al publicar un servicio. | 2 | Reconocimiento y claridad. |
-| UX-2025-06 | El panel del proveedor no da prioridad visual a las solicitudes nuevas. | 3 | Visibilidad del estado. |
-| UX-2025-07 | Al guardar o completar ciertas acciones no aparece una confirmación clara. | 3 | Retroalimentación del sistema. |
-| UX-2025-08 | Algunos iconos de servicios carecen de explicaciones en contexto. | 2 | Ayuda y documentación. |
-| UX-2025-09 | La web no diferencia con claridad qué ventajas ofrece a una PYME. | 2 | Personalización y reconocimiento. |
-| UX-2025-10 | No se encontraron ajustes de presentación para contraste o tamaño. | 3 | Diseño inclusivo. |
-| UX-2025-11 | El proveedor no puede anticipar cómo se verá su trabajo para el cliente. | 2 | Correspondencia con la perspectiva del usuario. |
-| UX-2025-12 | El registro no deja claro si terminó correctamente ni con qué rol. | 3 | Prevención de errores y control. |
+| UX-2025-01|Volver al inicio requiere recorrer de nuevo las páginas largas.|2|Control del usuario. |
+| UX-2025-02|Algunos recursos visuales informativos no tienen una alternativa accesible.|3|Accesibilidad e inclusión. |
+| UX-2025-03|Las acciones principales no destacan lo suficiente frente a las secundarias.|2|Jerarquía visual. |
+| UX-2025-04|Los accesos de cliente y proveedor se distinguen poco visualmente.|2|Consistencia y estándares. |
+| UX-2025-05|No resulta evidente qué gana el técnico al publicar un servicio.|2|Reconocimiento y claridad. |
+| UX-2025-06|El panel del proveedor no da prioridad visual a las solicitudes nuevas.|3|Visibilidad del estado. |
+| UX-2025-07|Al guardar o completar ciertas acciones no aparece una confirmación clara.|3|Retroalimentación del sistema. |
+| UX-2025-08|Algunos iconos de servicios carecen de explicaciones en contexto.|2|Ayuda y documentación. |
+| UX-2025-09|La web no diferencia con claridad qué ventajas ofrece a una PYME.|2|Personalización y reconocimiento. |
+| UX-2025-10|No se encontraron ajustes de presentación para contraste o tamaño.|3|Diseño inclusivo. |
+| UX-2025-11|El proveedor no puede anticipar cómo se verá su trabajo para el cliente.|2|Correspondencia con la perspectiva del usuario. |
+| UX-2025-12|El registro no deja claro si terminó correctamente ni con qué rol.|3|Prevención de errores y control. |
 
 **Recomendaciones de la evaluación**
 
 La evaluación registra las siguientes recomendaciones. No consigna su implementación.
 
-| Hallazgo | Modificación recomendada |
+| Hallazgo|Modificación recomendada |
 |---|---|
-| UX-2025-02 · Accesibilidad de imágenes e iconos | Añadir texto alternativo y etiquetas accesibles a los elementos que comunican información, y ofrecer ayudas breves donde corresponda. |
-| UX-2025-06 · Solicitudes nuevas | Señalar las solicitudes y acciones pendientes con distintivos visuales o con un apartado de actividad reciente. |
-| UX-2025-07 · Confirmación de acciones | Mostrar avisos de éxito o indicadores de carga al guardar componentes, aceptar solicitudes o subir fotos. |
+| UX-2025-02 · Accesibilidad de imágenes e iconos|Añadir texto alternativo y etiquetas accesibles a los elementos que comunican información, y ofrecer ayudas breves donde corresponda. |
+| UX-2025-06 · Solicitudes nuevas|Señalar las solicitudes y acciones pendientes con distintivos visuales o con un apartado de actividad reciente. |
+| UX-2025-07 · Confirmación de acciones|Mostrar avisos de éxito o indicadores de carga al guardar componentes, aceptar solicitudes o subir fotos. |
 
 ## 6.4. Auditoría de Experiencias de Usuario
 
@@ -7154,21 +4008,21 @@ A continuación se documenta la revisión interna de la aplicación web de Elect
 
 #### 6.4.2.1. Información del grupo auditor
 
-| Campo | Detalle informativo |
-| :--- | :--- |
-| *Grupo evaluador* | G2 ElectroLink (autoauditoría). |
-| *Producto evaluado* | ElectroLink Web, aplicación Angular ejecutada localmente en http://127.0.0.1:4200/. |
-| *Grupo auditado* | G2 ElectroLink. |
-| *Alcance* | Navegación entre ingreso y registro, identificación de campos y control de visibilidad de contraseña. |
-| *Método* | Inspección heurística de las plantillas y rutas, más comprobación del enlace de registro en el DOM renderizado. |
+| Campo|Detalle informativo |
+| :---|:--- |
+| *Grupo evaluador*|G2 ElectroLink (autoauditoría). |
+| *Producto evaluado*|ElectroLink Web, aplicación Angular ejecutada localmente en http://127.0.0.1:4200/. |
+| *Grupo auditado*|G2 ElectroLink. |
+| *Alcance*|Navegación entre ingreso y registro, identificación de campos y control de visibilidad de contraseña. |
+| *Método*|Inspección heurística de las plantillas y rutas, más comprobación del enlace de registro en el DOM renderizado. |
 
 #### 6.4.2.2. Cronograma de auditoría recibida
 
-| Hito | Fecha | Participantes | Objetivo y resultado |
-| :--- | :---: | :--- | :--- |
-| Revisión de navegación | 11/11/2026 | Equipo G2 | Comparar los enlaces visibles con las rutas declaradas en app.routes.ts; se detectaron dos destinos inexistentes. |
-| Inspección de formularios | 11/11/2026 | Equipo G2 | Revisar etiquetas y controles de ingreso y registro; se identificaron problemas de accesibilidad y un botón sin acción. |
-| Subsanación y verificación técnica | 11/11/2026 | Equipo G2 | Corregir los tres hallazgos y ejecutar npm run build, que terminó sin errores. |
+| Hito|Fecha|Participantes|Objetivo y resultado |
+| :---|:---:|:---|:--- |
+| Revisión de navegación|11/11/2026|Equipo G2|Comparar los enlaces visibles con las rutas declaradas en app.routes.ts; se detectaron dos destinos inexistentes. |
+| Inspección de formularios|11/11/2026|Equipo G2|Revisar etiquetas y controles de ingreso y registro; se identificaron problemas de accesibilidad y un botón sin acción. |
+| Subsanación y verificación técnica|11/11/2026|Equipo G2|Corregir los tres hallazgos y ejecutar npm run build, que terminó sin errores. |
 
 #### 6.4.2.3. Contenido de auditoría recibida
 
@@ -7176,16 +4030,16 @@ La severidad se expresa en una escala de 1 a 3: *1* corresponde a una molestia m
 
 ##### 1. Evaluación de la navegación entre ingreso y registro
 
-| # | Problema identificado | Severidad | Heurística o principio afectado |
-| :-: | :--- | :-: | :--- |
-| *AU-01* | “Regístrate” llevaba a /register e “Inicia sesión” a /login; ninguna de esas rutas existe. La redirección general devolvía al usuario al inicio. | 3 | Consistencia y estándares; control y libertad del usuario. |
+| #|Problema identificado|Severidad|Heurística o principio afectado |
+| :-:|:---|:-:|:--- |
+| *AU-01*|“Regístrate” llevaba a /register e “Inicia sesión” a /login; ninguna de esas rutas existe. La redirección general devolvía al usuario al inicio.|3|Consistencia y estándares; control y libertad del usuario. |
 
 ##### 2. Evaluación de los formularios de la aplicación web
 
-| # | Problema identificado | Severidad | Heurística o principio afectado |
-| :-: | :--- | :-: | :--- |
-| *AU-02* | Las etiquetas visibles no estaban asociadas a los campos mediante for e id, lo que dificultaba identificar los controles con tecnologías de asistencia. | 2 | Accesibilidad; reconocimiento de la información. |
-| *AU-03* | El botón con icono de visibilidad de contraseña no cambiaba el estado del campo. | 2 | Consistencia y estándares; correspondencia entre control y resultado. |
+| #|Problema identificado|Severidad|Heurística o principio afectado |
+| :-:|:---|:-:|:--- |
+| *AU-02*|Las etiquetas visibles no estaban asociadas a los campos mediante for e id, lo que dificultaba identificar los controles con tecnologías de asistencia.|2|Accesibilidad; reconocimiento de la información. |
+| *AU-03*|El botón con icono de visibilidad de contraseña no cambiaba el estado del campo.|2|Consistencia y estándares; correspondencia entre control y resultado. |
 
 ##### Descripción de problemas y recomendaciones
 
@@ -7195,11 +4049,11 @@ La severidad se expresa en una escala de 1 a 3: *1* corresponde a una molestia m
 
 #### 6.4.2.4. Resumen de modificaciones para subsanar hallazgos
 
-| Hallazgo | Modificación aplicada | Archivo principal | Verificación |
-| :--- | :--- | :--- | :--- |
-| *AU-01* | Se sustituyeron los destinos por /sign-up y /sign-in. | Plantillas de ingreso y registro. | Rutas contrastadas con app.routes.ts; compilación correcta. |
-| *AU-02* | Se asociaron etiquetas y campos con for e id; el selector de rol recibió un nombre accesible. | Plantillas de ingreso y registro. | Revisión del código modificado; compilación correcta. |
-| *AU-03* | El botón alterna entre mostrar y ocultar la contraseña y actualiza su icono y atributos accesibles. | Plantilla y componente de ingreso. | Compilación correcta; falta comprobación manual de la interacción. |
+| Hallazgo|Modificación aplicada|Archivo principal|Verificación |
+| :---|:---|:---|:--- |
+| *AU-01*|Se sustituyeron los destinos por /sign-up y /sign-in.|Plantillas de ingreso y registro.|Rutas contrastadas con app.routes.ts; compilación correcta. |
+| *AU-02*|Se asociaron etiquetas y campos con for e id; el selector de rol recibió un nombre accesible.|Plantillas de ingreso y registro.|Revisión del código modificado; compilación correcta. |
+| *AU-03*|El botón alterna entre mostrar y ocultar la contraseña y actualiza su icono y atributos accesibles.|Plantilla y componente de ingreso.|Compilación correcta; falta comprobación manual de la interacción. |
 
 Además, el botón de ingreso y el control de visibilidad usan ahora textos en español. Los cambios se encuentran en la copia local del frontend y aún requieren commit y despliegue para llegar al sitio público. La compilación npm run build terminó sin errores; quedan pendientes la comprobación manual completa con credenciales de prueba y la revisión en distintos tamaños de pantalla.
 
@@ -7211,12 +4065,12 @@ Además, el botón de ingreso y el control de visibilidad usan ahora textos en e
 
 La comparación documental usa cuatro criterios para ElectroLink: compatibilidad con Java 21, Maven y Docker, trazabilidad de las validaciones por commit, control de la publicación y mantenimiento operativo. Las evidencias de las secciones 7.1 a 7.4 corresponden al flujo implementado. Las demás opciones se evaluaron con su documentación técnica.
 
-| Etapa | Alternativas | Criterio y decisión para el AV2 |
-| :--- | :--- | :--- |
-| Compilación y pruebas | Jenkins local o GitHub Actions con ejecutores administrados. [Jenkins Pipeline](https://www.jenkins.io/doc/book/pipeline/syntax/) · [Ejecutores de GitHub Actions](https://docs.github.com/en/actions/concepts/runners/github-hosted-runners) | Jenkins reutiliza el `Jenkinsfile` y el entorno Docker del equipo. El historial conserva los reportes JUnit, JaCoCo y Checkstyle asociados al build. GitHub Actions reduciría el mantenimiento del ejecutor y requeriría trasladar las etapas a un workflow. |
-| Entrega de la versión candidata | Aprobación `input` en Jenkins o aprobación de un entorno en GitHub Actions. [Jenkins Pipeline](https://www.jenkins.io/doc/book/pipeline/syntax/#input) · [Entornos de despliegue en GitHub Actions](https://docs.github.com/en/actions/concepts/workflows-and-actions/deployment-environments) | Jenkins registra la aprobación y etiqueta la imagen en el Docker local. Un entorno de GitHub Actions permitiría aplicar reglas de protección al trabajo de entrega. El flujo actual conserva la aprobación dentro del build de Jenkins. |
-| Despliegue del backend | Render con `On Commit` o `After CI Checks Pass`. [Despliegues de Render](https://render.com/docs/deploys#configuring-auto-deploys) | El backend usa `On Commit` en `main` y Render construye desde el `Dockerfile`. La opción condicionada a CI requiere que Render detecte el resultado de las comprobaciones del commit en el proveedor Git. En el AV2, Jenkins y Render se ejecutan en paralelo. |
-| Monitoreo y alertas | Reglas de Prometheus con Alertmanager o reglas y notificaciones en Grafana Alerting. [Prometheus y Alertmanager](https://prometheus.io/docs/alerting/latest/overview/) · [Grafana Alerting](https://grafana.com/docs/grafana/latest/alerting/) | El entorno local usa reglas versionadas de Prometheus, visualización en Grafana y entrega al receptor HTTP por Alertmanager. Grafana Alerting centralizaría reglas y notificaciones en la misma interfaz. La demo documenta la activación y resolución de la alerta en el entorno local. |
+| Etapa|Alternativas|Criterio y decisión para el AV2 |
+| :---|:---|:--- |
+| Compilación y pruebas|Jenkins local o GitHub Actions con ejecutores administrados. [Jenkins Pipeline](https://www.jenkins.io/doc/book/pipeline/syntax/) · [Ejecutores de GitHub Actions](https://docs.github.com/en/actions/concepts/runners/github-hosted-runners)|Jenkins reutiliza el `Jenkinsfile` y el entorno Docker del equipo. El historial conserva los reportes JUnit, JaCoCo y Checkstyle asociados al build. GitHub Actions reduciría el mantenimiento del ejecutor y requeriría trasladar las etapas a un workflow. |
+| Entrega de la versión candidata|Aprobación `input` en Jenkins o aprobación de un entorno en GitHub Actions. [Jenkins Pipeline](https://www.jenkins.io/doc/book/pipeline/syntax/#input) · [Entornos de despliegue en GitHub Actions](https://docs.github.com/en/actions/concepts/workflows-and-actions/deployment-environments)|Jenkins registra la aprobación y etiqueta la imagen en el Docker local. Un entorno de GitHub Actions permitiría aplicar reglas de protección al trabajo de entrega. El flujo actual conserva la aprobación dentro del build de Jenkins. |
+| Despliegue del backend|Render con `On Commit` o `After CI Checks Pass`. [Despliegues de Render](https://render.com/docs/deploys#configuring-auto-deploys)|El backend usa `On Commit` en `main` y Render construye desde el `Dockerfile`. La opción condicionada a CI requiere que Render detecte el resultado de las comprobaciones del commit en el proveedor Git. En el AV2, Jenkins y Render se ejecutan en paralelo. |
+| Monitoreo y alertas|Reglas de Prometheus con Alertmanager o reglas y notificaciones en Grafana Alerting. [Prometheus y Alertmanager](https://prometheus.io/docs/alerting/latest/overview/) · [Grafana Alerting](https://grafana.com/docs/grafana/latest/alerting/)|El entorno local usa reglas versionadas de Prometheus, visualización en Grafana y entrega al receptor HTTP por Alertmanager. Grafana Alerting centralizaría reglas y notificaciones en la misma interfaz. La demo documenta la activación y resolución de la alerta en el entorno local. |
 
 ## 7.1. Continuous Integration
 
@@ -7226,37 +4080,37 @@ La integración continua del backend de ElectroLink se implementó con un pipeli
 
 **Herramientas**
 
-| Herramienta | Versión | Uso en el pipeline |
+| Herramienta|Versión|Uso en el pipeline |
 |---|---|---|
-| **Jenkins** | 2.580.1 LTS (imagen Docker `jenkins/jenkins:lts-jdk21`) | Servidor de integración continua: ejecuta el pipeline, muestra cada etapa y publica los resultados |
-| **Docker** | Docker Desktop | Ejecuta Jenkins en un contenedor aislado, con el volumen `jenkins_home` para conservar la configuración y el historial |
-| **Git y GitHub** | Git 2.47 | Control de versiones; Jenkins obtiene el código del repositorio público mediante *Checkout SCM* |
-| **Apache Maven** | 3.9.16 (`MAVEN_3_9`, instalación automática) | Compilación, ejecución de pruebas, análisis y empaquetado del proyecto |
-| **JDK** | Temurin 21 (`JDK_21`) | Misma versión de Java definida en el `pom.xml` (`java.version` 21) y en el `Dockerfile` de despliegue |
-| **Pipeline Maven Integration** | Plugin de Jenkins | Paso `withMaven`, que configura Maven y el JDK en cada etapa |
-| **Checkstyle** | maven-checkstyle-plugin 3.6.0 (reglas `google_checks.xml`) | Verificación de las convenciones de código Java |
-| **JUnit 5, Mockito y AssertJ** | JUnit 5, Mockito 5.19 | Pruebas unitarias de entidades y servicios de los bounded contexts |
-| **JaCoCo** | jacoco-maven-plugin 0.8.15 | Medición de la cobertura de líneas y validación de un mínimo de 30 % |
-| **JUnit plugin** | Plugin de Jenkins | Publicación del reporte de pruebas de cada build |
-| **SonarQube Community** | 26.11 (imagen Docker `sonarqube:community`) | Análisis estático de calidad y seguridad, con el Quality Gate *Sonar way*. Se ejecuta en otro contenedor, en la misma red de Docker que Jenkins |
-| **SonarQube Scanner** | Plugin de Jenkins 2.19.0 y sonar-maven-plugin 5.8.0.7211 | Paso `withSonarQubeEnv`, que entrega a Maven la URL del servidor y el token guardado como credencial (`sonarqube-token`) |
+| **Jenkins**|2.580.1 LTS (imagen Docker `jenkins/jenkins:lts-jdk21`)|Servidor de integración continua: ejecuta el pipeline, muestra cada etapa y publica los resultados |
+| **Docker**|Docker Desktop|Ejecuta Jenkins en un contenedor aislado, con el volumen `jenkins_home` para conservar la configuración y el historial |
+| **Git y GitHub**|Git 2.47|Control de versiones; Jenkins obtiene el código del repositorio público mediante *Checkout SCM* |
+| **Apache Maven**|3.9.16 (`MAVEN_3_9`, instalación automática)|Compilación, ejecución de pruebas, análisis y empaquetado del proyecto |
+| **JDK**|Temurin 21 (`JDK_21`)|Misma versión de Java definida en el `pom.xml` (`java.version` 21) y en el `Dockerfile` de despliegue |
+| **Pipeline Maven Integration**|Plugin de Jenkins|Paso `withMaven`, que configura Maven y el JDK en cada etapa |
+| **Checkstyle**|maven-checkstyle-plugin 3.6.0 (reglas `google_checks.xml`)|Verificación de las convenciones de código Java |
+| **JUnit 5, Mockito y AssertJ**|JUnit 5, Mockito 5.19|Pruebas unitarias de entidades y servicios de los bounded contexts |
+| **JaCoCo**|jacoco-maven-plugin 0.8.15|Medición de la cobertura de líneas y validación de un mínimo de 30 % |
+| **JUnit plugin**|Plugin de Jenkins|Publicación del reporte de pruebas de cada build |
+| **SonarQube Community**|26.11 (imagen Docker `sonarqube:community`)|Análisis estático de calidad y seguridad, con el Quality Gate *Sonar way*. Se ejecuta en otro contenedor, en la misma red de Docker que Jenkins |
+| **SonarQube Scanner**|Plugin de Jenkins 2.19.0 y sonar-maven-plugin 5.8.0.7211|Paso `withSonarQubeEnv`, que entrega a Maven la URL del servidor y el token guardado como credencial (`sonarqube-token`) |
 
 **Prácticas aplicadas**
 
-| Práctica | Cómo se aplica |
+| Práctica|Cómo se aplica |
 |---|---|
-| **Pipeline as Code** | El flujo está versionado en el `Jenkinsfile` del repositorio, junto al código fuente, y se cambia mediante commits y GitFlow como cualquier otro archivo. |
-| **Integración sobre la rama de liberación** | El job *Pipeline script from SCM* construye la rama `main`, que solo recibe cambios desde `develop`. Así se valida exactamente el código que se libera. |
-| **Disparo automático** | El bloque `triggers { pollSCM('H/2 * * * *') }` hace que Jenkins consulte GitHub cada 2 minutos y lance el pipeline cuando encuentra commits nuevos en `main`. |
-| **Un build a la vez** | `disableConcurrentBuilds()` impide que el polling lance builds nuevos mientras otro está en ejecución o esperando aprobación. |
-| **Builds limpios y reproducibles** | La primera etapa ejecuta `mvn clean`, y las herramientas se instalan con versiones fijas en *Tools* (`MAVEN_3_9` y `JDK_21`). |
-| **Aislamiento de etapas** | Cada validación es una etapa independiente, de modo que un fallo indica exactamente qué falló: compilación, estilo, pruebas o cobertura. |
-| **Detener la línea ante fallos** | Si una etapa falla, las siguientes no se ejecutan y el build queda en rojo. |
-| **Separación entre pruebas unitarias y de integración** | En la etapa de pruebas solo se ejecutan las pruebas unitarias, que usan mocks y no requieren servicios externos. Las pruebas de integración (clases `*IT` y el runner global de Karate) necesitan la API y PostgreSQL en ejecución, por lo que se ejecutan fuera del pipeline (sección 6.1.2). |
-| **Umbral de calidad** | JaCoCo exige al menos 30 % de cobertura de líneas; si la cobertura baja de ese valor, el build falla. |
-| **Quality Gate en el pipeline** | La etapa *SonarQube Analysis* ejecuta el escáner con `sonar.qualitygate.wait=true`: espera el resultado del Quality Gate *Sonar way* y detiene el build si no se cumple. Se usa esta opción en lugar de `waitForQualityGate` porque SonarQube rechaza webhooks hacia direcciones internas como la del contenedor de Jenkins. |
-| **Publicación de evidencias** | El bloque `post` publica el reporte de JUnit y archiva el reporte de cobertura, el resultado de Checkstyle y el `.jar` generado. |
-| **Ejecución del pipeline** | Jenkins se ejecuta en un entorno local y no puede recibir *webhooks* de GitHub, por eso usa *polling*. Un cambio en `main` inicia el pipeline en dos minutos como máximo. *Construir ahora* sigue disponible para ejecuciones manuales. |
+| **Pipeline as Code**|El flujo está versionado en el `Jenkinsfile` del repositorio, junto al código fuente, y se cambia mediante commits y GitFlow como cualquier otro archivo. |
+| **Integración sobre la rama de liberación**|El job *Pipeline script from SCM* construye la rama `main`, que solo recibe cambios desde `develop`. Así se valida exactamente el código que se libera. |
+| **Disparo automático**|El bloque `triggers { pollSCM('H/2 * * * *') }` hace que Jenkins consulte GitHub cada 2 minutos y lance el pipeline cuando encuentra commits nuevos en `main`. |
+| **Un build a la vez**|`disableConcurrentBuilds()` impide que el polling lance builds nuevos mientras otro está en ejecución o esperando aprobación. |
+| **Builds limpios y reproducibles**|La primera etapa ejecuta `mvn clean`, y las herramientas se instalan con versiones fijas en *Tools* (`MAVEN_3_9` y `JDK_21`). |
+| **Aislamiento de etapas**|Cada validación es una etapa independiente, de modo que un fallo indica exactamente qué falló: compilación, estilo, pruebas o cobertura. |
+| **Detener la línea ante fallos**|Si una etapa falla, las siguientes no se ejecutan y el build queda en rojo. |
+| **Separación entre pruebas unitarias y de integración**|En la etapa de pruebas solo se ejecutan las pruebas unitarias, que usan mocks y no requieren servicios externos. Las pruebas de integración (clases `*IT` y el runner global de Karate) necesitan la API y PostgreSQL en ejecución, por lo que se ejecutan fuera del pipeline (sección 6.1.2). |
+| **Umbral de calidad**|JaCoCo exige al menos 30 % de cobertura de líneas; si la cobertura baja de ese valor, el build falla. |
+| **Quality Gate en el pipeline**|La etapa *SonarQube Analysis* ejecuta el escáner con `sonar.qualitygate.wait=true`: espera el resultado del Quality Gate *Sonar way* y detiene el build si no se cumple. Se usa esta opción en lugar de `waitForQualityGate` porque SonarQube rechaza webhooks hacia direcciones internas como la del contenedor de Jenkins. |
+| **Publicación de evidencias**|El bloque `post` publica el reporte de JUnit y archiva el reporte de cobertura, el resultado de Checkstyle y el `.jar` generado. |
+| **Ejecución del pipeline**|Jenkins se ejecuta en un entorno local y no puede recibir *webhooks* de GitHub, por eso usa *polling*. Un cambio en `main` inicia el pipeline en dos minutos como máximo. *Construir ahora* sigue disponible para ejecuciones manuales. |
 
 ### 7.1.2. Build & Test Suite Pipeline Components
 
@@ -7424,26 +4278,26 @@ El panel del proyecto `electrolink-backend` en SonarQube resume el análisis del
 
 <img src="assets/img/cap7/sonarqube-dashboard.png" width="700"/>
 
-| Métrica | Resultado |
+| Métrica|Resultado |
 |---|---|
-| Quality Gate (*Sonar way*) | **Passed** |
-| Líneas de código | 6 505 |
-| Cobertura | 30,9 % |
-| Duplicación | 0,3 % |
-| Seguridad | 2 *issues* abiertos (calificación D) |
-| Confiabilidad | 1 *issue* abierto (calificación C) |
-| Mantenibilidad | 0 *issues* (calificación A) |
-| *Security Hotspots* | 0 |
+| Quality Gate (*Sonar way*)|**Passed** |
+| Líneas de código|6 505 |
+| Cobertura|30,9 % |
+| Duplicación|0,3 % |
+| Seguridad|2 *issues* abiertos (calificación D) |
+| Confiabilidad|1 *issue* abierto (calificación C) |
+| Mantenibilidad|0 *issues* (calificación A) |
+| *Security Hotspots*|0 |
 
 El Quality Gate *Sonar way* evalúa el código nuevo. Como este fue el primer análisis del proyecto, no había un período de código nuevo y la puerta resultó aprobada aunque el código completo tiene tres *issues*:
 
 <img src="assets/img/cap7/sonarqube-issues.png" width="700"/>
 
-| Regla | Ubicación | Hallazgo | Valoración y acción |
+| Regla|Ubicación|Hallazgo|Valoración y acción |
 |---|---|---|---|
-| `java:S4502` · Seguridad, alta | `WebSecurityConfiguration`, línea 78 | La protección CSRF de Spring Security está desactivada. | La API es sin estado (`SessionCreationPolicy.STATELESS`) y se autentica con JWT en la cabecera `Authorization`, sin cookies de sesión, por lo que CSRF no aplica en la práctica. Se debe revisar y, si se confirma, marcar como aceptado en SonarQube con esa justificación. |
-| `java:S5122` · Seguridad, media | `ProfilesController`, línea 22 | El controlador habilita CORS para cualquier origen. | `@CrossOrigin(origins = "*")` ignora la configuración global de `WebSecurityConfiguration`, que toma los orígenes de `CORS_ALLOWED_ORIGINS` (por defecto `*`). Conviene quitar la anotación del controlador y definir en `CORS_ALLOWED_ORIGINS` solo los dominios del front-end. |
-| `java:S8786` · Confiabilidad, media | `AssetsApiSupport` (código de prueba), línea 26 | Una expresión regular puede tener un tiempo de ejecución super lineal por *backtracking*. | Afecta solo a una clase de apoyo de las pruebas Karate. Se puede simplificar la expresión sin impacto en producción. |
+| `java:S4502` · Seguridad, alta|`WebSecurityConfiguration`, línea 78|La protección CSRF de Spring Security está desactivada.|La API es sin estado (`SessionCreationPolicy.STATELESS`) y se autentica con JWT en la cabecera `Authorization`, sin cookies de sesión, por lo que CSRF no aplica en la práctica. Se debe revisar y, si se confirma, marcar como aceptado en SonarQube con esa justificación. |
+| `java:S5122` · Seguridad, media|`ProfilesController`, línea 22|El controlador habilita CORS para cualquier origen.|`@CrossOrigin(origins = "*")` ignora la configuración global de `WebSecurityConfiguration`, que toma los orígenes de `CORS_ALLOWED_ORIGINS` (por defecto `*`). Conviene quitar la anotación del controlador y definir en `CORS_ALLOWED_ORIGINS` solo los dominios del front-end. |
+| `java:S8786` · Confiabilidad, media|`AssetsApiSupport` (código de prueba), línea 26|Una expresión regular puede tener un tiempo de ejecución super lineal por *backtracking*.|Afecta solo a una clase de apoyo de las pruebas Karate. Se puede simplificar la expresión sin impacto en producción. |
 
 A partir de este análisis, cada cambio que llegue a `main` se compara con esta línea base: si introduce *issues* que incumplan el Quality Gate en el código nuevo, el build se detiene antes de construir la imagen Docker.
 
@@ -7455,28 +4309,28 @@ El equipo integra `develop` en `main` siguiendo GitFlow. Jenkins detecta el camb
 
 **Herramientas**
 
-| Herramienta | Uso en la entrega |
+| Herramienta|Uso en la entrega |
 |---|---|
-| **Jenkins** | Detecta los cambios en `main` por *polling*, ejecuta las etapas de compilación, estilo, pruebas, cobertura y empaquetado, construye la imagen Docker y espera la aprobación manual de la versión (paso `input`). |
-| **Apache Maven** | Genera el ejecutable `service-platform-parent-0.0.1-SNAPSHOT.jar` (Spring Boot) en la etapa *Package Project*. |
-| **Docker (`Dockerfile`)** | Empaquetado reproducible en dos etapas: una imagen `maven:3.9.9-eclipse-temurin-21` compila el proyecto y una imagen `eclipse-temurin:21-jre` ejecuta el `.jar`. Expone el puerto 10000. Es el mismo archivo que usa Render. |
-| **Imagen de Jenkins con Docker (`ci/jenkins/Dockerfile`)** | Parte de `jenkins/jenkins:lts-jdk21` y agrega el cliente Docker y `buildx`. El contenedor de Jenkins usa el Docker del equipo a través del socket (`docs/JENKINS.md`). |
-| **Git, GitHub y GitFlow** | Las ramas `feature/*` se integran en `develop`, y `main` solo recibe cambios desde `develop`. Los commits siguen *Conventional Commits*. |
-| **Karate** | Suite de integración contra la API real y PostgreSQL local aislado (sección 6.1.2). Se ejecuta aparte del pipeline, antes de liberar. |
-| **Swagger UI (springdoc)** | Verificación manual de la API desplegada en `/swagger-ui/index.html`. |
+| **Jenkins**|Detecta los cambios en `main` por *polling*, ejecuta las etapas de compilación, estilo, pruebas, cobertura y empaquetado, construye la imagen Docker y espera la aprobación manual de la versión (paso `input`). |
+| **Apache Maven**|Genera el ejecutable `service-platform-parent-0.0.1-SNAPSHOT.jar` (Spring Boot) en la etapa *Package Project*. |
+| **Docker (`Dockerfile`)**|Empaquetado reproducible en dos etapas: una imagen `maven:3.9.9-eclipse-temurin-21` compila el proyecto y una imagen `eclipse-temurin:21-jre` ejecuta el `.jar`. Expone el puerto 10000. Es el mismo archivo que usa Render. |
+| **Imagen de Jenkins con Docker (`ci/jenkins/Dockerfile`)**|Parte de `jenkins/jenkins:lts-jdk21` y agrega el cliente Docker y `buildx`. El contenedor de Jenkins usa el Docker del equipo a través del socket (`docs/JENKINS.md`). |
+| **Git, GitHub y GitFlow**|Las ramas `feature/*` se integran en `develop`, y `main` solo recibe cambios desde `develop`. Los commits siguen *Conventional Commits*. |
+| **Karate**|Suite de integración contra la API real y PostgreSQL local aislado (sección 6.1.2). Se ejecuta aparte del pipeline, antes de liberar. |
+| **Swagger UI (springdoc)**|Verificación manual de la API desplegada en `/swagger-ui/index.html`. |
 
 **Prácticas aplicadas**
 
-| Práctica | Cómo se aplica |
+| Práctica|Cómo se aplica |
 |---|---|
-| **Artefacto verificado y trazable** | El `.jar` solo se archiva cuando todas las etapas anteriores terminan en verde, y se registra con *fingerprint* asociado al build y al commit. |
-| **Empaquetado definido en el repositorio** | El `Dockerfile` está versionado junto al código, de modo que Jenkins y Render construyen la imagen con la misma receta. |
-| **Imagen versionada y trazable** | Cada build genera `electrolink-backend:<número de build>` y `electrolink-backend:latest`, con la etiqueta `org.opencontainers.image.revision` igual al commit construido. |
-| **Configuración fuera del código** | La aplicación lee la base de datos, el secreto JWT, el puerto y los orígenes CORS desde variables de entorno (`DB_URL`, `DB_USERNAME`, `DB_PASSWORD`, `JWT_SECRET`, `PORT`, `CORS_ALLOWED_ORIGINS`). El mismo artefacto sirve para entornos locales y de producción. |
-| **Integración validada antes de liberar** | Las pruebas Karate se ejecutan contra una instancia real del backend con PostgreSQL aislado antes de integrar en `main`. No se ejecutan contra la base de producción. |
-| **Decisión de liberación manual** | Solo el *merge* de `develop` en `main`, hecho por el equipo, inicia una liberación. Queda registrado en el historial de git. |
-| **Aprobación manual de la versión** | La etapa *Approve Delivery* detiene el pipeline hasta que un integrante aprueba la versión construida (máximo 30 minutos; si nadie responde, el build se aborta). Jenkins registra quién aprobó (`Approved by`), y la imagen se etiqueta como `electrolink-backend:release-candidate`. |
-| **Reversión controlada** | Si un cambio falla en producción, se revierte el *merge* en `main` con `git revert` y se vuelve a publicar. |
+| **Artefacto verificado y trazable**|El `.jar` solo se archiva cuando todas las etapas anteriores terminan en verde, y se registra con *fingerprint* asociado al build y al commit. |
+| **Empaquetado definido en el repositorio**|El `Dockerfile` está versionado junto al código, de modo que Jenkins y Render construyen la imagen con la misma receta. |
+| **Imagen versionada y trazable**|Cada build genera `electrolink-backend:<número de build>` y `electrolink-backend:latest`, con la etiqueta `org.opencontainers.image.revision` igual al commit construido. |
+| **Configuración fuera del código**|La aplicación lee la base de datos, el secreto JWT, el puerto y los orígenes CORS desde variables de entorno (`DB_URL`, `DB_USERNAME`, `DB_PASSWORD`, `JWT_SECRET`, `PORT`, `CORS_ALLOWED_ORIGINS`). El mismo artefacto sirve para entornos locales y de producción. |
+| **Integración validada antes de liberar**|Las pruebas Karate se ejecutan contra una instancia real del backend con PostgreSQL aislado antes de integrar en `main`. No se ejecutan contra la base de producción. |
+| **Decisión de liberación manual**|Solo el *merge* de `develop` en `main`, hecho por el equipo, inicia una liberación. Queda registrado en el historial de git. |
+| **Aprobación manual de la versión**|La etapa *Approve Delivery* detiene el pipeline hasta que un integrante aprueba la versión construida (máximo 30 minutos; si nadie responde, el build se aborta). Jenkins registra quién aprobó (`Approved by`), y la imagen se etiqueta como `electrolink-backend:release-candidate`. |
+| **Reversión controlada**|Si un cambio falla en producción, se revierte el *merge* en `main` con `git revert` y se vuelve a publicar. |
 
 ### 7.2.2. Stages Deployment Pipeline Components
 
@@ -7503,17 +4357,17 @@ El pipeline de Jenkins agrega dos etapas de entrega después de las de integraci
 
 El recorrido completo de un cambio, desde que se escribe hasta que queda aprobado como candidato a liberación, tiene nueve etapas:
 
-| # | Etapa | Responsable | Qué ocurre | Criterio para avanzar |
+| #|Etapa|Responsable|Qué ocurre|Criterio para avanzar |
 |---|---|---|---|---|
-| 1 | **Desarrollo en rama** | Integrante del equipo | Se trabaja en una rama `feature/*` creada desde `develop`, con *Conventional Commits*. | Cambio completo y probado localmente. |
-| 2 | **Integración en `develop`** | Equipo | La rama se integra en `develop` mediante *merge*. | Sin conflictos. |
-| 3 | **Validación de integración** | Equipo | Se ejecutan las pruebas Karate contra el backend real con PostgreSQL aislado (sección 6.1.2). | Escenarios Karate aprobados. |
-| 4 | **Decisión de liberación** | Equipo | Se integra `develop` en `main`. | *Merge* a `main`. |
-| 5 | **Detección del cambio** | Jenkins | El *polling* encuentra el commit nuevo en `main` e inicia el pipeline. | Dentro de 2 minutos. |
-| 6 | **Integración continua** | Jenkins | Ejecuta *Checkout SCM*, *Tool Install*, *Compile Project*, *Validate Checkstyle*, *Validate Unit Tests*, *Validate Test Coverage*, *SonarQube Analysis* y *Package Project* (detalle en 7.1.2). | Todas las etapas en verde, cobertura de líneas de al menos 30 % y Quality Gate aprobado. |
-| 7 | **Build Docker Image** | Jenkins | Construye la imagen con el `Dockerfile` del repositorio y la etiqueta con el número de build y `latest`. | Imagen construida sin errores. |
-| 8 | **Approve Delivery** | Integrante del equipo | El pipeline se detiene hasta que se aprueba la versión. Al aprobarla, la imagen se etiqueta como `release-candidate`. | Aprobación dentro de 30 minutos. |
-| 9 | **Archivo de evidencias** | Jenkins | Publica el reporte de JUnit y archiva el reporte de JaCoCo, el resultado de Checkstyle y el `.jar`. | Build terminado en verde. |
+| 1|**Desarrollo en rama**|Integrante del equipo|Se trabaja en una rama `feature/*` creada desde `develop`, con *Conventional Commits*.|Cambio completo y probado localmente. |
+| 2|**Integración en `develop`**|Equipo|La rama se integra en `develop` mediante *merge*.|Sin conflictos. |
+| 3|**Validación de integración**|Equipo|Se ejecutan las pruebas Karate contra el backend real con PostgreSQL aislado (sección 6.1.2).|Escenarios Karate aprobados. |
+| 4|**Decisión de liberación**|Equipo|Se integra `develop` en `main`.|*Merge* a `main`. |
+| 5|**Detección del cambio**|Jenkins|El *polling* encuentra el commit nuevo en `main` e inicia el pipeline.|Dentro de 2 minutos. |
+| 6|**Integración continua**|Jenkins|Ejecuta *Checkout SCM*, *Tool Install*, *Compile Project*, *Validate Checkstyle*, *Validate Unit Tests*, *Validate Test Coverage*, *SonarQube Analysis* y *Package Project* (detalle en 7.1.2).|Todas las etapas en verde, cobertura de líneas de al menos 30 % y Quality Gate aprobado. |
+| 7|**Build Docker Image**|Jenkins|Construye la imagen con el `Dockerfile` del repositorio y la etiqueta con el número de build y `latest`.|Imagen construida sin errores. |
+| 8|**Approve Delivery**|Integrante del equipo|El pipeline se detiene hasta que se aprueba la versión. Al aprobarla, la imagen se etiqueta como `release-candidate`.|Aprobación dentro de 30 minutos. |
+| 9|**Archivo de evidencias**|Jenkins|Publica el reporte de JUnit y archiva el reporte de JaCoCo, el resultado de Checkstyle y el `.jar`.|Build terminado en verde. |
 
 **Evidencia de ejecución: build #13**
 
@@ -7556,24 +4410,24 @@ Render despliega la API de ElectroLink desde la rama `main` del repositorio del 
 
 **Herramientas**
 
-| Componente | Plataforma | Uso | URL |
+| Componente|Plataforma|Uso|URL |
 |---|---|---|---|
-| **Backend RESTful API** | **Render** (*Web Service*, entorno Docker, plan gratuito) | Construye la imagen con el `Dockerfile` del repositorio y publica la API. | https://electrolink-backend-9u9l.onrender.com/swagger-ui/index.html |
-| **Front-end web** | **Netlify** | El despliegue web anterior está documentado en la [sección 5.2.3](#523-implemented-frontend-web-application-evidence). | https://expsoft-frontend.netlify.app |
-| **Landing Page** | **GitHub Pages** | Publica la página estática desde la rama configurada en *Settings → Pages*. | https://g2-diseno-de-experimentos.github.io/Landing-Page/ |
-| **Base de datos** | **PostgreSQL 18 en Neon** (AWS São Paulo) | Base de datos del backend desplegado en Render. La demostración usa datos ficticios. | [Neon](https://neon.com/) |
-| **Repositorio** | GitHub (organización `G2-Diseno-de-Experimentos`) | Origen del código que despliegan las plataformas. | — |
+| **Backend RESTful API**|**Render** (*Web Service*, entorno Docker, plan gratuito)|Construye la imagen con el `Dockerfile` del repositorio y publica la API.|https://electrolink-backend-9u9l.onrender.com/swagger-ui/index.html |
+| **Front-end web**|**Netlify**|El despliegue web anterior está documentado en la [sección 5.2.3](#523-implemented-frontend-web-application-evidence).|https://expsoft-frontend.netlify.app |
+| **Landing Page**|**GitHub Pages**|Publica la página estática desde la rama configurada en *Settings → Pages*.|https://g2-diseno-de-experimentos.github.io/Landing-Page/ |
+| **Base de datos**|**PostgreSQL 18 en Neon** (AWS São Paulo)|Base de datos del backend desplegado en Render. La demostración usa datos ficticios.|[Neon](https://neon.com/) |
+| **Repositorio**|GitHub (organización `G2-Diseno-de-Experimentos`)|Origen del código que despliegan las plataformas.|— |
 
 **Prácticas aplicadas**
 
-| Práctica | Cómo se aplica |
+| Práctica|Cómo se aplica |
 |---|---|
-| **Despliegue disparado por Git** | Un *push* a la rama configurada en Render (`main`) inicia automáticamente la construcción y el despliegue de una nueva versión del backend. |
-| **Una rama de producción alimentada por GitFlow** | `main` solo recibe cambios desde `develop`, después de la validación de integración con Karate. El mismo commit que Render despliega es el que Jenkins valida (sección 7.2). |
-| **Construcción de la imagen en la plataforma** | Render usa el `Dockerfile` del repositorio, con las mismas versiones de Java y Maven que Jenkins (JDK 21 y Maven 3.9). |
-| **Secretos como variables de entorno** | Render suministra `DB_URL`, `DB_USERNAME`, `DB_PASSWORD` y `JWT_SECRET` desde *Environment*. |
-| **Puerto inyectado por la plataforma** | La aplicación usa la variable `PORT` que Render inyecta (`server.port=${PORT:8091}`) y escucha en `0.0.0.0`. |
-| **Verificación posterior al despliegue** | Se comprueba que la URL pública responda y que Swagger UI liste los grupos de endpoints. |
+| **Despliegue disparado por Git**|Un *push* a la rama configurada en Render (`main`) inicia automáticamente la construcción y el despliegue de una nueva versión del backend. |
+| **Una rama de producción alimentada por GitFlow**|`main` solo recibe cambios desde `develop`, después de la validación de integración con Karate. El mismo commit que Render despliega es el que Jenkins valida (sección 7.2). |
+| **Construcción de la imagen en la plataforma**|Render usa el `Dockerfile` del repositorio, con las mismas versiones de Java y Maven que Jenkins (JDK 21 y Maven 3.9). |
+| **Secretos como variables de entorno**|Render suministra `DB_URL`, `DB_USERNAME`, `DB_PASSWORD` y `JWT_SECRET` desde *Environment*. |
+| **Puerto inyectado por la plataforma**|La aplicación usa la variable `PORT` que Render inyecta (`server.port=${PORT:8091}`) y escucha en `0.0.0.0`. |
+| **Verificación posterior al despliegue**|Se comprueba que la URL pública responda y que Swagger UI liste los grupos de endpoints. |
 
 La configuración de compilación apunta al repositorio `G2-Diseno-de-Experimentos/ElectroLink-Backend`, la rama `main` y el archivo `./Dockerfile`.
 
@@ -7589,12 +4443,12 @@ La captura de *Environment* muestra los nombres de las variables con sus valores
 
 ### 7.3.2. Production Deployment Pipeline Components
 
-| Componente | Disparador | Qué ocurre en el despliegue | Verificación |
+| Componente|Disparador|Qué ocurre en el despliegue|Verificación |
 |---|---|---|---|
-| **Backend (Render)** | *Push* a `main` | Render clona el repositorio, construye la imagen con el `Dockerfile` (`mvn package -DskipTests`, y luego la imagen `eclipse-temurin:21-jre`), inicia el contenedor con las variables de entorno y publica la nueva versión. | URL pública y Swagger UI disponibles. |
-| **Front-end (Netlify)** | Cambios en el repositorio conectado | Netlify construye y publica la aplicación web. | La [sección 5.2.3](#523-implemented-frontend-web-application-evidence) muestra un despliegue anterior. La rama y el commit de la publicación actual quedan por verificar. |
-| **Landing Page (GitHub Pages)** | Cambios en la rama configurada en *Pages* | GitHub construye y publica el sitio estático. | La dirección de GitHub Pages responde. |
-| **Base de datos (Neon PostgreSQL)** | Arranque del backend | Hibernate usa `spring.jpa.hibernate.ddl-auto=update` para crear o ajustar las tablas en el esquema `public`. | Tras el primer despliegue con Neon, se verificaron 25 tablas y tres roles iniciales. |
+| **Backend (Render)**|*Push* a `main`|Render clona el repositorio, construye la imagen con el `Dockerfile` (`mvn package -DskipTests`, y luego la imagen `eclipse-temurin:21-jre`), inicia el contenedor con las variables de entorno y publica la nueva versión.|URL pública y Swagger UI disponibles. |
+| **Front-end (Netlify)**|Cambios en el repositorio conectado|Netlify construye y publica la aplicación web.|La [sección 5.2.3](#523-implemented-frontend-web-application-evidence) muestra un despliegue anterior. La rama y el commit de la publicación actual quedan por verificar. |
+| **Landing Page (GitHub Pages)**|Cambios en la rama configurada en *Pages*|GitHub construye y publica el sitio estático.|La dirección de GitHub Pages responde. |
+| **Base de datos (Neon PostgreSQL)**|Arranque del backend|Hibernate usa `spring.jpa.hibernate.ddl-auto=update` para crear o ajustar las tablas en el esquema `public`.|Tras el primer despliegue con Neon, se verificaron 25 tablas y tres roles iniciales. |
 
 **Flujo completo hacia producción**
 
@@ -7638,16 +4492,16 @@ El monitoreo de ElectroLink comprende el uso del frontend y la disponibilidad t�
 
 ### 7.4.1. Tools and Practices
 
-| Herramienta | Función en ElectroLink |
+| Herramienta|Función en ElectroLink |
 |---|---|
-| **Google Analytics 4** | Recibe las visitas y eventos de uso del frontend web. El flujo `ElectroLink Frontend Web` recibió eventos reales durante una prueba con el frontend local; falta publicar la etiqueta para medir el sitio de Netlify. |
-| **Event Tracking** | El frontend preparado emite `login` únicamente después de que la API confirma la autenticación. No envía credenciales, token ni identificadores personales. |
-| **Docker Compose** | Inicia y conecta los componentes del entorno local. |
-| **Blackbox Exporter** | Envía una solicitud GET a la página pública de Swagger UI y registra si devuelve HTTP 200 y cuánto tarda. |
-| **Prometheus** | Consulta las métricas, conserva su historial y evalúa las reglas de alerta. |
-| **Grafana** | Presenta el estado actual y la evolución de disponibilidad y tiempo de respuesta. |
-| **Alertmanager** | Recibe las alertas de Prometheus y las entrega a un receptor HTTP local. |
-| **Receptor local** | Guarda y muestra los eventos de activación y resolución para comprobar el recorrido de la notificación. |
+| **Google Analytics 4**|Recibe las visitas y eventos de uso del frontend web. El flujo `ElectroLink Frontend Web` recibió eventos reales durante una prueba con el frontend local; falta publicar la etiqueta para medir el sitio de Netlify. |
+| **Event Tracking**|El frontend preparado emite `login` únicamente después de que la API confirma la autenticación. No envía credenciales, token ni identificadores personales. |
+| **Docker Compose**|Inicia y conecta los componentes del entorno local. |
+| **Blackbox Exporter**|Envía una solicitud GET a la página pública de Swagger UI y registra si devuelve HTTP 200 y cuánto tarda. |
+| **Prometheus**|Consulta las métricas, conserva su historial y evalúa las reglas de alerta. |
+| **Grafana**|Presenta el estado actual y la evolución de disponibilidad y tiempo de respuesta. |
+| **Alertmanager**|Recibe las alertas de Prometheus y las entrega a un receptor HTTP local. |
+| **Receptor local**|Guarda y muestra los eventos de activación y resolución para comprobar el recorrido de la notificación. |
 
 La elección de herramientas responde a dos preguntas distintas: Analytics ayuda a conocer qué funciones usan las personas; Prometheus y Grafana muestran si la API responde desde una comprobación externa. La contraseña de Grafana se configura en `observability/.env`, ignorado por Git. El dashboard, el origen de datos y las reglas se cargan desde archivos del proyecto. Se usa además un sitio local de demostración para provocar una caída controlada sin interrumpir la API real. [Render indica](https://render.com/docs/free) que un servicio gratuito puede demorar tras un período de inactividad; la comprobación admite hasta 90 segundos y la alerta de la API exige diez minutos de fallos sostenidos.
 
@@ -7778,22 +4632,22 @@ Por otro lado, desde la perspectiva de los técnicos electricistas, atender una 
 
 A partir de las suposiciones, brechas de conocimiento, ideas y afirmaciones recopiladas, se formulan preguntas orientadas a reducir la incertidumbre sobre la extensión preventiva y proactiva de ElectroLink. Por ello, presentamos el método de las **5W y 2H** para el desarrollo de las preguntas para el desarrollo de la experimentación:
 
-| ID | Enfoque | Pregunta |
+| ID|Enfoque|Pregunta |
 |:---:|:---:|:--- |
-| Q01 | What / How | ¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas? |
-| Q02 | Why | ¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones? |
-| Q03 | Who | ¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES? |
-| Q04 | Where | ¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico? |
-| Q05 | When | ¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación? |
-| Q06 | How | ¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa? |
-| Q07 | How Much | ¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones? |
-| Q08 | What / How | ¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas? |
-| Q09 | Who / How | ¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención? |
-| Q10 | What / Why | ¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican? |
-| Q11 | How | ¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variación inusual en el comportamiento eléctrico de su instalación? |
-| Q12 | How | ¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario? |
-| Q13 | How Much | ¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones? |
-| Q14 | When / How | ¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada? |
+| Q01|What / How|¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas? |
+| Q02|Why|¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones? |
+| Q03|Who|¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES? |
+| Q04|Where|¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico? |
+| Q05|When|¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación? |
+| Q06|How|¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa? |
+| Q07|How Much|¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones? |
+| Q08|What / How|¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas? |
+| Q09|Who / How|¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención? |
+| Q10|What / Why|¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican? |
+| Q11|How|¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variación inusual en el comportamiento eléctrico de su instalación? |
+| Q12|How|¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario? |
+| Q13|How Much|¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones? |
+| Q14|When / How|¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada? |
 
 ### 8.1.4. Question Backlog.
 
@@ -7801,197 +4655,197 @@ Esta sección presenta el backlog como una lista priorizada de preguntas para la
 
 - Matriz de Evaluación de Preguntas
 
-| Question | Confidence | Risk | Impact | Interest | Total Score |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| ¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas? | 7 | 6 | 9 | 8 | **30** |
-| ¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones? | 8 | 5 | 7 | 7 | **27** |
-| ¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES? | 6 | 7 | 8 | 7 | **28** |
-| ¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico? | 7 | 5 | 7 | 6 | **25** |
-| ¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación? | 7 | 6 | 8 | 8 | **29** |
-| ¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa? | 6 | 5 | 7 | 7 | **25** |
-| ¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones? | 5 | 7 | 7 | 6 | **25** |
-| ¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas? | 7 | 6 | 9 | 8 | **30** |
-| ¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención? | 6 | 6 | 8 | 7 | **27** |
-| ¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican? | 7 | 5 | 8 | 7 | **27** |
-| ¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variación inusual en el comportamiento eléctrico de su instalación? | 6 | 6 | 8 | 7 | **27** |
-| ¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario? | 7 | 6 | 9 | 8 | **30** |
-| ¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones? | 6 | 5 | 7 | 6 | **24** |
-| ¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada? | 5 | 7 | 8 | 7 | **27** |
+| Question|Confidence|Risk|Impact|Interest|Total Score |
+| :---|:---:|:---:|:---:|:---:|:---: |
+| ¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas?|7|6|9|8|**30** |
+| ¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones?|8|5|7|7|**27** |
+| ¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES?|6|7|8|7|**28** |
+| ¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico?|7|5|7|6|**25** |
+| ¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación?|7|6|8|8|**29** |
+| ¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa?|6|5|7|7|**25** |
+| ¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones?|5|7|7|6|**25** |
+| ¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas?|7|6|9|8|**30** |
+| ¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención?|6|6|8|7|**27** |
+| ¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican?|7|5|8|7|**27** |
+| ¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variación inusual en el comportamiento eléctrico de su instalación?|6|6|8|7|**27** |
+| ¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario?|7|6|9|8|**30** |
+| ¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones?|6|5|7|6|**24** |
+| ¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada?|5|7|8|7|**27** |
 
 ---
 
 - Matriz de Priorización de Preguntas
 
-| Prioridad (1/2/3/5/8) | Pregunta |
-| :---: | :--- |
-| **8** | ¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas? |
-| **8** | ¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas? |
-| **8** | ¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario? |
-| **8** | ¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación? |
-| **5** | ¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES? |
-| **5** | ¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones? |
-| **5** | ¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención? |
-| **5** | ¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican? |
-| **5** | ¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variation inusual en el comportamiento eléctrico de su instalación? |
-| **5** | ¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada? |
-| **3** | ¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico? |
-| **3** | ¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa? |
-| **3** | ¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones? |
-| **2** | ¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones? |
+| Prioridad (1/2/3/5/8)|Pregunta |
+| :---:|:--- |
+| **8**|¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas? |
+| **8**|¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas? |
+| **8**|¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario? |
+| **8**|¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación? |
+| **5**|¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES? |
+| **5**|¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones? |
+| **5**|¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención? |
+| **5**|¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican? |
+| **5**|¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variation inusual en el comportamiento eléctrico de su instalación? |
+| **5**|¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada? |
+| **3**|¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico? |
+| **3**|¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa? |
+| **3**|¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones? |
+| **2**|¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones? |
 
 ### 8.1.5. Experiment Cards.
 
 Tarjeta de Experimento 1
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q01 |
-| **Question** | ¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas? |
-| **Why** | <ul><li>Evaluar cuantitativa y cualitativamente si el formato visual comparativo acelera y facilita la detección de anomalías frente al uso de tablas de datos numéricos aislados.</li><li>Comprender la comprensión cognitiva de los usuarios ante diferentes esquemas de visualización de métricas eléctricas.</li><li>Optimizar el diseño de la interfaz analítica para reducir la fatiga de lectura y mejorar la toma de decisiones preventivas.</li></ul> |
-| **What** | <ul><li>Implementar una prueba A/B exponiendo a un grupo de usuarios a tablas numéricas convencionales (Variante A) y a otro grupo a gráficos comparativos de consumo (Variante B).</li><li>Registrar métricas analíticas de tiempo medio de respuesta y tasa de acierto en la detección de un pico anómalo insertado en los datos.</li><li>Aplicar encuestas breves de usabilidad y satisfacción tras la interacción con ambas interfaces.</li></ul> |
-| **Hypothesis** | Se espera que la presentación visual de gráficos comparativos reduzca de forma estadísticamente significativa el tiempo de identificación de anomalías y aumente la precisión de los propietarios frente a una tabla convencional. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q01 |
+| **Question**|¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas? |
+| **Why**|<ul><li>Evaluar cuantitativa y cualitativamente si el formato visual comparativo acelera y facilita la detección de anomalías frente al uso de tablas de datos numéricos aislados.</li><li>Comprender la comprensión cognitiva de los usuarios ante diferentes esquemas de visualización de métricas eléctricas.</li><li>Optimizar el diseño de la interfaz analítica para reducir la fatiga de lectura y mejorar la toma de decisiones preventivas.</li></ul> |
+| **What**|<ul><li>Implementar una prueba A/B exponiendo a un grupo de usuarios a tablas numéricas convencionales (Variante A) y a otro grupo a gráficos comparativos de consumo (Variante B).</li><li>Registrar métricas analíticas de tiempo medio de respuesta y tasa de acierto en la detección de un pico anómalo insertado en los datos.</li><li>Aplicar encuestas breves de usabilidad y satisfacción tras la interacción con ambas interfaces.</li></ul> |
+| **Hypothesis**|Se espera que la presentación visual de gráficos comparativos reduzca de forma estadísticamente significativa el tiempo de identificación de anomalías y aumente la precisión de los propietarios frente a una tabla convencional. |
 
 ---
 
 Tarjeta de Experimento 2
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q02 |
-| **Question** | ¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones? |
-| **Why** | <ul><li>Descubrir los detonantes comportamentales y psicológicos que motivan el uso recurrente de herramientas de seguimiento energético.</li><li>Comprender si el motor de consulta responde a la optimización de gastos, la prevención de fallas o la curiosidad operativa.</li><li>Alinear las propuestas de valor de la interfaz de usuario con las verdaderas expectativas de consulta del cliente.</li></ul> |
-| **What** | <ul><li>Realizar diarios de uso simulados y entrevistas de seguimiento con usuarios piloto tras interactuar durante una semana con un prototipo de historial de consumo.</li><li>Categorizar las motivaciones expresadas durante las sesiones de retroalimentación según su frecuencia e intensidad emocional.</li><li>Identificar las funcionalidades del historial que generan mayor retención de consulta.</li></ul> |
-| **Hypothesis** | Se espera que el control y reducción del gasto económico mensual constituya el principal motor de consulta periódica para más del 60% de los usuarios, seguido de cerca por el temor a daños imprevistos en equipos. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q02 |
+| **Question**|¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones? |
+| **Why**|<ul><li>Descubrir los detonantes comportamentales y psicológicos que motivan el uso recurrente de herramientas de seguimiento energético.</li><li>Comprender si el motor de consulta responde a la optimización de gastos, la prevención de fallas o la curiosidad operativa.</li><li>Alinear las propuestas de valor de la interfaz de usuario con las verdaderas expectativas de consulta del cliente.</li></ul> |
+| **What**|<ul><li>Realizar diarios de uso simulados y entrevistas de seguimiento con usuarios piloto tras interactuar durante una semana con un prototipo de historial de consumo.</li><li>Categorizar las motivaciones expresadas durante las sesiones de retroalimentación según su frecuencia e intensidad emocional.</li><li>Identificar las funcionalidades del historial que generan mayor retención de consulta.</li></ul> |
+| **Hypothesis**|Se espera que el control y reducción del gasto económico mensual constituya el principal motor de consulta periódica para más del 60% de los usuarios, seguido de cerca por el temor a daños imprevistos en equipos. |
 
 ---
 
 Tarjeta de Experimento 3
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q03 |
-| **Question** | ¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES? |
-| **Why** | <ul><li>Identificar los perfiles operativos, de riesgo y de costos que impulsan a un grupo específico a priorizar el monitoreo proactivo frente a la reacción tradicional.</li><li>Segmentar adecuadamente las estrategias de comunicación y comercialización de las nuevas extensiones de servicio.</li><li>Optimizar el enfoque de diseño según las prioridades particulares de hogares versus negocios comerciales.</li></ul> |
-| **What** | <ul><li>Aplicar cuestionarios de segmentación y entrevistas semiestructuradas a una muestra mixta de propietarios residenciales y gestores de PYMES.</li><li>Cruzar las variables de tamaño de la instalación, costos energéticos asumidos e historial de incidencias previas con el nivel de interés manifestado en el monitoreo.</li><li>Analizar estadísticamente qué variables determinan una mayor propensión hacia la prevención.</li></ul> |
-| **Hypothesis** | Se espera demostrar que los responsables de PYMES con costos operativos sensibles presentan un interés de supervisión preventiva un 35% mayor que los propietarios residenciales, impulsados por el riesgo de interrupción de su actividad comercial. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q03 |
+| **Question**|¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES? |
+| **Why**|<ul><li>Identificar los perfiles operativos, de riesgo y de costos que impulsan a un grupo específico a priorizar el monitoreo proactivo frente a la reacción tradicional.</li><li>Segmentar adecuadamente las estrategias de comunicación y comercialización de las nuevas extensiones de servicio.</li><li>Optimizar el enfoque de diseño según las prioridades particulares de hogares versus negocios comerciales.</li></ul> |
+| **What**|<ul><li>Aplicar cuestionarios de segmentación y entrevistas semiestructuradas a una muestra mixta de propietarios residenciales y gestores de PYMES.</li><li>Cruzar las variables de tamaño de la instalación, costos energéticos asumidos e historial de incidencias previas con el nivel de interés manifestado en el monitoreo.</li><li>Analizar estadísticamente qué variables determinan una mayor propensión hacia la prevención.</li></ul> |
+| **Hypothesis**|Se espera demostrar que los responsables de PYMES con costos operativos sensibles presentan un interés de supervisión preventiva un 35% mayor que los propietarios residenciales, impulsados por el riesgo de interrupción de su actividad comercial. |
 
 ---
 
 Tarjeta de Experimento 4
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q04 |
-| **Question** | ¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico? |
-| **Why** | <ul><li>Identificar los nichos de infraestructura donde la trazabilidad histórica aporta mayor valor preventivo y económico.</li><li>Focalizar los esfuerzos de despliegue inicial de la extensión en aquellos espacios con mayor criticidad operativa.</li><li>Optimizar la comunicación de los casos de uso más exitosos para la plataforma.</li></ul> |
-| **What** | <ul><li>Analizar la correlación entre la complejidad de las instalaciones (viviendas antiguas, talleres artesanales, comercios de alta demanda) y la utilidad percibida del historial mediante paneles de expertos y entrevistas a administradores.</li><li>Evaluar escenarios de riesgo de sobrecarga según el tipo de carga instalada.</li><li>Categorizar las instalaciones según su grado de dependencia del suministro eléctrico continuo.</li></ul> |
-| **Hypothesis** | Se espera que los talleres artesanales y comercios minoristas con maquinaria sensible identifiquen un valor crítico en la información histórica, superando la utilidad percibida en viviendas residenciales estándar. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q04 |
+| **Question**|¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico? |
+| **Why**|<ul><li>Identificar los nichos de infraestructura donde la trazabilidad histórica aporta mayor valor preventivo y económico.</li><li>Focalizar los esfuerzos de despliegue inicial de la extensión en aquellos espacios con mayor criticidad operativa.</li><li>Optimizar la comunicación de los casos de uso más exitosos para la plataforma.</li></ul> |
+| **What**|<ul><li>Analizar la correlación entre la complejidad de las instalaciones (viviendas antiguas, talleres artesanales, comercios de alta demanda) y la utilidad percibida del historial mediante paneles de expertos y entrevistas a administradores.</li><li>Evaluar escenarios de riesgo de sobrecarga según el tipo de carga instalada.</li><li>Categorizar las instalaciones según su grado de dependencia del suministro eléctrico continuo.</li></ul> |
+| **Hypothesis**|Se espera que los talleres artesanales y comercios minoristas con maquinaria sensible identifiquen un valor crítico en la información histórica, superando la utilidad percibida en viviendas residenciales estándar. |
 
 ---
 
 Tarjeta de Experimento 5
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q05 |
-| **Question** | ¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación? |
-| **Why** | <ul><li>Determinar los umbrales de sensibilidad y las circunstancias en las que una notificación automatizada aporta valor real sin generar fatiga de alertas.</li><li>Comprender qué niveles de desviación en el consumo activan una preocupación genuina en propietarios de viviendas y administradores de PYMES.</li><li>Evitar la saturación de notificaciones innecesarias que provoquen el rechazo o desactivación de las alertas de la plataforma.</li></ul> |
-| **What** | <ul><li>Conducir entrevistas en profundidad y sesiones de evaluación con mockups de notificaciones móviles configuradas con diferentes porcentajes de variación (+15%, +30%, +50%).</li><li>Evaluar la percepción de utilidad y urgencia de los usuarios ante diversos escenarios de anomalías energéticas simuladas.</li><li>Identificar el rango de sensibilidad óptimo consensuado por los segmentos evaluados.</li></ul> |
-| **Hypothesis** | Se espera que los usuarios consideren útiles las alertas únicamente cuando el desvío porcentual supera un umbral crítico de su media histórica y se acompaña de una recomendación de acción clara. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q05 |
+| **Question**|¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación? |
+| **Why**|<ul><li>Determinar los umbrales de sensibilidad y las circunstancias en las que una notificación automatizada aporta valor real sin generar fatiga de alertas.</li><li>Comprender qué niveles de desviación en el consumo activan una preocupación genuina en propietarios de viviendas y administradores de PYMES.</li><li>Evitar la saturación de notificaciones innecesarias que provoquen el rechazo o desactivación de las alertas de la plataforma.</li></ul> |
+| **What**|<ul><li>Conducir entrevistas en profundidad y sesiones de evaluación con mockups de notificaciones móviles configuradas con diferentes porcentajes de variación (+15%, +30%, +50%).</li><li>Evaluar la percepción de utilidad y urgencia de los usuarios ante diversos escenarios de anomalías energéticas simuladas.</li><li>Identificar el rango de sensibilidad óptimo consensuado por los segmentos evaluados.</li></ul> |
+| **Hypothesis**|Se espera que los usuarios consideren útiles las alertas únicamente cuando el desvío porcentual supera un umbral crítico de su media histórica y se acompaña de una recomendación de acción clara. |
 
 ---
 
 Tarjeta de Experimento 6
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q06 |
-| **Question** | ¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa? |
-| **Why** | <ul><li>Comprender el modelo mental que emplean los usuarios no técnicos al analizar datos evolutivos de su consumo eléctrico.</li><li>Detectar qué términos, métricas o referencias comparativas facilitan una interpretación correcta sin caer en confusiones.</li><li>Mejorar el diseño de las leyendas explicativas y la interfaz de análisis dentro de la plataforma.</li></ul> |
-| **What** | <ul><li>Conducir sesiones de observación y análisis de protocolos concurrentes (*think-aloud testing*) mientras los usuarios examinan gráficos comparativos históricos.</li><li>Registrar las expresiones, dudas y conclusiones verbalizadas por los participantes al interpretar diferentes variaciones de consumo simuladas.</li><li>Evaluar la precisión de sus deducciones frente a la realidad de los datos presentados.</li></ul> |
-| **Hypothesis** | Se espera que los usuarios dependan principalmente de comparativas directas con el mes anterior y el mismo mes del año previo para interpretar una variación, requiriendo apoyos textuales breves para comprender fluctuaciones porcentuales complejas. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q06 |
+| **Question**|¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa? |
+| **Why**|<ul><li>Comprender el modelo mental que emplean los usuarios no técnicos al analizar datos evolutivos de su consumo eléctrico.</li><li>Detectar qué términos, métricas o referencias comparativas facilitan una interpretación correcta sin caer en confusiones.</li><li>Mejorar el diseño de las leyendas explicativas y la interfaz de análisis dentro de la plataforma.</li></ul> |
+| **What**|<ul><li>Conducir sesiones de observación y análisis de protocolos concurrentes (*think-aloud testing*) mientras los usuarios examinan gráficos comparativos históricos.</li><li>Registrar las expresiones, dudas y conclusiones verbalizadas por los participantes al interpretar diferentes variaciones de consumo simuladas.</li><li>Evaluar la precisión de sus deducciones frente a la realidad de los datos presentados.</li></ul> |
+| **Hypothesis**|Se espera que los usuarios dependan principalmente de comparativas directas con el mes anterior y el mismo mes del año previo para interpretar una variación, requiriendo apoyos textuales breves para comprender fluctuaciones porcentuales complejas. |
 
 ---
 
 Tarjeta de Experimento 7
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q07 |
-| **Question** | ¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones? |
-| **Why** | <ul><li>Definir los patrones de engagement y los momentos de contacto óptimos entre el usuario y las herramientas de seguimiento preventivo.</li><li>Comprender si el registro manual de datos representa una fricción insostenible frente a la necesidad de automatización.</li><li>Calibrar las estrategias de recordatorios y notificaciones de revisión periódica dentro de la aplicación.</li></ul> |
-| **What** | <ul><li>Monitorear la frecuencia voluntaria de acceso a prototipos de seguimiento durante pruebas de campo de dos semanas con usuarios seleccionados.</li><li>Evaluar mediante encuestas de salida la disposición a realizar registros manuales periódicos de lecturas frente a la expectativa de automatización.</li><li>Analizar las tasas de retención de uso de las herramientas preventivas.</li></ul> |
-| **Hypothesis** | Se espera que la mayoría de los usuarios muestren resistencia a realizar registros manuales frecuentes (superiores a una vez por semana), prefiriendo consultas mensuales asociadas a la llegada de sus recibos de servicio eléctrico. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q07 |
+| **Question**|¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones? |
+| **Why**|<ul><li>Definir los patrones de engagement y los momentos de contacto óptimos entre el usuario y las herramientas de seguimiento preventivo.</li><li>Comprender si el registro manual de datos representa una fricción insostenible frente a la necesidad de automatización.</li><li>Calibrar las estrategias de recordatorios y notificaciones de revisión periódica dentro de la aplicación.</li></ul> |
+| **What**|<ul><li>Monitorear la frecuencia voluntaria de acceso a prototipos de seguimiento durante pruebas de campo de dos semanas con usuarios seleccionados.</li><li>Evaluar mediante encuestas de salida la disposición a realizar registros manuales periódicos de lecturas frente a la expectativa de automatización.</li><li>Analizar las tasas de retención de uso de las herramientas preventivas.</li></ul> |
+| **Hypothesis**|Se espera que la mayoría de los usuarios muestren resistencia a realizar registros manuales frecuentes (superiores a una vez por semana), prefiriendo consultas mensuales asociadas a la llegada de sus recibos de servicio eléctrico. |
 
 ---
 
 Tarjeta de Experimento 8
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q08 |
-| **Question** | ¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas? |
-| **Why** | <ul><li>Medir la utilidad operativa del acceso al historial y a los reportes previos de la instalación durante el diagnóstico de una avería.</li><li>Comprender cómo los antecedentes de mantenimiento reducen la incertidumbre técnica antes de la intervención física en campo.</li><li>Validar la propuesta de valor de la plataforma hacia los profesionales del sector eléctrico.</li></ul> |
-| **What** | <ul><li>Simular casos de estudio técnicos con electricistas certificados divididos en dos grupos: un grupo con acceso previo al historial estructurado y un grupo de control sin antecedentes.</li><li>Registrar y comparar el tiempo medio de diagnóstico (*Mean Time to Resolution* - MTTR) y la precisión en la identificación de la causa raíz.</li><li>Recopilar retroalimentación cualitativa sobre la relevancia de los datos suministrados.</li></ul> |
-| **Hypothesis** | Se espera que el acceso previo al historial estructurado de la instalación reduzca el tiempo medio de diagnóstico (*Mean Time to Resolution* - MTTR) de los técnicos electricistas en al menos un 25%. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q08 |
+| **Question**|¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas? |
+| **Why**|<ul><li>Medir la utilidad operativa del acceso al historial y a los reportes previos de la instalación durante el diagnóstico de una avería.</li><li>Comprender cómo los antecedentes de mantenimiento reducen la incertidumbre técnica antes de la intervención física en campo.</li><li>Validar la propuesta de valor de la plataforma hacia los profesionales del sector eléctrico.</li></ul> |
+| **What**|<ul><li>Simular casos de estudio técnicos con electricistas certificados divididos en dos grupos: un grupo con acceso previo al historial estructurado y un grupo de control sin antecedentes.</li><li>Registrar y comparar el tiempo medio de diagnóstico (*Mean Time to Resolution* - MTTR) y la precisión en la identificación de la causa raíz.</li><li>Recopilar retroalimentación cualitativa sobre la relevancia de los datos suministrados.</li></ul> |
+| **Hypothesis**|Se espera que el acceso previo al historial estructurado de la instalación reduzca el tiempo medio de diagnóstico (*Mean Time to Resolution* - MTTR) de los técnicos electricistas en al menos un 25%. |
 
 ---
 
 Tarjeta de Experimento 9
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q09 |
-| **Question** | ¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención? |
-| **Why** | <ul><li>Precintar el alcance y formato de los reportes históricos que deben integrarse en el perfil técnico de cada propiedad o sede.</li><li>Evitar la sobrecarga de datos irrelevantes que entorpezcan la revisión rápida previa a una visita de campo.</li><li>Garantizar que los antecedentes de fallas pasadas, reparaciones y variaciones de consumo se presenten de forma accionable.</li></ul> |
-| **What** | <ul><li>Someter a evaluación tarjetas de prototipo con diferentes niveles de resumen histórico (cronología de eventos, gráficas de picos, bitácoras de técnicos anteriores) ante un panel de electricistas expertos.</li><li>Registrar mediante pruebas de ordenamiento (*card sorting* y entrevistas de priorización) qué datos consideran indispensables para su labor diagnóstica.</li><li>Evaluar el tiempo de asimilación de la información por parte de los profesionales.</li></ul> |
-| **Hypothesis** | Se espera que los técnicos prioricen la visualización de un registro cronológico de reparaciones previas y alertas de sobrecarga recientes por encima de los gráficos globales de consumo histórico detallado. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q09 |
+| **Question**|¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención? |
+| **Why**|<ul><li>Precintar el alcance y formato de los reportes históricos que deben integrarse en el perfil técnico de cada propiedad o sede.</li><li>Evitar la sobrecarga de datos irrelevantes que entorpezcan la revisión rápida previa a una visita de campo.</li><li>Garantizar que los antecedentes de fallas pasadas, reparaciones y variaciones de consumo se presenten de forma accionable.</li></ul> |
+| **What**|<ul><li>Someter a evaluación tarjetas de prototipo con diferentes niveles de resumen histórico (cronología de eventos, gráficas de picos, bitácoras de técnicos anteriores) ante un panel de electricistas expertos.</li><li>Registrar mediante pruebas de ordenamiento (*card sorting* y entrevistas de priorización) qué datos consideran indispensables para su labor diagnóstica.</li><li>Evaluar el tiempo de asimilación de la información por parte de los profesionales.</li></ul> |
+| **Hypothesis**|Se espera que los técnicos prioricen la visualización de un registro cronológico de reparaciones previas y alertas de sobrecarga recientes por encima de los gráficos globales de consumo histórico detallado. |
 
 ---
 
 Tarjeta de Experimento 10
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q10 |
-| **Question** | ¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican? |
-| **Why** | <ul><li>Evaluar la conveniencia y el atractivo comercial de una vista centralizada o multidestino para la gestión de múltiples locales comerciales.</li><li>Identificar posibles cuellos de botella de usabilidad al consolidar información de diferentes ubicaciones en un solo panel de control.</li><li>Dimensionar el potencial de expansión de la plataforma hacia segmentos corporativos con sucursales múltiples.</li></ul> |
-| **What** | <ul><li>Conducir pruebas de concepto y entrevistas con administradores que operan dos o más sedes comerciales utilizando un prototipo de vista consolidada de instalaciones.</li><li>Evaluar la claridad comparativa entre sedes y registrar las limitaciones de visualización o control reportadas por los participantes.</li><li>Medir la disposición a pagar un valor diferencial por la funcionalidad de gestión multisede.</li></ul> |
-| **Hypothesis** | Se espera que los responsables de múltiples sedes valoren positivamente la vista consolidada para detectar rápidamente anomalías entre locales, identificando como principal limitación la falta de filtros avanzados por tipo de consumo comercial. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q10 |
+| **Question**|¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican? |
+| **Why**|<ul><li>Evaluar la conveniencia y el atractivo comercial de una vista centralizada o multidestino para la gestión de múltiples locales comerciales.</li><li>Identificar posibles cuellos de botella de usabilidad al consolidar información de diferentes ubicaciones en un solo panel de control.</li><li>Dimensionar el potencial de expansión de la plataforma hacia segmentos corporativos con sucursales múltiples.</li></ul> |
+| **What**|<ul><li>Conducir pruebas de concepto y entrevistas con administradores que operan dos o más sedes comerciales utilizando un prototipo de vista consolidada de instalaciones.</li><li>Evaluar la claridad comparativa entre sedes y registrar las limitaciones de visualización o control reportadas por los participantes.</li><li>Medir la disposición a pagar un valor diferencial por la funcionalidad de gestión multisede.</li></ul> |
+| **Hypothesis**|Se espera que los responsables de múltiples sedes valoren positivamente la vista consolidada para detectar rápidamente anomalías entre locales, identificando como principal limitación la falta de filtros avanzados por tipo de consumo comercial. |
 
 ---
 
 Tarjeta de Experimento 11
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q11 |
-| **Question** | ¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variación inusual en el comportamiento eléctrico de su instalación? |
-| **Why** | <ul><li>Mapear el recorrido de decisión y los puntos de contacto del usuario cuando surge una sospecha de anomalía en su suministro.</li><li>Identificar en qué momento del proceso de reacción el usuario suele recurrir a soluciones informales o plataformas digitales.</li><li>Diseñar intervenciones de marketing y flujos de soporte en el instante exacto en que se manifiesta la necesidad de ayuda.</li></ul> |
-| **What** | <ul><li>Desarrollar entrevistas retrospectivas y dinámicas de mapeo de recorrido (*customer journey mapping*) con usuarios que hayan enfrentado anomalías eléctricas recientes en sus inmuebles.</li><li>Registrar la secuencia exacta de pasos adoptados (desde la revisión del recibo o tablero hasta la búsqueda de un técnico).</li><li>Detectar puntos de fricción y abandono en la búsqueda de soluciones.</li></ul> |
-| **Hypothesis** | Se espera que ante una variación inusual los propietarios recurran primero a la revisión visual de interruptores o a consultar con conocidos, demorando la búsqueda de un profesional certificado hasta que la falla se torna evidente o persistente. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q11 |
+| **Question**|¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variación inusual en el comportamiento eléctrico de su instalación? |
+| **Why**|<ul><li>Mapear el recorrido de decisión y los puntos de contacto del usuario cuando surge una sospecha de anomalía en su suministro.</li><li>Identificar en qué momento del proceso de reacción el usuario suele recurrir a soluciones informales o plataformas digitales.</li><li>Diseñar intervenciones de marketing y flujos de soporte en el instante exacto en que se manifiesta la necesidad de ayuda.</li></ul> |
+| **What**|<ul><li>Desarrollar entrevistas retrospectivas y dinámicas de mapeo de recorrido (*customer journey mapping*) con usuarios que hayan enfrentado anomalías eléctricas recientes en sus inmuebles.</li><li>Registrar la secuencia exacta de pasos adoptados (desde la revisión del recibo o tablero hasta la búsqueda de un técnico).</li><li>Detectar puntos de fricción y abandono en la búsqueda de soluciones.</li></ul> |
+| **Hypothesis**|Se espera que ante una variación inusual los propietarios recurran primero a la revisión visual de interruptores o a consultar con conocidos, demorando la búsqueda de un profesional certificado hasta que la falla se torna evidente o persistente. |
 
 ---
 
 Tarjeta de Experimento 12
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q12 |
-| **Question** | ¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario? |
-| **Why** | <ul><li>Validar si la integración de un llamado a la acción (CTA) preventivo basado en anomalías estimula la contratación oportuna de servicios en ElectroLink.</li><li>Comprender la conexión mental que hacen los usuarios entre la detección de un riesgo técnico y la necesidad de asistencia especializada.</li><li>Potenciar la conversión cruzada desde las herramientas de monitoreo hacia los servicios correctivos y preventivos de la plataforma.</li></ul> |
-| **What** | <ul><li>Desplegar un prototipo interactivo con flujos de alerta simulados que incluyan un acceso directo (CTA) para solicitar una revisión profesional.</li><li>Medir las tasas de interacción, clics y conversión de los usuarios al enfrentarse a una notificación de variación inusual.</li><li>Analizar el comportamiento del usuario mediante pruebas de usabilidad guiadas en un entorno controlado.</li></ul> |
-| **Hypothesis** | Se espera que al menos el 40% de los usuarios evaluados identifiquen la conexión directa entre la alerta y la solicitud de soporte técnico, ejecutando el flujo de contacto ante una variación inusual simulada. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q12 |
+| **Question**|¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario? |
+| **Why**|<ul><li>Validar si la integración de un llamado a la acción (CTA) preventivo basado en anomalías estimula la contratación oportuna de servicios en ElectroLink.</li><li>Comprender la conexión mental que hacen los usuarios entre la detección de un riesgo técnico y la necesidad de asistencia especializada.</li><li>Potenciar la conversión cruzada desde las herramientas de monitoreo hacia los servicios correctivos y preventivos de la plataforma.</li></ul> |
+| **What**|<ul><li>Desplegar un prototipo interactivo con flujos de alerta simulados que incluyan un acceso directo (CTA) para solicitar una revisión profesional.</li><li>Medir las tasas de interacción, clics y conversión de los usuarios al enfrentarse a una notificación de variación inusual.</li><li>Analizar el comportamiento del usuario mediante pruebas de usabilidad guiadas en un entorno controlado.</li></ul> |
+| **Hypothesis**|Se espera que al menos el 40% de los usuarios evaluados identifiquen la conexión directa entre la alerta y la solicitud de soporte técnico, ejecutando el flujo de contacto ante una variación inusual simulada. |
 
 ---
 
 Tarjeta de Experimento 13
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q13 |
-| **Question** | ¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones? |
-| **Why** | <ul><li>Equilibrar la riqueza analítica de los datos históricos con la simplicidad visual requerida por un usuario promedio no especializado.</li><li>Evitar la parálisis por análisis o la saturación de información en los paneles de control de la aplicación.</li><li>Determinar las agrupaciones temporales ideales (diaria, semanal, mensual) para la visualización efectiva de tendencias.</li></ul> |
-| **What** | <ul><li>Probar iterativamente interfaces con diferentes niveles de granularidad temporal (desde detalle diario hasta vistas anuales resumidas) en sesiones de prueba con usuarios.</li><li>Medir la claridad de comprensión y la capacidad de aislamiento de anomalías en cada nivel de profundidad visual.</li><li>Recopilar preferencias sobre el grado de detalle preferido para la toma de decisiones cotidianas.</li></ul> |
-| **Hypothesis** | Se espera que una vista agregada por semanas con opción de desglose mensual ofrezca el equilibrio óptimo de detalle, permitiendo a los usuarios identificar variaciones relevantes sin abrumarse con datos diarios excesivos. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q13 |
+| **Question**|¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones? |
+| **Why**|<ul><li>Equilibrar la riqueza analítica de los datos históricos con la simplicidad visual requerida por un usuario promedio no especializado.</li><li>Evitar la parálisis por análisis o la saturación de información en los paneles de control de la aplicación.</li><li>Determinar las agrupaciones temporales ideales (diaria, semanal, mensual) para la visualización efectiva de tendencias.</li></ul> |
+| **What**|<ul><li>Probar iterativamente interfaces con diferentes niveles de granularidad temporal (desde detalle diario hasta vistas anuales resumidas) en sesiones de prueba con usuarios.</li><li>Medir la claridad de comprensión y la capacidad de aislamiento de anomalías en cada nivel de profundidad visual.</li><li>Recopilar preferencias sobre el grado de detalle preferido para la toma de decisiones cotidianas.</li></ul> |
+| **Hypothesis**|Se espera que una vista agregada por semanas con opción de desglose mensual ofrezca el equilibrio óptimo de detalle, permitiendo a los usuarios identificar variaciones relevantes sin abrumarse con datos diarios excesivos. |
 
 ---
 
 Tarjeta de Experimento 14
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q14 |
-| **Question** | ¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada? |
-| **Why** | <ul><li>Establecer límites estrictos en los algoritmos de notificación para evitar falsos positivos que alarmen indebidamente al usuario.</li><li>Proteger la confianza en la plataforma asegurando que cada aviso esté respaldado por datos concluyentes y explicaciones comprensibles.</li><li>Reducir el riesgo de abandono de la aplicación motivado por la ansiedad o frustración ante alertas confusas.</li></ul> |
-| **What** | <ul><li>Probar escenarios de alertas generadas por fluctuaciones menores o estacionales ante un grupo de usuarios sin conocimientos técnicos especializados.</li><li>Evaluar el nivel de estrés, confusión o desconfianza generado mediante escalas de percepción cualitativa.</li><li>Recopilar propuestas de redacción y aclaración contextual sugeridas por los participantes para mitigar alarmas falsas.</li></ul> |
-| **Hypothesis** | Se espera que las alertas disparadas por variaciones estacionales normales (como el uso de calefacción o aire acondicionado) sin la debida contextualización generen preocupación injustificada y desconfianza en más del 50% de los usuarios residenciales. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q14 |
+| **Question**|¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada? |
+| **Why**|<ul><li>Establecer límites estrictos en los algoritmos de notificación para evitar falsos positivos que alarmen indebidamente al usuario.</li><li>Proteger la confianza en la plataforma asegurando que cada aviso esté respaldado por datos concluyentes y explicaciones comprensibles.</li><li>Reducir el riesgo de abandono de la aplicación motivado por la ansiedad o frustración ante alertas confusas.</li></ul> |
+| **What**|<ul><li>Probar escenarios de alertas generadas por fluctuaciones menores o estacionales ante un grupo de usuarios sin conocimientos técnicos especializados.</li><li>Evaluar el nivel de estrés, confusión o desconfianza generado mediante escalas de percepción cualitativa.</li><li>Recopilar propuestas de redacción y aclaración contextual sugeridas por los participantes para mitigar alarmas falsas.</li></ul> |
+| **Hypothesis**|Se espera que las alertas disparadas por variaciones estacionales normales (como el uso de calefacción o aire acondicionado) sin la debida contextualización generen preocupación injustificada y desconfianza en más del 50% de los usuarios residenciales. |
 
 ### Experiment Card of Priority
 
@@ -8248,268 +5102,268 @@ EC-12 — Q12: Solicitud de evaluación profesional desde una alerta
 ### 8.2.2. Experiment Measures
 
 **EC-01**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q01 |
-| **Question** | ¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas? |
-| **Measure** | Tiempo medio de respuesta (en segundos) y porcentaje de acierto en la identificación de anomalías comparando la variante gráfica frente a la tabla numérica tradicional. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q01 |
+| **Question**|¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas? |
+| **Measure**|Tiempo medio de respuesta (en segundos) y porcentaje de acierto en la identificación de anomalías comparando la variante gráfica frente a la tabla numérica tradicional. |
 
 ---
 
 **EC-02**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q02 |
-| **Question** | ¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones? |
-| **Measure** | Porcentaje de menciones clasificadas por categoría (optimización de costos, prevención de fallas, curiosidad) obtenidas mediante diarios de uso simulados y entrevistas. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q02 |
+| **Question**|¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones? |
+| **Measure**|Porcentaje de menciones clasificadas por categoría (optimización de costos, prevención de fallas, curiosidad) obtenidas mediante diarios de uso simulados y entrevistas. |
 
 ---
 
 **EC-03**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q03 |
-| **Question** | ¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES? |
-| **Measure** | Diferencia porcentual en la puntuación media de interés preventivo (escala de 1 a 5) y análisis de correlación cruzada con el tamaño y costos operativos del segmento. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q03 |
+| **Question**|¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES? |
+| **Measure**|Diferencia porcentual en la puntuación media de interés preventivo (escala de 1 a 5) y análisis de correlación cruzada con el tamaño y costos operativos del segmento. |
 
 ---
 
 **EC-04**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q04 |
-| **Question** | ¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico? |
-| **Measure** | Calificación promedio de utilidad percibida (escala Likert de 1 a 5) segmentada por tipo de inmueble (vivienda residencial, taller artesanal, comercio minorista). |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q04 |
+| **Question**|¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico? |
+| **Measure**|Calificación promedio de utilidad percibida (escala Likert de 1 a 5) segmentada por tipo de inmueble (vivienda residencial, taller artesanal, comercio minorista). |
 
 ---
 
 **EC-05**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q05 |
-| **Question** | ¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación? |
-| **Measure** | Valoración promedio de utilidad de las alertas (escala de 1 a 5) ante distintos escenarios de umbrales porcentuales de desviación simulados. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q05 |
+| **Question**|¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación? |
+| **Measure**|Valoración promedio de utilidad de las alertas (escala de 1 a 5) ante distintos escenarios de umbrales porcentuales de desviación simulados. |
 
 ---
 
 **EC-06**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q06 |
-| **Question** | ¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa? |
-| **Measure** | Tasa de acierto y porcentaje de expresiones de comprensión correcta frente a confusiones durante las pruebas de protocolos concurrentes (*think-aloud*). |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q06 |
+| **Question**|¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa? |
+| **Measure**|Tasa de acierto y porcentaje de expresiones de comprensión correcta frente a confusiones durante las pruebas de protocolos concurrentes (*think-aloud*). |
 
 ---
 
 **EC-07**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q07 |
-| **Question** | ¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones? |
-| **Measure** | Tasa de retención de uso voluntario y porcentaje de abandono ante solicitudes de registro manual durante un periodo de prueba de dos semanas. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q07 |
+| **Question**|¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones? |
+| **Measure**|Tasa de retención de uso voluntario y porcentaje de abandono ante solicitudes de registro manual durante un periodo de prueba de dos semanas. |
 
 ---
 
 **EC-08**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q08 |
-| **Question** | ¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas? |
-| **Measure** | Tiempo medio de evaluación inicial en minutos y puntuación de calidad de las conclusiones en casos simulados con y sin acceso al historial. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q08 |
+| **Question**|¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas? |
+| **Measure**|Tiempo medio de evaluación inicial en minutos y puntuación de calidad de las conclusiones en casos simulados con y sin acceso al historial. |
 
 ---
 
 **EC-09**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q09 |
-| **Question** | ¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención? |
-| **Measure** | Porcentaje de preferencias asignadas a cada componente de información (cronología de fallas, gráficos globales, bitácoras) en pruebas de priorización (*card sorting*). |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q09 |
+| **Question**|¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención? |
+| **Measure**|Porcentaje de preferencias asignadas a cada componente de información (cronología de fallas, gráficos globales, bitácoras) en pruebas de priorización (*card sorting*). |
 
 ---
 
 **EC-10**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q10 |
-| **Question** | ¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican? |
-| **Measure** | Porcentaje de satisfacción y valoración de utilidad con la vista consolidada en administradores con dos o más locales comerciales. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q10 |
+| **Question**|¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican? |
+| **Measure**|Porcentaje de satisfacción y valoración de utilidad con la vista consolidada en administradores con dos o más locales comerciales. |
 
 ---
 
 **EC-11**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q11 |
-| **Question** | ¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variación inusual en el comportamiento eléctrico de su instalación? |
-| **Measure** | Frecuencia y porcentaje de usuarios que ejecutan cada paso secuencial (auto-revisión física vs. contacto con técnico) mapeados mediante entrevistas retrospectivas. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q11 |
+| **Question**|¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variación inusual en el comportamiento eléctrico de su instalación? |
+| **Measure**|Frecuencia y porcentaje de usuarios que ejecutan cada paso secuencial (auto-revisión física vs. contacto con técnico) mapeados mediante entrevistas retrospectivas. |
 
 ---
 
 **EC-12**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q12 |
-| **Question** | ¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario? |
-| **Measure** | Tasa de conversión (porcentaje de usuarios expuestos a la alerta que hacen clic e inician el flujo de solicitud de servicio profesional). |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q12 |
+| **Question**|¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario? |
+| **Measure**|Tasa de conversión (porcentaje de usuarios expuestos a la alerta que hacen clic e inician el flujo de solicitud de servicio profesional). |
 
 ---
 
 **EC-13**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q13 |
-| **Question** | ¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones? |
-| **Measure** | Porcentaje de comprensión y claridad reportada por los usuarios evaluando diferentes agrupaciones temporales (diaria, semanal, mensual). |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q13 |
+| **Question**|¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones? |
+| **Measure**|Porcentaje de comprensión y claridad reportada por los usuarios evaluando diferentes agrupaciones temporales (diaria, semanal, mensual). |
 
 ---
 
 **EC-14**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q14 |
-| **Question** | ¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada? |
-| **Measure** | Porcentaje de usuarios que manifiestan ansiedad, confusión o desconfianza ante escenarios simulados de alertas por fluctuaciones menores o estacionales. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q14 |
+| **Question**|¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada? |
+| **Measure**|Porcentaje de usuarios que manifiestan ansiedad, confusión o desconfianza ante escenarios simulados de alertas por fluctuaciones menores o estacionales. |
 
 ### 8.2.3. Conditions
 
 **EC-01**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q01 |
-| **Question** | ¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas? |
-| **Condición experimental** | Los usuarios evalúan el historial de consumo mediante una interfaz basada en gráficos comparativos interactivos con desglose temporal. |
-| **Condición de control** | Los usuarios evalúan el mismo conjunto de datos e historial de consumo mediante una presentación convencional de tablas numéricas estáticas. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q01 |
+| **Question**|¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas? |
+| **Condición experimental**|Los usuarios evalúan el historial de consumo mediante una interfaz basada en gráficos comparativos interactivos con desglose temporal. |
+| **Condición de control**|Los usuarios evalúan el mismo conjunto de datos e historial de consumo mediante una presentación convencional de tablas numéricas estáticas. |
 
 ---
 
 **EC-02**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q02 |
-| **Question** | ¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones? |
-| **Condición experimental** | Los usuarios interactúan durante un ciclo completo de dos semanas con un prototipo funcional de seguimiento y alertas de consumo energético. |
-| **Condición de control** | Los usuarios responden a cuestionarios retrospectivos basados en sus experiencias pasadas de consumo sin haber interactuado con el prototipo preventivo. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q02 |
+| **Question**|¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones? |
+| **Condición experimental**|Los usuarios interactúan durante un ciclo completo de dos semanas con un prototipo funcional de seguimiento y alertas de consumo energético. |
+| **Condición de control**|Los usuarios responden a cuestionarios retrospectivos basados en sus experiencias pasadas de consumo sin haber interactuado con el prototipo preventivo. |
 
 ---
 
 **EC-03**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q03 |
-| **Question** | ¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES? |
-| **Condición experimental** | El segmento evaluado corresponde a administradores y responsables de PYMES con instalaciones comerciales e industriales de alta criticidad operativa. |
-| **Condición de control** | El segmento evaluado corresponde exclusivamente a propietarios de viviendas residenciales estándar con consumo doméstico básico. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q03 |
+| **Question**|¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES? |
+| **Condición experimental**|El segmento evaluado corresponde a administradores y responsables de PYMES con instalaciones comerciales e industriales de alta criticidad operativa. |
+| **Condición de control**|El segmento evaluado corresponde exclusivamente a propietarios de viviendas residenciales estándar con consumo doméstico básico. |
 
 ---
 
 **EC-04**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q04 |
-| **Question** | ¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico? |
-| **Condición experimental** | Instalaciones clasificadas con alta sensibilidad operativa y de cargas eléctricas continuas (talleres artesanales y comercios minoristas). |
-| **Condición de control** | Instalaciones clasificadas con baja criticidad y cargas eléctricas estables (viviendas unifamiliares residenciales estándar). |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q04 |
+| **Question**|¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico? |
+| **Condición experimental**|Instalaciones clasificadas con alta sensibilidad operativa y de cargas eléctricas continuas (talleres artesanales y comercios minoristas). |
+| **Condición de control**|Instalaciones clasificadas con baja criticidad y cargas eléctricas estables (viviendas unifamiliares residenciales estándar). |
 
 ---
 
 **EC-05**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q05 |
-| **Question** | ¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación? |
-| **Condición experimental** | Los usuarios reciben notificaciones de alerta enriquecidas con contexto detallado, porcentaje de desviación y una recomendación de acción correctiva clara. |
-| **Condición de control** | Los usuarios reciben notificaciones de alerta genéricas que solo indican la ocurrencia de una anomalía numérica sin contexto ni acciones sugeridas. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q05 |
+| **Question**|¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación? |
+| **Condición experimental**|Los usuarios reciben notificaciones de alerta enriquecidas con contexto detallado, porcentaje de desviación y una recomendación de acción correctiva clara. |
+| **Condición de control**|Los usuarios reciben notificaciones de alerta genéricas que solo indican la ocurrencia de una anomalía numérica sin contexto ni acciones sugeridas. |
 
 ---
 
 **EC-06**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q06 |
-| **Question** | ¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa? |
-| **Condición experimental** | Los usuarios interpretan los escenarios de variación acompañados de guías contextuales breves y referencias comparativas directas (mes anterior / año previo). |
-| **Condición de control** | Los usuarios interpretan los escenarios de variación únicamente mediante datos métricos aislados sin ayudas visuales ni referencias comparativas guiadas. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q06 |
+| **Question**|¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa? |
+| **Condición experimental**|Los usuarios interpretan los escenarios de variación acompañados de guías contextuales breves y referencias comparativas directas (mes anterior / año previo). |
+| **Condición de control**|Los usuarios interpretan los escenarios de variación únicamente mediante datos métricos aislados sin ayudas visuales ni referencias comparativas guiadas. |
 
 ---
 
 **EC-07**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q07 |
-| **Question** | ¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones? |
-| **Condición experimental** | El sistema exige a los usuarios un registro manual periódico y activo de las lecturas de medidores dentro de la plataforma durante el periodo de prueba. |
-| **Condición de control** | El sistema presenta la información de manera automatizada y pasiva sin requerir ninguna acción de registro manual por parte del usuario. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q07 |
+| **Question**|¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones? |
+| **Condición experimental**|El sistema exige a los usuarios un registro manual periódico y activo de las lecturas de medidores dentro de la plataforma durante el periodo de prueba. |
+| **Condición de control**|El sistema presenta la información de manera automatizada y pasiva sin requerir ninguna acción de registro manual por parte del usuario. |
 
 ---
 
 **EC-08**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q08 |
-| **Question** | ¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas? |
-| **Condición experimental** | Los técnicos electricistas disponen de acceso previo a un historial estructurado de consumo, picos y reportes de eventos anteriores de la instalación. |
-| **Condición de control** | Los técnicos electricistas realizan la evaluación inicial sin acceso a ningún antecedente histórico ni bitácora previa de la instalación. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q08 |
+| **Question**|¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas? |
+| **Condición experimental**|Los técnicos electricistas disponen de acceso previo a un historial estructurado de consumo, picos y reportes de eventos anteriores de la instalación. |
+| **Condición de control**|Los técnicos electricistas realizan la evaluación inicial sin acceso a ningún antecedente histórico ni bitácora previa de la instalación. |
 
 ---
 
 **EC-09**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q09 |
-| **Question** | ¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención? |
-| **Condición experimental** | Los técnicos evalúan prototipos que organizan la información mediante una cronología detallada de reparaciones previas y alertas de sobrecarga recientes. |
-| **Condición de control** | Los técnicos evalúan prototipos que presentan la información únicamente mediante gráficos globales de consumo histórico general sin desglose cronológico. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q09 |
+| **Question**|¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención? |
+| **Condición experimental**|Los técnicos evalúan prototipos que organizan la información mediante una cronología detallada de reparaciones previas y alertas de sobrecarga recientes. |
+| **Condición de control**|Los técnicos evalúan prototipos que presentan la información únicamente mediante gráficos globales de consumo histórico general sin desglose cronológico. |
 
 ---
 
 **EC-10**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q10 |
-| **Question** | ¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican? |
-| **Condición experimental** | Los administradores con múltiples locales utilizan una vista centralizada y consolidada de todas sus sedes en un único panel de control. |
-| **Condición de control** | Los administradores con múltiples locales deben navegar de forma independiente y aislada por perfiles separados para cada una de sus sedes. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q10 |
+| **Question**|¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican? |
+| **Condición experimental**|Los administradores con múltiples locales utilizan una vista centralizada y consolidada de todas sus sedes en un único panel de control. |
+| **Condición de control**|Los administradores con múltiples locales deben navegar de forma independiente y aislada por perfiles separados para cada una de sus sedes. |
 
 ---
 
 **EC-11**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q11 |
-| **Question** | ¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variación inusual en el comportamiento eléctrico de su instalación? |
-| **Condición experimental** | Los usuarios enfrentan una simulación de variación inusual con acceso inmediato a herramientas digitales de autodiagnóstico y contacto guiado. |
-| **Condición de control** | Los usuarios enfrentan la misma variación inusual en un entorno tradicional sin herramientas de soporte digital integradas. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q11 |
+| **Question**|¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variación inusual en el comportamiento eléctrico de su instalación? |
+| **Condición experimental**|Los usuarios enfrentan una simulación de variación inusual con acceso inmediato a herramientas digitales de autodiagnóstico y contacto guiado. |
+| **Condición de control**|Los usuarios enfrentan la misma variación inusual en un entorno tradicional sin herramientas de soporte digital integradas. |
 
 ---
 
 **EC-12**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q12 |
-| **Question** | ¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario? |
-| **Condición experimental** | La notificación de alerta incluye un acceso directo (CTA) integrado que permite iniciar el flujo de contratación de un técnico con un solo clic. |
-| **Condición de control** | La notificación de alerta se presenta de manera informativa sin ningún enlace ni acceso directo para contratar servicios profesionales. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q12 |
+| **Question**|¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario? |
+| **Condición experimental**|La notificación de alerta incluye un acceso directo (CTA) integrado que permite iniciar el flujo de contratación de un técnico con un solo clic. |
+| **Condición de control**|La notificación de alerta se presenta de manera informativa sin ningún enlace ni acceso directo para contratar servicios profesionales. |
 
 ---
 
 **EC-13**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q13 |
-| **Question** | ¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones? |
-| **Condición experimental** | Los usuarios interactúan con una interfaz que ofrece agregación temporal flexible basada en vistas semanales con opción de desglose mensual. |
-| **Condición de control** | Los usuarios interactúan con una interfaz rígida que presenta datos diarios detallados y continuos sin opciones de agrupación temporal resumida. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q13 |
+| **Question**|¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones? |
+| **Condición experimental**|Los usuarios interactúan con una interfaz que ofrece agregación temporal flexible basada en vistas semanales con opción de desglose mensual. |
+| **Condición de control**|Los usuarios interactúan con una interfaz rígida que presenta datos diarios detallados y continuos sin opciones de agrupación temporal resumida. |
 
 ---
 
 **EC-14**
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q14 |
-| **Question** | ¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada? |
-| **Condición experimental** | Los usuarios reciben alertas generadas por fluctuaciones menores o estacionales acompañadas de explicaciones sobre el clima o uso estacional. |
-| **Condición de control** | Los usuarios reciben las mismas alertas por fluctuaciones menores o estacionales presentadas de forma abrupta y sin ninguna contextualización explicativa. |
+| Campo|Detalle |
+| :---|:--- |
+| **ID**|Q14 |
+| **Question**|¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada? |
+| **Condición experimental**|Los usuarios reciben alertas generadas por fluctuaciones menores o estacionales acompañadas de explicaciones sobre el clima o uso estacional. |
+| **Condición de control**|Los usuarios reciben las mismas alertas por fluctuaciones menores o estacionales presentadas de forma abrupta y sin ninguna contextualización explicativa. |
 
 ### 8.2.4. Scale Calculations and Decisions
 
@@ -8519,12 +5373,12 @@ El nivel **Ideal** comienza en la meta de cada métrica. El umbral **Excelente**
 
 Los valores establecidos representan criterios de decisión propuestos para la experimentación.
 
-| Scale Calculation | Decision | Desfavorable | Aceptable | Ideal | Excelente |
-| :--- | :--- | :---: | :---: | :---: | :---: |
-| **EC-01.** Reducción del tiempo medio para identificar una variación con gráficos. | Incorporar gráficos comparativos si se alcanza la meta y se mantiene la precisión. | < 7,5 % | ≥ 7,5 % y < 15 % | ≥ 15 % y < 18,75 % | ≥ 18,75 % |
-| **EC-05.** Valoración media de utilidad de la alerta contextualizada. | Incorporar alertas con contexto si superan al control, alcanzan la meta y mantienen la comprensión. | < 3,5/5 | ≥ 3,5/5 y < 4/5 | ≥ 4/5 y < 5/5 | 5/5 |
-| **EC-08.** Reducción del tiempo medio de evaluación técnica inicial. | Incorporar el historial si se alcanza la meta y se mantiene la calidad de la evaluación. | < 12,5 % | ≥ 12,5 % y < 25 % | ≥ 25 % y < 31,25 % | ≥ 31,25 % |
-| **EC-12.** Tasa de inicio de la solicitud en la variante con acceso directo. | Incorporar el acceso si se alcanza la meta, se supera la tasa del control y se mantiene la finalización. | < 30 % | ≥ 30 % y < 40 % | ≥ 40 % y < 50 % | ≥ 50 % |
+| Scale Calculation|Decision|Desfavorable|Aceptable|Ideal|Excelente |
+| :---|:---|:---:|:---:|:---:|:---: |
+| **EC-01.** Reducción del tiempo medio para identificar una variación con gráficos.|Incorporar gráficos comparativos si se alcanza la meta y se mantiene la precisión.|< 7,5 %|≥ 7,5 % y < 15 %|≥ 15 % y < 18,75 %|≥ 18,75 % |
+| **EC-05.** Valoración media de utilidad de la alerta contextualizada.|Incorporar alertas con contexto si superan al control, alcanzan la meta y mantienen la comprensión.|< 3,5/5|≥ 3,5/5 y < 4/5|≥ 4/5 y < 5/5|5/5 |
+| **EC-08.** Reducción del tiempo medio de evaluación técnica inicial.|Incorporar el historial si se alcanza la meta y se mantiene la calidad de la evaluación.|< 12,5 %|≥ 12,5 % y < 25 %|≥ 25 % y < 31,25 %|≥ 31,25 % |
+| **EC-12.** Tasa de inicio de la solicitud en la variante con acceso directo.|Incorporar el acceso si se alcanza la meta, se supera la tasa del control y se mantiene la finalización.|< 30 %|≥ 30 % y < 40 %|≥ 40 % y < 50 %|≥ 50 % |
 
 ### 8.2.5. Methods Selection
 
@@ -8532,12 +5386,12 @@ Los valores establecidos representan criterios de decisión propuestos para la e
 
 Para las cuatro preguntas prioritarias se propone un experimento controlado por tareas. Cada participante se asignará al azar a una sola variante de cada experimento. Los grupos recibirán los mismos datos ficticios, instrucciones y tiempo disponible. El análisis comparará las variantes dentro de cada plataforma y registrará el segmento del participante. Un piloto permitirá comprobar la claridad de las tareas, estimar la variabilidad y definir el tamaño de muestra antes de la ejecución confirmatoria.
 
-| Experimento | Método y condición de control | Evidencia para decidir |
-| :--- | :--- | :--- |
-| EC-01 | Tarea cronometrada para localizar una variación. El grupo experimental usa gráficos y el grupo de control usa una tabla con las mismas lecturas. | Tiempo hasta registrar la respuesta y acierto con una clave común. |
-| EC-05 | Evaluación de una alerta simulada. Ambos grupos ven la misma variación. La variante experimental agrega contexto y una acción sugerida. | Valoración de utilidad de 1 a 5 y respuesta a una pregunta de comprensión. |
-| EC-08 | Evaluación inicial de un caso técnico simulado con y sin historial estructurado. | Tiempo hasta entregar la evaluación y calidad de las conclusiones según una rúbrica común. |
-| EC-12 | Tarea de solicitud simulada a partir de una alerta. Ambos grupos conservan el acceso habitual a la solicitud. La variante experimental agrega un acceso directo desde la alerta. | Proporción de participantes que inicia la solicitud y proporción que completa el flujo simulado. |
+| Experimento|Método y condición de control|Evidencia para decidir |
+| :---|:---|:--- |
+| EC-01|Tarea cronometrada para localizar una variación. El grupo experimental usa gráficos y el grupo de control usa una tabla con las mismas lecturas.|Tiempo hasta registrar la respuesta y acierto con una clave común. |
+| EC-05|Evaluación de una alerta simulada. Ambos grupos ven la misma variación. La variante experimental agrega contexto y una acción sugerida.|Valoración de utilidad de 1 a 5 y respuesta a una pregunta de comprensión. |
+| EC-08|Evaluación inicial de un caso técnico simulado con y sin historial estructurado.|Tiempo hasta entregar la evaluación y calidad de las conclusiones según una rúbrica común. |
+| EC-12|Tarea de solicitud simulada a partir de una alerta. Ambos grupos conservan el acceso habitual a la solicitud. La variante experimental agrega un acceso directo desde la alerta.|Proporción de participantes que inicia la solicitud y proporción que completa el flujo simulado. |
 
 Las variantes y los datos ficticios se prepararán en ramas de trabajo y se integrarán en `develop`. Antes de convocar participantes, el equipo comprobará la asignación, los escenarios HTTP y los eventos en un entorno aislado. Las etapas de Jenkins documentadas en 7.1 se podrán ejecutar sobre la revisión candidata con un job de prueba. El job de liberación del AV2 monitorea `main`. La ejecución conservará el commit, la versión de la aplicación y la versión de los datos de prueba para relacionar los eventos con la variante entregada.
 
@@ -8551,22 +5405,22 @@ Se consideraron tres alternativas: **Google Analytics 4, Statcounter y Matomo**.
 
 **Comparación de herramientas de analítica digital**
 
-| Herramienta | Capacidad de análisis | Facilidad de uso | Privacidad |
-| :--- | :--- | :--- | :--- |
-| **Google Analytics 4** | **Alta.** Permite registrar eventos personalizados, segmentar usuarios, analizar recorridos y construir embudos de interacción. Ofrece integración con aplicaciones web y móviles mediante Firebase. | **Alta.** Dispone de documentación, SDKs y paneles de análisis. La configuración de eventos personalizados requiere conocimientos técnicos. | **Media.** Los datos se procesan mediante la infraestructura de Google. Requiere configurar adecuadamente la recopilación, el consentimiento y la retención de información. |
-| **Statcounter** | **Básica a intermedia.** Permite analizar visitas, páginas consultadas y recorridos de navegación. Su enfoque principal es la analítica de sitios web, por lo que resulta menos adecuado para instrumentar los experimentos móviles propuestos. | **Alta.** Su configuración y sus reportes de navegación son relativamente sencillos. | **Media.** Utiliza un servicio externo para el procesamiento de los datos y requiere revisar sus condiciones de privacidad. |
-| **Matomo** | **Alta.** Permite registrar eventos, objetivos y dimensiones personalizadas. Dispone de SDKs para aplicaciones móviles y mecanismos de análisis del comportamiento. | **Media.** Su implementación requiere mayor configuración, especialmente cuando se utiliza una instalación autohospedada. | **Alta.** Permite alojar los datos en infraestructura propia y ofrece controles de privacidad y retención configurables. |
+| Herramienta|Capacidad de análisis|Facilidad de uso|Privacidad |
+| :---|:---|:---|:--- |
+| **Google Analytics 4**|**Alta.** Permite registrar eventos personalizados, segmentar usuarios, analizar recorridos y construir embudos de interacción. Ofrece integración con aplicaciones web y móviles mediante Firebase.|**Alta.** Dispone de documentación, SDKs y paneles de análisis. La configuración de eventos personalizados requiere conocimientos técnicos.|**Media.** Los datos se procesan mediante la infraestructura de Google. Requiere configurar adecuadamente la recopilación, el consentimiento y la retención de información. |
+| **Statcounter**|**Básica a intermedia.** Permite analizar visitas, páginas consultadas y recorridos de navegación. Su enfoque principal es la analítica de sitios web, por lo que resulta menos adecuado para instrumentar los experimentos móviles propuestos.|**Alta.** Su configuración y sus reportes de navegación son relativamente sencillos.|**Media.** Utiliza un servicio externo para el procesamiento de los datos y requiere revisar sus condiciones de privacidad. |
+| **Matomo**|**Alta.** Permite registrar eventos, objetivos y dimensiones personalizadas. Dispone de SDKs para aplicaciones móviles y mecanismos de análisis del comportamiento.|**Media.** Su implementación requiere mayor configuración, especialmente cuando se utiliza una instalación autohospedada.|**Alta.** Permite alojar los datos en infraestructura propia y ofrece controles de privacidad y retención configurables. |
 
 **Matriz de evaluación ponderada**
 
 Para establecer una comparación cuantitativa, se asignaron ponderaciones según la importancia de cada criterio para los experimentos de ElectroLink.
 
-| Criterio | Peso | Google Analytics 4 | Statcounter | Matomo |
-| :--- | :---: | :---: | :---: | :---: |
-| Capacidad de análisis | 40 % | 5 | 3 | 5 |
-| Facilidad de uso | 35 % | 4 | 5 | 3 |
-| Privacidad | 25 % | 3 | 3 | 5 |
-| **Puntuación ponderada** | **100 %** | **4.15 / 5** | **3.70 / 5** | **4.30 / 5** |
+| Criterio|Peso|Google Analytics 4|Statcounter|Matomo |
+| :---|:---:|:---:|:---:|:---: |
+| Capacidad de análisis|40 %|5|3|5 |
+| Facilidad de uso|35 %|4|5|3 |
+| Privacidad|25 %|3|3|5 |
+| **Puntuación ponderada**|**100 %**|**4.15 / 5**|**3.70 / 5**|**4.30 / 5** |
 
 De acuerdo con la matriz de evaluación, Matomo obtiene la mayor puntuación ponderada, principalmente por su capacidad de análisis y sus opciones de control sobre los datos recopilados.
 
@@ -8576,12 +5430,12 @@ Por consiguiente, se selecciona **Matomo como herramienta propuesta para el segu
 
 Las métricas primarias establecen la meta de cada experimento. Las métricas secundarias permiten comprobar efectos sobre la precisión, la comprensión o la finalización de las tareas.
 
-| Experimento | Objetivo analítico | KPI primario | Métricas secundarias |
-| :--- | :--- | :--- | :--- |
-| **EC-01. Gráficos comparativos** | Identificar variaciones de consumo más rápido con gráficos. | Reducción del tiempo medio de identificación ≥ 15 %. | Porcentaje de acierto y tareas sin respuesta. |
-| **EC-05. Alertas contextualizadas** | Medir la utilidad del contexto y de la acción sugerida. | Utilidad media ≥ 4/5 en la variante contextualizada y superior a la del control. | Porcentaje de comprensión correcta y evaluaciones sin respuesta. |
-| **EC-08. Historial técnico estructurado** | Agilizar la evaluación inicial con un historial de consumo y eventos. | Reducción del tiempo medio de evaluación inicial ≥ 25 %. | Puntuación de calidad de las conclusiones y evaluaciones incompletas. |
-| **EC-12. Solicitud de evaluación profesional** | Facilitar el inicio de una solicitud desde una alerta. | Tasa de inicio ≥ 40 % en la variante con acceso directo y superior a la del control. | Tasa de finalización entre solicitudes iniciadas y tasa de abandono. |
+| Experimento|Objetivo analítico|KPI primario|Métricas secundarias |
+| :---|:---|:---|:--- |
+| **EC-01. Gráficos comparativos**|Identificar variaciones de consumo más rápido con gráficos.|Reducción del tiempo medio de identificación ≥ 15 %.|Porcentaje de acierto y tareas sin respuesta. |
+| **EC-05. Alertas contextualizadas**|Medir la utilidad del contexto y de la acción sugerida.|Utilidad media ≥ 4/5 en la variante contextualizada y superior a la del control.|Porcentaje de comprensión correcta y evaluaciones sin respuesta. |
+| **EC-08. Historial técnico estructurado**|Agilizar la evaluación inicial con un historial de consumo y eventos.|Reducción del tiempo medio de evaluación inicial ≥ 25 %.|Puntuación de calidad de las conclusiones y evaluaciones incompletas. |
+| **EC-12. Solicitud de evaluación profesional**|Facilitar el inicio de una solicitud desde una alerta.|Tasa de inicio ≥ 40 % en la variante con acceso directo y superior a la del control.|Tasa de finalización entre solicitudes iniciadas y tasa de abandono. |
 
 La reducción de tiempo se calculará como `(media del control − media de la variante) / media del control × 100`. La tasa de inicio usará intentos expuestos como denominador y la tasa de finalización usará solicitudes iniciadas. El análisis reportará el número de intentos válidos, incompletos y excluidos por variante.
 
@@ -8603,16 +5457,16 @@ Angular y Flutter compartirán los nombres de eventos y la definición de cada m
 
 Los eventos incluirán `experiment_id`, `variant` (`control` o `experimental`), `platform` (`web`, `android` o `ios`), `build_version` y un `attempt_id` aleatorio para unir los eventos de una tarea. Se enviarán datos ficticios a una propiedad de pruebas separada, con consentimiento de los participantes. El esquema excluye nombres, correos, tokens, direcciones, lecturas reales y respuestas de texto libre.
 
-| Experimento | Evento | Disparador en web y móvil | Datos adicionales | Uso en la medición |
-| :--- | :--- | :--- | :--- | :--- |
-| Todos | `experiment_exposed` | La variante asignada se muestra por primera vez en el intento. | `case_id` del caso ficticio. | Número de intentos expuestos por variante. |
-| EC-01 | `variation_task_started` | El gráfico o la tabla está visible y comienza la tarea. | Ninguno. | Inicio de la medición de tiempo. |
-| EC-01 | `variation_answer_submitted` | El participante confirma su respuesta. | `elapsed_ms` y `answer_correct`. | Tiempo de identificación y porcentaje de acierto. |
-| EC-05 | `alert_feedback_submitted` | El participante envía la valoración y responde la pregunta de comprensión. | `usefulness_score` (1 a 5) y `understood_alert`. | Utilidad media y comprensión por variante. |
-| EC-08 | `assessment_started` | La pantalla del caso técnico está lista y comienza la evaluación. | Ninguno. | Inicio de la evaluación técnica. |
-| EC-08 | `assessment_submitted` | El participante entrega su evaluación inicial. | `elapsed_ms`. La puntuación de la rúbrica se registra por separado con el `attempt_id`. | Tiempo medio de evaluación y calidad de las conclusiones. |
-| EC-12 | `request_started` | Se abre el primer paso de la solicitud desde el acceso directo o la navegación habitual. | `entry_point` (`alert` o `standard_navigation`). | Tasa de inicio por variante y ruta de entrada. |
-| EC-12 | `request_completed` | La interfaz confirma la finalización del flujo simulado. | Ninguno. | Tasa de finalización y abandono entre solicitudes iniciadas. |
+| Experimento|Evento|Disparador en web y móvil|Datos adicionales|Uso en la medición |
+| :---|:---|:---|:---|:--- |
+| Todos|`experiment_exposed`|La variante asignada se muestra por primera vez en el intento.|`case_id` del caso ficticio.|Número de intentos expuestos por variante. |
+| EC-01|`variation_task_started`|El gráfico o la tabla está visible y comienza la tarea.|Ninguno.|Inicio de la medición de tiempo. |
+| EC-01|`variation_answer_submitted`|El participante confirma su respuesta.|`elapsed_ms` y `answer_correct`.|Tiempo de identificación y porcentaje de acierto. |
+| EC-05|`alert_feedback_submitted`|El participante envía la valoración y responde la pregunta de comprensión.|`usefulness_score` (1 a 5) y `understood_alert`.|Utilidad media y comprensión por variante. |
+| EC-08|`assessment_started`|La pantalla del caso técnico está lista y comienza la evaluación.|Ninguno.|Inicio de la evaluación técnica. |
+| EC-08|`assessment_submitted`|El participante entrega su evaluación inicial.|`elapsed_ms`. La puntuación de la rúbrica se registra por separado con el `attempt_id`.|Tiempo medio de evaluación y calidad de las conclusiones. |
+| EC-12|`request_started`|Se abre el primer paso de la solicitud desde el acceso directo o la navegación habitual.|`entry_point` (`alert` o `standard_navigation`).|Tasa de inicio por variante y ruta de entrada. |
+| EC-12|`request_completed`|La interfaz confirma la finalización del flujo simulado.|Ninguno.|Tasa de finalización y abandono entre solicitudes iniciadas. |
 
 El piloto comprobará en ambas variantes que Matomo reciba cada evento con su versión, plataforma e identificador de intento. El análisis contará una exposición y una finalización por intento. Los eventos duplicados por recargas o reintentos se consolidarán por `attempt_id` y nombre de evento. También se verificará que un intento incompleto carezca del evento de finalización y que los registros puedan exportarse agrupados por variante y plataforma.
 
@@ -8628,96 +5482,96 @@ Las historias describen el comportamiento esperado en Angular y Flutter. Cada un
 
 **Criterios comunes de implementación**
 
-| Aspecto | Comportamiento esperado |
+| Aspecto|Comportamiento esperado |
 |---|---|
-| Asignación de variantes | Cada participante recibe una sola variante por experimento. El identificador de participante de la sesión piloto conserva esa asignación al recargar, reintentar o iniciar otra tarea del mismo experimento. |
-| Intentos y medición | Cada tarea tiene un `attempt_id`. Una recarga conserva el caso, la variante y el inicio del cronómetro del intento. La exposición y la finalización se contabilizan una vez por intento. |
-| Comparabilidad | Las condiciones comparten instrucciones, unidades, casos ficticios y criterios de corrección. Los resultados se comparan por variante y plataforma. |
-| Seguimiento | Los eventos utilizan el contrato de 8.2.7, con `experiment_id`, `variant`, `platform`, `build_version` y `attempt_id`. La propiedad de prueba de Matomo recibe los datos ficticios y los identificadores aleatorios de la tarea. |
-| Revisión de aceptación | El equipo verifica las funciones y la recepción de eventos con casos de prueba. Los KPIs de cada hipótesis se evaluarán con los datos obtenidos durante las sesiones experimentales. |
+| Asignación de variantes|Cada participante recibe una sola variante por experimento. El identificador de participante de la sesión piloto conserva esa asignación al recargar, reintentar o iniciar otra tarea del mismo experimento. |
+| Intentos y medición|Cada tarea tiene un `attempt_id`. Una recarga conserva el caso, la variante y el inicio del cronómetro del intento. La exposición y la finalización se contabilizan una vez por intento. |
+| Comparabilidad|Las condiciones comparten instrucciones, unidades, casos ficticios y criterios de corrección. Los resultados se comparan por variante y plataforma. |
+| Seguimiento|Los eventos utilizan el contrato de 8.2.7, con `experiment_id`, `variant`, `platform`, `build_version` y `attempt_id`. La propiedad de prueba de Matomo recibe los datos ficticios y los identificadores aleatorios de la tarea. |
+| Revisión de aceptación|El equipo verifica las funciones y la recepción de eventos con casos de prueba. Los KPIs de cada hipótesis se evaluarán con los datos obtenidos durante las sesiones experimentales. |
 
 **EXP-US-001. Visualización comparativa del consumo eléctrico**
 
-| Campo | Detalle |
+| Campo|Detalle |
 |---|---|
-| ID | `EXP-US-001` |
-| Usuario | Propietario de vivienda o responsable de PYME. |
-| Prioridad | Alta. Orden experimental 1. |
-| Historia | Como propietario de un inmueble, quiero visualizar gráficos comparativos de mi consumo eléctrico entre diferentes periodos, para identificar variaciones relevantes de manera rápida. |
-| Experimento y pregunta | EC-01 · Q01. |
-| Estimación | 5 Story Points. |
-| Meta experimental | Reducir al menos 15 % el tiempo medio de identificación respecto a la tabla y mantener la precisión. |
+| ID|`EXP-US-001` |
+| Usuario|Propietario de vivienda o responsable de PYME. |
+| Prioridad|Alta. Orden experimental 1. |
+| Historia|Como propietario de un inmueble, quiero visualizar gráficos comparativos de mi consumo eléctrico entre diferentes periodos, para identificar variaciones relevantes de manera rápida. |
+| Experimento y pregunta|EC-01 · Q01. |
+| Estimación|5 Story Points. |
+| Meta experimental|Reducir al menos 15 % el tiempo medio de identificación respecto a la tabla y mantener la precisión. |
 
-| Escenario | Criterios de aceptación |
+| Escenario|Criterios de aceptación |
 |---|---|
-| 1. Presentación equivalente por variante | **Dado que** el participante tiene asignado un caso ficticio y una variante.<br>**Cuando** abre el historial de consumo y selecciona los periodos de la tarea.<br>**Entonces** la variante de control presenta una tabla y la experimental un gráfico, con los mismos periodos, lecturas y unidades en kWh. |
-| 2. Registro de tiempo y acierto | **Dado que** los datos de la variante asignada están visibles.<br>**Cuando** el participante identifica la variación y confirma una respuesta.<br>**Entonces** se registra variation_answer_submitted con elapsed_ms y answer_correct, usando la misma clave de respuestas en ambas variantes. |
-| 3. Recarga y ausencia de datos | **Dado que** existe un intento iniciado o el periodo seleccionado carece de lecturas.<br>**Cuando** el participante recarga la vista o consulta ese periodo.<br>**Entonces** se conserva la asignación del intento, se evita contar otra exposición y se muestra un estado sin datos cuando corresponde. |
+| 1. Presentación equivalente por variante|**Dado que** el participante tiene asignado un caso ficticio y una variante.<br>**Cuando** abre el historial de consumo y selecciona los periodos de la tarea.<br>**Entonces** la variante de control presenta una tabla y la experimental un gráfico, con los mismos periodos, lecturas y unidades en kWh. |
+| 2. Registro de tiempo y acierto|**Dado que** los datos de la variante asignada están visibles.<br>**Cuando** el participante identifica la variación y confirma una respuesta.<br>**Entonces** se registra variation_answer_submitted con elapsed_ms y answer_correct, usando la misma clave de respuestas en ambas variantes. |
+| 3. Recarga y ausencia de datos|**Dado que** existe un intento iniciado o el periodo seleccionado carece de lecturas.<br>**Cuando** el participante recarga la vista o consulta ese periodo.<br>**Entonces** se conserva la asignación del intento, se evita contar otra exposición y se muestra un estado sin datos cuando corresponde. |
 
 **EXP-US-002. Consulta de alertas contextualizadas**
 
-| Campo | Detalle |
+| Campo|Detalle |
 |---|---|
-| ID | `EXP-US-002` |
-| Usuario | Propietario de vivienda o responsable de PYME. |
-| Prioridad | Alta. Orden experimental 2. |
-| Historia | Como propietario de un inmueble, quiero consultar alertas con información contextual y acciones sugeridas, para comprender las variaciones relevantes de mi consumo y determinar si requieren atención. |
-| Experimento y pregunta | EC-05 · Q05. |
-| Estimación | 5 Story Points. |
-| Meta experimental | Alcanzar utilidad media de al menos 4/5 y superior al control, manteniendo la comprensión. |
+| ID|`EXP-US-002` |
+| Usuario|Propietario de vivienda o responsable de PYME. |
+| Prioridad|Alta. Orden experimental 2. |
+| Historia|Como propietario de un inmueble, quiero consultar alertas con información contextual y acciones sugeridas, para comprender las variaciones relevantes de mi consumo y determinar si requieren atención. |
+| Experimento y pregunta|EC-05 · Q05. |
+| Estimación|5 Story Points. |
+| Meta experimental|Alcanzar utilidad media de al menos 4/5 y superior al control, manteniendo la comprensión. |
 
-| Escenario | Criterios de aceptación |
+| Escenario|Criterios de aceptación |
 |---|---|
-| 1. Alerta según la condición asignada | **Dado que** ambas variantes representan la misma variación ficticia de consumo.<br>**Cuando** el participante consulta la alerta.<br>**Entonces** el control muestra el aviso genérico y la variante experimental agrega el periodo de referencia, el porcentaje de variación y una acción sugerida. |
-| 2. Valoración y comprensión | **Dado que** el participante ya visualizó el aviso.<br>**Cuando** envía una valoración entera de 1 a 5 y responde la pregunta de comprensión.<br>**Entonces** se registra alert_feedback_submitted con usefulness_score y understood_alert junto con el intento y la variante. |
-| 3. Envío incompleto o repetido | **Dado que** falta una respuesta o ya existe una evaluación enviada para ese intento.<br>**Cuando** el participante intenta confirmar.<br>**Entonces** el formulario indica los campos pendientes o conserva la evaluación confirmada, evitando una segunda finalización analítica. |
+| 1. Alerta según la condición asignada|**Dado que** ambas variantes representan la misma variación ficticia de consumo.<br>**Cuando** el participante consulta la alerta.<br>**Entonces** el control muestra el aviso genérico y la variante experimental agrega el periodo de referencia, el porcentaje de variación y una acción sugerida. |
+| 2. Valoración y comprensión|**Dado que** el participante ya visualizó el aviso.<br>**Cuando** envía una valoración entera de 1 a 5 y responde la pregunta de comprensión.<br>**Entonces** se registra alert_feedback_submitted con usefulness_score y understood_alert junto con el intento y la variante. |
+| 3. Envío incompleto o repetido|**Dado que** falta una respuesta o ya existe una evaluación enviada para ese intento.<br>**Cuando** el participante intenta confirmar.<br>**Entonces** el formulario indica los campos pendientes o conserva la evaluación confirmada, evitando una segunda finalización analítica. |
 
 **EXP-US-003. Consulta del historial estructurado para evaluación técnica**
 
-| Campo | Detalle |
+| Campo|Detalle |
 |---|---|
-| ID | `EXP-US-003` |
-| Usuario | Técnico electricista. |
-| Prioridad | Media. Orden experimental 3. |
-| Historia | Como técnico electricista, quiero consultar un historial estructurado de consumo y eventos anteriores de un inmueble, para facilitar mi evaluación técnica inicial. |
-| Experimento y pregunta | EC-08 · Q08. |
-| Estimación | 8 Story Points. |
-| Meta experimental | Reducir al menos 25 % el tiempo medio de evaluación inicial y mantener la calidad según una rúbrica común. |
+| ID|`EXP-US-003` |
+| Usuario|Técnico electricista. |
+| Prioridad|Media. Orden experimental 3. |
+| Historia|Como técnico electricista, quiero consultar un historial estructurado de consumo y eventos anteriores de un inmueble, para facilitar mi evaluación técnica inicial. |
+| Experimento y pregunta|EC-08 · Q08. |
+| Estimación|8 Story Points. |
+| Meta experimental|Reducir al menos 25 % el tiempo medio de evaluación inicial y mantener la calidad según una rúbrica común. |
 
-| Escenario | Criterios de aceptación |
+| Escenario|Criterios de aceptación |
 |---|---|
-| 1. Caso técnico y antecedentes por variante | **Dado que** un técnico tiene asignado un caso ficticio y una variante.<br>**Cuando** inicia la evaluación.<br>**Entonces** el control muestra la descripción actual y la variante experimental añade los antecedentes ordenados por fecha y las lecturas del mismo caso. |
-| 2. Cronometraje y entrega | **Dado que** el caso está visible y la evaluación comenzó.<br>**Cuando** el técnico entrega sus conclusiones.<br>**Entonces** se registra assessment_submitted con elapsed_ms y se vincula la evaluación al attempt_id para aplicar la misma rúbrica en ambos grupos. |
-| 3. Aislamiento de casos | **Dado que** el técnico participa en una evaluación identificada.<br>**Cuando** consulta los antecedentes disponibles.<br>**Entonces** solo se muestran los datos del caso asignado y los registros de medición permiten comparar variante, plataforma y versión. |
+| 1. Caso técnico y antecedentes por variante|**Dado que** un técnico tiene asignado un caso ficticio y una variante.<br>**Cuando** inicia la evaluación.<br>**Entonces** el control muestra la descripción actual y la variante experimental añade los antecedentes ordenados por fecha y las lecturas del mismo caso. |
+| 2. Cronometraje y entrega|**Dado que** el caso está visible y la evaluación comenzó.<br>**Cuando** el técnico entrega sus conclusiones.<br>**Entonces** se registra assessment_submitted con elapsed_ms y se vincula la evaluación al attempt_id para aplicar la misma rúbrica en ambos grupos. |
+| 3. Aislamiento de casos|**Dado que** el técnico participa en una evaluación identificada.<br>**Cuando** consulta los antecedentes disponibles.<br>**Entonces** solo se muestran los datos del caso asignado y los registros de medición permiten comparar variante, plataforma y versión. |
 
 **EXP-US-004. Solicitud de evaluación profesional desde una alerta**
 
-| Campo | Detalle |
+| Campo|Detalle |
 |---|---|
-| ID | `EXP-US-004` |
-| Usuario | Propietario de vivienda o responsable de PYME. |
-| Prioridad | Media. Orden experimental 4. |
-| Historia | Como propietario de un inmueble, quiero iniciar una solicitud de evaluación profesional directamente desde una alerta, para acceder rápidamente a la asistencia especializada. |
-| Experimento y pregunta | EC-12 · Q12. |
-| Estimación | 3 Story Points. |
-| Meta experimental | Lograr una tasa de inicio de al menos 40 % y superior al control, manteniendo la finalización del flujo. |
+| ID|`EXP-US-004` |
+| Usuario|Propietario de vivienda o responsable de PYME. |
+| Prioridad|Media. Orden experimental 4. |
+| Historia|Como propietario de un inmueble, quiero iniciar una solicitud de evaluación profesional directamente desde una alerta, para acceder rápidamente a la asistencia especializada. |
+| Experimento y pregunta|EC-12 · Q12. |
+| Estimación|3 Story Points. |
+| Meta experimental|Lograr una tasa de inicio de al menos 40 % y superior al control, manteniendo la finalización del flujo. |
 
-| Escenario | Criterios de aceptación |
+| Escenario|Criterios de aceptación |
 |---|---|
-| 1. Acceso directo y navegación habitual | **Dado que** el participante visualiza una alerta ficticia en la variante asignada.<br>**Cuando** decide solicitar una evaluación.<br>**Entonces** ambas variantes permiten la navegación habitual y la experimental ofrece además un botón que abre el mismo formulario desde la alerta. |
-| 2. Inicio y finalización del flujo simulado | **Dado que** el participante abre el formulario.<br>**Cuando** inicia y luego confirma una solicitud válida de demostración.<br>**Entonces** se registran request_started con entry_point alert o standard_navigation y request_completed al confirmar el flujo, conservando el attempt_id. |
-| 3. Cancelación, validación y reintento | **Dado que** hay campos inválidos, una cancelación o un reintento de confirmación.<br>**Cuando** el participante intenta finalizar la solicitud.<br>**Entonces** se indican los errores o la cancelación y se impide duplicar solicitudes y eventos de finalización del mismo intento. |
+| 1. Acceso directo y navegación habitual|**Dado que** el participante visualiza una alerta ficticia en la variante asignada.<br>**Cuando** decide solicitar una evaluación.<br>**Entonces** ambas variantes permiten la navegación habitual y la experimental ofrece además un botón que abre el mismo formulario desde la alerta. |
+| 2. Inicio y finalización del flujo simulado|**Dado que** el participante abre el formulario.<br>**Cuando** inicia y luego confirma una solicitud válida de demostración.<br>**Entonces** se registran request_started con entry_point alert o standard_navigation y request_completed al confirmar el flujo, conservando el attempt_id. |
+| 3. Cancelación, validación y reintento|**Dado que** hay campos inválidos, una cancelación o un reintento de confirmación.<br>**Cuando** el participante intenta finalizar la solicitud.<br>**Entonces** se indican los errores o la cancelación y se impide duplicar solicitudes y eventos de finalización del mismo intento. |
 
 ### 8.3.2. To-Be Product Backlog
 
 El Product Backlog experimental prioriza las cuatro historias según la incertidumbre que permiten estudiar, el valor para cada actor y sus dependencias. Las estimaciones conservan la escala Fibonacci utilizada en el proyecto y suman **21 Story Points**.
 
-| Orden | Historia de usuario | Experimento / pregunta | SP | Dependencia | Sprint previsto | Estado |
+| Orden|Historia de usuario|Experimento / pregunta|SP|Dependencia|Sprint previsto|Estado |
 |:---:|---|---|:---:|---|---|---|
-| 1 | [EXP-US-001](https://trello.com/c/QUpSzbyz) · Visualización comparativa del consumo eléctrico. | EC-01 · Q01 | 5 | Casos ficticios y asignación experimental. | Experimental 1 | To Do |
-| 2 | [EXP-US-002](https://trello.com/c/wjvEXJDZ) · Consulta de alertas contextualizadas. | EC-05 · Q05 | 5 | Escenario de consumo de EXP-US-001. | Experimental 1 | To Do |
-| 3 | [EXP-US-003](https://trello.com/c/Jw4Q1mXl) · Consulta del historial estructurado para evaluación técnica. | EC-08 · Q08 | 8 | Contrato de antecedentes del caso y rúbrica común. | Experimental 2 | To Do |
-| 4 | [EXP-US-004](https://trello.com/c/iGZaTA9Z) · Solicitud de evaluación profesional desde una alerta. | EC-12 · Q12 | 3 | Alerta de EXP-US-002 y formulario de solicitud del producto. | Experimental 2 | To Do |
+| 1|[EXP-US-001](https://trello.com/c/QUpSzbyz) · Visualización comparativa del consumo eléctrico.|EC-01 · Q01|5|Casos ficticios y asignación experimental.|Experimental 1|To Do |
+| 2|[EXP-US-002](https://trello.com/c/wjvEXJDZ) · Consulta de alertas contextualizadas.|EC-05 · Q05|5|Escenario de consumo de EXP-US-001.|Experimental 1|To Do |
+| 3|[EXP-US-003](https://trello.com/c/Jw4Q1mXl) · Consulta del historial estructurado para evaluación técnica.|EC-08 · Q08|8|Contrato de antecedentes del caso y rúbrica común.|Experimental 2|To Do |
+| 4|[EXP-US-004](https://trello.com/c/iGZaTA9Z) · Solicitud de evaluación profesional desde una alerta.|EC-12 · Q12|3|Alerta de EXP-US-002 y formulario de solicitud del producto.|Experimental 2|To Do |
 
 **Criterios de priorización**
 
@@ -8729,25 +5583,25 @@ El trabajo se gestiona en el mismo tablero público de ElectroLink. Las historia
 
 **Objetivo.** Facilitar que propietarios, responsables de PYMES y técnicos detecten y atiendan variaciones del consumo eléctrico con información suficiente. El mapa aplica al alcance experimental la estructura de [Impact Mapping](#34-impact-mapping).
 
-| Actor | Cambio esperado | Entregable y evidencia | Prioridad |
-| :--- | :--- | :--- | :---: |
-| Propietario o responsable de PYME | Identifica una variación más rápido y conserva la precisión. | Gráficos comparativos. EXP-US-001, EC-01. | 1 |
-| Propietario o responsable de PYME | Entiende el aviso y valora la acción sugerida. | Alertas con contexto. EXP-US-002, EC-05. | 2 |
-| Técnico electricista | Completa su evaluación inicial en menos tiempo y mantiene la calidad de sus conclusiones. | Historial estructurado. EXP-US-003, EC-08. | 3 |
-| Propietario o responsable de PYME | Inicia una solicitud cuando el aviso requiere ayuda profesional. | Acceso directo desde la alerta. EXP-US-004, EC-12. | 4 |
+| Actor|Cambio esperado|Entregable y evidencia|Prioridad |
+| :---|:---|:---|:---: |
+| Propietario o responsable de PYME|Identifica una variación más rápido y conserva la precisión.|Gráficos comparativos. EXP-US-001, EC-01.|1 |
+| Propietario o responsable de PYME|Entiende el aviso y valora la acción sugerida.|Alertas con contexto. EXP-US-002, EC-05.|2 |
+| Técnico electricista|Completa su evaluación inicial en menos tiempo y mantiene la calidad de sus conclusiones.|Historial estructurado. EXP-US-003, EC-08.|3 |
+| Propietario o responsable de PYME|Inicia una solicitud cuando el aviso requiere ayuda profesional.|Acceso directo desde la alerta. EXP-US-004, EC-12.|4 |
 
 ### 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
 
 El ciclo To-Be relaciona cada cambio con la pregunta que lo motiva y con la evidencia necesaria para decidir si se incorpora al producto. La planificación reutiliza las prácticas descritas en los capítulos VI y VII y agrega la comprobación de variantes y eventos antes de iniciar las sesiones con participantes.
 
-| Etapa | Aplicación al incremento experimental | Registro esperado |
+| Etapa|Aplicación al incremento experimental|Registro esperado |
 |---|---|---|
-| Selección y diseño | Elegir la historia, la Experiment Card, las condiciones y la métrica primaria. Preparar casos ficticios equivalentes y la clave de respuestas o rúbrica. | Historia, tarjeta de experimento y tareas del sprint vinculadas. |
-| Construcción | Desarrollar las variantes en ramas de trabajo y revisarlas antes de integrarlas en `develop`. Identificar las versiones de aplicación y de los casos utilizados. | Commit, revisión del cambio y versión del conjunto de prueba. |
-| Verificación funcional | Ejecutar las pruebas de aceptación de ambas variantes, las pruebas unitarias afectadas y Karate cuando intervenga la API. Revisar los permisos del caso y los reintentos. | Resultados de prueba vinculados con la historia y el commit. |
-| Integración y entrega | El pipeline actual del backend en Jenkins compila, ejecuta Checkstyle y pruebas unitarias, controla la cobertura con JaCoCo, espera el Quality Gate de SonarQube, empaqueta y construye la imagen Docker. | Build, reportes, artefacto y revisión candidata identificados. |
-| Preparación del piloto | Comprobar que web y móvil envían a Matomo el mismo contrato de eventos y que la exportación permite distinguir caso, intento, variante, plataforma y versión. | Capturas de variantes y exportación técnica con datos ficticios. |
-| Ejecución y aprendizaje | Realizar las tareas con participantes según las condiciones de 8.2, calcular las métricas y revisar los resultados para ajustar el backlog. | Registros de sesión, métricas y decisiones de la evaluación experimental. |
+| Selección y diseño|Elegir la historia, la Experiment Card, las condiciones y la métrica primaria. Preparar casos ficticios equivalentes y la clave de respuestas o rúbrica.|Historia, tarjeta de experimento y tareas del sprint vinculadas. |
+| Construcción|Desarrollar las variantes en ramas de trabajo y revisarlas antes de integrarlas en `develop`. Identificar las versiones de aplicación y de los casos utilizados.|Commit, revisión del cambio y versión del conjunto de prueba. |
+| Verificación funcional|Ejecutar las pruebas de aceptación de ambas variantes, las pruebas unitarias afectadas y Karate cuando intervenga la API. Revisar los permisos del caso y los reintentos.|Resultados de prueba vinculados con la historia y el commit. |
+| Integración y entrega|El pipeline actual del backend en Jenkins compila, ejecuta Checkstyle y pruebas unitarias, controla la cobertura con JaCoCo, espera el Quality Gate de SonarQube, empaqueta y construye la imagen Docker.|Build, reportes, artefacto y revisión candidata identificados. |
+| Preparación del piloto|Comprobar que web y móvil envían a Matomo el mismo contrato de eventos y que la exportación permite distinguir caso, intento, variante, plataforma y versión.|Capturas de variantes y exportación técnica con datos ficticios. |
+| Ejecución y aprendizaje|Realizar las tareas con participantes según las condiciones de 8.2, calcular las métricas y revisar los resultados para ajustar el backlog.|Registros de sesión, métricas y decisiones de la evaluación experimental. |
 
 El job documentado de Jenkins observa `main`. Las pruebas de integración con Karate se ejecutan sobre el backend en funcionamiento antes de integrar `develop` en `main`. Render despliega automáticamente los cambios de `main` en paralelo a Jenkins. La etapa *Approve Delivery* identifica una imagen candidata en Jenkins y el equipo comprueba por separado la publicación en Render. Las aplicaciones Angular y Flutter requieren sus propias pruebas y la verificación de sus eventos durante el piloto. [Integración continua](#71-continuous-integration) · [Entrega continua](#72-continuous-delivery) · [Despliegue continuo](#73-continuous-deployment)
 
@@ -8759,31 +5613,31 @@ Los sprints experimentales continúan la planificación del producto y agrupan l
 
 **Sprint experimental 1. Gráficos y alertas**
 
-| Campo | Detalle |
+| Campo|Detalle |
 |---|---|
-| Sprint Goal | Preparar en web y móvil las variantes de gráficos comparativos y alertas con contexto, junto con los eventos necesarios para ejecutar un piloto de EC-01 y EC-05. |
-| Equipo | Leonardo Prieto, Juan Wang, Ivo Machado y Jorge Retuerto. |
-| Historias seleccionadas | EXP-US-001 y EXP-US-002. |
-| Estimación de historias | 10 SP. |
-| Esfuerzo planificado | 52 horas. |
-| Estado | Planificado. Tareas To Do. |
-| Preparación necesaria | Casos ficticios, clave de respuestas, texto de ambas alertas, criterios de comprensión y acceso a la propiedad de pruebas de Matomo. |
-| Incremento esperado | Tabla y gráfico comparables, alertas genérica y contextualizada y registros exportables de tiempo, acierto, utilidad y comprensión. |
+| Sprint Goal|Preparar en web y móvil las variantes de gráficos comparativos y alertas con contexto, junto con los eventos necesarios para ejecutar un piloto de EC-01 y EC-05. |
+| Equipo|Leonardo Prieto, Juan Wang, Ivo Machado y Jorge Retuerto. |
+| Historias seleccionadas|EXP-US-001 y EXP-US-002. |
+| Estimación de historias|10 SP. |
+| Esfuerzo planificado|52 horas. |
+| Estado|Planificado. Tareas To Do. |
+| Preparación necesaria|Casos ficticios, clave de respuestas, texto de ambas alertas, criterios de comprensión y acceso a la propiedad de pruebas de Matomo. |
+| Incremento esperado|Tabla y gráfico comparables, alertas genérica y contextualizada y registros exportables de tiempo, acierto, utilidad y comprensión. |
 
 **Sprint Backlog experimental 1**
 
-| Work item | Historia | Engineering Task | Área | Horas estimadas | Entregable verificable | Estado |
+| Work item|Historia|Engineering Task|Área|Horas estimadas|Entregable verificable|Estado |
 |---|---|---|---|---:|---|---|
-| EXP-T01 | EXP-US-001 | Preparar lecturas ficticias, clave de respuestas, casos sin datos y asignación estable por intento. | Experimentación | 6 | Conjunto de casos y clave versionados, con la misma información para ambas variantes. | To Do |
-| EXP-T02 | EXP-US-001 | Implementar en Angular la tabla y los gráficos comparativos con selección de periodos. | Web | 6 | Dos variantes web con lecturas y unidades equivalentes. | To Do |
-| EXP-T03 | EXP-US-001 | Implementar en Flutter la tabla y los gráficos con los mismos casos ficticios. | Móvil | 8 | Dos variantes móviles con estados de carga y ausencia de lecturas. | To Do |
-| EXP-T04 | EXP-US-001 | Integrar exposición, cronómetro y respuesta de EC-01 en Matomo para web y móvil. | Analítica | 6 | Eventos de inicio y respuesta con tiempo, acierto, variante, plataforma y versión. | To Do |
-| EXP-T05 | EXP-US-001 | Probar ambas variantes y comprobar el cálculo de tiempo y precisión desde la exportación. | QA | 4 | Casos de aceptación, recargas y exportación de prueba trazables al commit. | To Do |
-| EXP-T06 | EXP-US-002 | Implementar en Angular las alertas genérica y contextualizada y el formulario de evaluación. | Web | 6 | Avisos con el mismo escenario y validación de las dos respuestas. | To Do |
-| EXP-T07 | EXP-US-002 | Implementar en Flutter las dos variantes de alerta y el formulario de evaluación. | Móvil | 6 | Escenario móvil equivalente al web y mensajes de validación. | To Do |
-| EXP-T08 | EXP-US-002 | Registrar exposición, utilidad y comprensión de EC-05 en Matomo en ambas plataformas. | Analítica | 6 | Evaluaciones exportables por intento con valores de utilidad de 1 a 5. | To Do |
-| EXP-T09 | EXP-US-002 | Validar eventos, formularios incompletos y reintentos y reunir capturas de las dos variantes. | QA | 4 | Reporte de aceptación y registro de medición sin finalizaciones duplicadas. | To Do |
-| **Total** | | | | **52** | | |
+| EXP-T01|EXP-US-001|Preparar lecturas ficticias, clave de respuestas, casos sin datos y asignación estable por intento.|Experimentación|6|Conjunto de casos y clave versionados, con la misma información para ambas variantes.|To Do |
+| EXP-T02|EXP-US-001|Implementar en Angular la tabla y los gráficos comparativos con selección de periodos.|Web|6|Dos variantes web con lecturas y unidades equivalentes.|To Do |
+| EXP-T03|EXP-US-001|Implementar en Flutter la tabla y los gráficos con los mismos casos ficticios.|Móvil|8|Dos variantes móviles con estados de carga y ausencia de lecturas.|To Do |
+| EXP-T04|EXP-US-001|Integrar exposición, cronómetro y respuesta de EC-01 en Matomo para web y móvil.|Analítica|6|Eventos de inicio y respuesta con tiempo, acierto, variante, plataforma y versión.|To Do |
+| EXP-T05|EXP-US-001|Probar ambas variantes y comprobar el cálculo de tiempo y precisión desde la exportación.|QA|4|Casos de aceptación, recargas y exportación de prueba trazables al commit.|To Do |
+| EXP-T06|EXP-US-002|Implementar en Angular las alertas genérica y contextualizada y el formulario de evaluación.|Web|6|Avisos con el mismo escenario y validación de las dos respuestas.|To Do |
+| EXP-T07|EXP-US-002|Implementar en Flutter las dos variantes de alerta y el formulario de evaluación.|Móvil|6|Escenario móvil equivalente al web y mensajes de validación.|To Do |
+| EXP-T08|EXP-US-002|Registrar exposición, utilidad y comprensión de EC-05 en Matomo en ambas plataformas.|Analítica|6|Evaluaciones exportables por intento con valores de utilidad de 1 a 5.|To Do |
+| EXP-T09|EXP-US-002|Validar eventos, formularios incompletos y reintentos y reunir capturas de las dos variantes.|QA|4|Reporte de aceptación y registro de medición sin finalizaciones duplicadas.|To Do |
+| **Total**|||| **52**|| |
 
 **Secuencia de trabajo**
 
@@ -8791,30 +5645,30 @@ EXP-T01 prepara la información común. A partir de ella, web y móvil desarroll
 
 **Sprint experimental 2. Historial técnico y solicitud**
 
-| Campo | Detalle |
+| Campo|Detalle |
 |---|---|
-| Sprint Goal | Preparar la evaluación técnica con y sin historial y el flujo de solicitud desde una alerta, conservando el seguimiento por variante para EC-08 y EC-12. |
-| Equipo | Leonardo Prieto, Juan Wang, Ivo Machado y Jorge Retuerto. |
-| Historias seleccionadas | EXP-US-003 y EXP-US-004. |
-| Estimación de historias | 11 SP. |
-| Esfuerzo planificado | 48 horas. |
-| Estado | Propuesto para el siguiente incremento. Historias en Product Backlog. |
-| Preparación necesaria | Alerta del primer incremento, formulario de solicitudes disponible, caso técnico con antecedentes y rúbrica de evaluación. |
-| Incremento esperado | Evaluación técnica cronometrada y solicitud simulada accesible desde la alerta o desde la navegación habitual, con eventos de inicio y finalización. |
+| Sprint Goal|Preparar la evaluación técnica con y sin historial y el flujo de solicitud desde una alerta, conservando el seguimiento por variante para EC-08 y EC-12. |
+| Equipo|Leonardo Prieto, Juan Wang, Ivo Machado y Jorge Retuerto. |
+| Historias seleccionadas|EXP-US-003 y EXP-US-004. |
+| Estimación de historias|11 SP. |
+| Esfuerzo planificado|48 horas. |
+| Estado|Propuesto para el siguiente incremento. Historias en Product Backlog. |
+| Preparación necesaria|Alerta del primer incremento, formulario de solicitudes disponible, caso técnico con antecedentes y rúbrica de evaluación. |
+| Incremento esperado|Evaluación técnica cronometrada y solicitud simulada accesible desde la alerta o desde la navegación habitual, con eventos de inicio y finalización. |
 
 **Sprint Backlog experimental 2**
 
-| Work item | Historia | Engineering Task | Área | Horas estimadas | Entregable verificable | Estado |
+| Work item|Historia|Engineering Task|Área|Horas estimadas|Entregable verificable|Estado |
 |---|---|---|---|---:|---|---|
-| EXP-T10 | EXP-US-003 | Preparar el caso técnico, sus antecedentes y la rúbrica y definir la respuesta del backend. | Experimentación / API | 6 | Caso versionado con contrato de datos y criterios de evaluación comunes. | To Do |
-| EXP-T11 | EXP-US-003 | Implementar en Angular el caso técnico con y sin historial estructurado. | Web | 8 | Variantes web con entrega de conclusiones y orden cronológico de antecedentes. | To Do |
-| EXP-T12 | EXP-US-003 | Implementar en Flutter las mismas condiciones de evaluación técnica. | Móvil | 8 | Variantes móviles vinculadas al caso ficticio asignado. | To Do |
-| EXP-T13 | EXP-US-003 | Registrar inicio y entrega de evaluación y vincular el attempt_id con la rúbrica. | Analítica | 6 | Exportación de tiempos y hoja de rúbrica unidas por intento. | To Do |
-| EXP-T14 | EXP-US-003 | Probar aislamiento de casos, cronometraje, entrega única y vínculo con la rúbrica. | QA | 4 | Casos de aceptación y reportes de integración sobre datos ficticios. | To Do |
-| EXP-T15 | EXP-US-004 | Conectar el botón de la alerta y la navegación habitual al mismo formulario de solicitud. | Web / Móvil | 6 | Flujo simulado accesible en Angular y Flutter según la variante. | To Do |
-| EXP-T16 | EXP-US-004 | Registrar la ruta de entrada y la finalización y controlar reintentos del mismo intento. | Analítica / API | 6 | Eventos request_started y request_completed con entry_point y control de duplicados. | To Do |
-| EXP-T17 | EXP-US-004 | Verificar envío, cancelación, errores y reintentos y consolidar la evidencia del incremento. | QA | 4 | Prueba de extremo a extremo y exportación de ejemplo por variante y plataforma. | To Do |
-| **Total** | | | | **48** | | |
+| EXP-T10|EXP-US-003|Preparar el caso técnico, sus antecedentes y la rúbrica y definir la respuesta del backend.|Experimentación / API|6|Caso versionado con contrato de datos y criterios de evaluación comunes.|To Do |
+| EXP-T11|EXP-US-003|Implementar en Angular el caso técnico con y sin historial estructurado.|Web|8|Variantes web con entrega de conclusiones y orden cronológico de antecedentes.|To Do |
+| EXP-T12|EXP-US-003|Implementar en Flutter las mismas condiciones de evaluación técnica.|Móvil|8|Variantes móviles vinculadas al caso ficticio asignado.|To Do |
+| EXP-T13|EXP-US-003|Registrar inicio y entrega de evaluación y vincular el attempt_id con la rúbrica.|Analítica|6|Exportación de tiempos y hoja de rúbrica unidas por intento.|To Do |
+| EXP-T14|EXP-US-003|Probar aislamiento de casos, cronometraje, entrega única y vínculo con la rúbrica.|QA|4|Casos de aceptación y reportes de integración sobre datos ficticios.|To Do |
+| EXP-T15|EXP-US-004|Conectar el botón de la alerta y la navegación habitual al mismo formulario de solicitud.|Web / Móvil|6|Flujo simulado accesible en Angular y Flutter según la variante.|To Do |
+| EXP-T16|EXP-US-004|Registrar la ruta de entrada y la finalización y controlar reintentos del mismo intento.|Analítica / API|6|Eventos request_started y request_completed con entry_point y control de duplicados.|To Do |
+| EXP-T17|EXP-US-004|Verificar envío, cancelación, errores y reintentos y consolidar la evidencia del incremento.|QA|4|Prueba de extremo a extremo y exportación de ejemplo por variante y plataforma.|To Do |
+| **Total**|||| **48**|| |
 
 **Secuencia de trabajo**
 
@@ -8822,13 +5676,13 @@ EXP-T10 define el caso y los antecedentes que consumirán las vistas de EXP-T11 
 
 **Criterios de cierre de los incrementos**
 
-| Criterio | Comprobación para cerrar una historia |
+| Criterio|Comprobación para cerrar una historia |
 |---|---|
-| Aceptación funcional | Los escenarios Dado / Cuando / Entonces se verifican para control y experimental en las plataformas incluidas en la historia. |
-| Calidad del cambio | Se registran las pruebas afectadas, la revisión y el commit. Para los cambios del backend se comprueban los reportes del pipeline de Jenkins. |
-| Medición utilizable | Los eventos del caso de prueba llegan a Matomo y se exportan con los campos de 8.2.7. Se revisan recargas, envíos repetidos e intentos incompletos. |
-| Evidencia de entrega | Se conserva una captura de cada variante, la versión de aplicación y del caso, y el enlace a la tarjeta y a sus tareas verificadas. |
-| Revisión del incremento | El equipo demuestra el recorrido y registra defectos o ajustes antes de programar las sesiones experimentales. |
+| Aceptación funcional|Los escenarios Dado / Cuando / Entonces se verifican para control y experimental en las plataformas incluidas en la historia. |
+| Calidad del cambio|Se registran las pruebas afectadas, la revisión y el commit. Para los cambios del backend se comprueban los reportes del pipeline de Jenkins. |
+| Medición utilizable|Los eventos del caso de prueba llegan a Matomo y se exportan con los campos de 8.2.7. Se revisan recargas, envíos repetidos e intentos incompletos. |
+| Evidencia de entrega|Se conserva una captura de cada variante, la versión de aplicación y del caso, y el enlace a la tarjeta y a sus tareas verificadas. |
+| Revisión del incremento|El equipo demuestra el recorrido y registra defectos o ajustes antes de programar las sesiones experimentales. |
 
 Las tareas del primer sprint suman **52 horas** y las del segundo **48 horas**, para un total de **100 horas estimadas**. Los **21 SP** representan la complejidad relativa de las historias. Las horas detallan el esfuerzo de las tareas y se revisarán con la disponibilidad del equipo.
 
@@ -8836,11 +5690,11 @@ Las tareas del primer sprint suman **52 horas** y las del segundo **48 horas**, 
 
 La Landing Page de ElectroLink ([https://g2-diseno-de-experimentos.github.io/Landing-Page/](https://g2-diseno-de-experimentos.github.io/Landing-Page/)) integra el script de seguimiento de **Matomo Cloud** (`https://electrolinkexp.matomo.cloud/`, `siteId: 1`) para registrar vistas de página y eventos de interacción en los botones de acceso (`login-btn` y enlaces a producción).
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| Repository|Branch|Commit Id|Commit Message|Commit Message Body|Committed on (Date) |
 |---|---|---|---|---|---|
-| `G2-Diseno-de-Experimentos/Landing-Page` | `main` | `3c1fde9` | `feat: integrate Matomo analytics tracking` | Configura `_paq` y `matomo.js` en `index.html`. | 12/11/2026 |
-| `G2-Diseno-de-Experimentos/Landing-Page` | `main` | `505eb45` | `feat: Implement tracking for login button interactions` | Registra evento `trackEvent` al pulsar el acceso. | 12/11/2026 |
-| `G2-Diseno-de-Experimentos/Landing-Page` | `main` | `47015c1` | `feat: update sign-in and sign-up links to production` | Actualiza enlaces públicos hacia la aplicación web. | 12/11/2026 |
+| `G2-Diseno-de-Experimentos/Landing-Page`|`main`|`3c1fde9`|`feat: integrate Matomo analytics tracking`|Configura `_paq` y `matomo.js` en `index.html`.|12/11/2026 |
+| `G2-Diseno-de-Experimentos/Landing-Page`|`main`|`505eb45`|`feat: Implement tracking for login button interactions`|Registra evento `trackEvent` al pulsar el acceso.|12/11/2026 |
+| `G2-Diseno-de-Experimentos/Landing-Page`|`main`|`47015c1`|`feat: update sign-in and sign-up links to production`|Actualiza enlaces públicos hacia la aplicación web.|12/11/2026 |
 
 ![Landing Page de ElectroLink desplegada en GitHub Pages con seguimiento Matomo](assets/img/cap8/tb2/landing-tobe.png)
 
@@ -8848,9 +5702,9 @@ La Landing Page de ElectroLink ([https://g2-diseno-de-experimentos.github.io/Lan
 
 En `Electrolink-Frontend` (Angular 19) se integró el cliente JavaScript de **Matomo Cloud** en `src/index.html`, junto con `MatomoTrackingService` (`src/app/experiments/matomo-tracking.service.ts`) y la vista `/experiments` (`ExperimentsLabComponent`), que implementa las variantes **Control** y **Experimental** para `EC-01` (`EXP-US-001`), `EC-05` (`EXP-US-002`), `EC-08` (`EXP-US-003`) y `EC-12` (`EXP-US-004`) respetando el contrato de eventos de la sección 8.2.7 (`experiment_exposed`, `variation_answer_submitted`, `alert_feedback_submitted`, `assessment_submitted`, `request_started` y `request_completed`).
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| Repository|Branch|Commit Id|Commit Message|Commit Message Body|Committed on (Date) |
 |---|---|---|---|---|---|
-| `G2-Diseno-de-Experimentos/Electrolink-Frontend` | `develop` / `main` | `fd74534` / `980c54a` | `feat(experiments): integrate Matomo tracking and A/B views for EC-01, EC-05, EC-08, EC-12` | Agrega `MatomoTrackingService`, `ExperimentsLabComponent`, ruta `/experiments` y script Matomo en `index.html`. | 30/11/2026 |
+| `G2-Diseno-de-Experimentos/Electrolink-Frontend`|`develop` / `main`|`fd74534` / `980c54a`|`feat(experiments): integrate Matomo tracking and A/B views for EC-01, EC-05, EC-08, EC-12`|Agrega `MatomoTrackingService`, `ExperimentsLabComponent`, ruta `/experiments` y script Matomo en `index.html`.|30/11/2026 |
 
 **Variante Experimental (gráfico comparativo, alerta contextualizada, historial estructurado y acceso directo) con eventos enviados a Matomo:**
 
@@ -8864,20 +5718,20 @@ En `Electrolink-Frontend` (Angular 19) se integró el cliente JavaScript de **Ma
 
 En `ElectroLink-Mobile` (Flutter) se implementó el adaptador HTTP hacia la API de seguimiento de Matomo (`lib/features/experiments/matomo_tracking_service.dart`) y la pantalla `ExperimentsLabScreen` (`lib/features/experiments/experiments_lab_screen.dart`), replicando las variantes **Control** y **Experimental** de `EC-01`, `EC-05`, `EC-08` y `EC-12` con `platform: android` y el mismo contrato de `attempt_id` y nombres de eventos definido en la sección 8.2.7.
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| Repository|Branch|Commit Id|Commit Message|Commit Message Body|Committed on (Date) |
 |---|---|---|---|---|---|
-| `G2-Diseno-de-Experimentos/ElectroLink-Mobile` | `develop` / `main` | `e5dc07e` / `e3c66be` | `feat(experiments): add Matomo HTTP tracking adapter and A/B experiments screen` | Implementa `MatomoTrackingService` (HTTP Tracking API) y `ExperimentsLabScreen` para `EC-01`, `EC-05`, `EC-08` y `EC-12`. | 30/11/2026 |
+| `G2-Diseno-de-Experimentos/ElectroLink-Mobile`|`develop` / `main`|`e5dc07e` / `e3c66be`|`feat(experiments): add Matomo HTTP tracking adapter and A/B experiments screen`|Implementa `MatomoTrackingService` (HTTP Tracking API) y `ExperimentsLabScreen` para `EC-01`, `EC-05`, `EC-08` y `EC-12`.|30/11/2026 |
 
 #### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
 
 En `ElectroLink-Backend` (Spring Boot 3.5, Java 21) se actualizó el pipeline de integración y entrega continua en `Jenkinsfile` para alinearlo con **SonarQube LTS** (`sonarqube:lts-community` con webhook `Jenkins-CI-Webhook` y `waitForQualityGate()`), construcción de imagen Docker para `linux/amd64` y publicación automática en Docker Hub (`jwd3t/electrolink-backend:4` y `:latest`) tras la aprobación manual en **Approve Delivery**. Además, se resolvieron los hallazgos de SonarQube sobre `@CrossOrigin` redundante en `ProfilesController` (`java:S5122`) y la expresión regular en `AssetsApiSupport` (`java:S8786`).
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| Repository|Branch|Commit Id|Commit Message|Commit Message Body|Committed on (Date) |
 |---|---|---|---|---|---|
-| `G2-Diseno-de-Experimentos/ElectroLink-Backend` | `develop` / `main` | `8790184` | `fix: resolve SonarQube CORS and regex backtracking issues` | Elimina `@CrossOrigin` redundante en `ProfilesController` y reemplaza regex en `AssetsApiSupport`. | 30/11/2026 |
-| `G2-Diseno-de-Experimentos/ElectroLink-Backend` | `develop` / `main` | `f086677` | `ci: align Jenkinsfile and docs with LTS SonarQube webhook and amd64 Docker build` | Configura `MiSonarServer`, `waitForQualityGate()`, `buildx --platform linux/amd64` y `docs/JENKINS.md`. | 30/11/2026 |
-| `G2-Diseno-de-Experimentos/ElectroLink-Backend` | `develop` / `main` | `097e0d1` | `ci: use JDK_26 configured in jenkins-master` | Ajusta herramienta `JDK_26` en `Jenkinsfile`. | 30/11/2026 |
-| `G2-Diseno-de-Experimentos/ElectroLink-Backend` | `main` | `8f19098` | `Merge branch 'develop' into main` | Integra pipeline completo con Docker Hub y correcciones de SonarQube en `main`. | 30/11/2026 |
+| `G2-Diseno-de-Experimentos/ElectroLink-Backend`|`develop` / `main`|`8790184`|`fix: resolve SonarQube CORS and regex backtracking issues`|Elimina `@CrossOrigin` redundante en `ProfilesController` y reemplaza regex en `AssetsApiSupport`.|30/11/2026 |
+| `G2-Diseno-de-Experimentos/ElectroLink-Backend`|`develop` / `main`|`f086677`|`ci: align Jenkinsfile and docs with LTS SonarQube webhook and amd64 Docker build`|Configura `MiSonarServer`, `waitForQualityGate()`, `buildx --platform linux/amd64` y `docs/JENKINS.md`.|30/11/2026 |
+| `G2-Diseno-de-Experimentos/ElectroLink-Backend`|`develop` / `main`|`097e0d1`|`ci: use JDK_26 configured in jenkins-master`|Ajusta herramienta `JDK_26` en `Jenkinsfile`.|30/11/2026 |
+| `G2-Diseno-de-Experimentos/ElectroLink-Backend`|`main`|`8f19098`|`Merge branch 'develop' into main`|Integra pipeline completo con Docker Hub y correcciones de SonarQube en `main`.|30/11/2026 |
 
 **Ejecución del pipeline en Jenkins (Build #4 en verde con publicación en Docker Hub):**
 
@@ -8901,34 +5755,60 @@ Durante el ciclo To-Be, el equipo mantuvo el flujo GitFlow (`feature/*` → `dev
 
 Se realizó una **ronda piloto observada en la aplicación web** con tres participantes identificados como P01, P02 y P03. Las tareas se cronometraron manualmente y las respuestas se anotaron durante la sesión. Las capturas y los registros por intento están en [`assets/evidence/cap8`](assets/evidence/cap8). La lista visible de eventos en la interfaz muestra eventos generados localmente; esta ronda no incluye una exportación del servidor de Matomo que confirme su recepción. Las capturas de 8.3.3 documentan la implementación web y móvil, mientras que las observaciones siguientes corresponden solo a la web.
 
-| Experimento | Control observado | Experimental observado | Interpretación y límite |
-| :--- | :--- | :--- | :--- |
-| **EC-01 · Q01** | P02 identificó noviembre en **5 s**. | P01 identificó noviembre en **7 s**. | Ambos acertaron. No se confirmó si el selector, que inicia en noviembre, se restableció antes de cada tarea; los tiempos no permiten evaluar la meta de reducción. [Registro](assets/evidence/cap8/registro-piloto.csv). |
-| **EC-05 · Q05** | P02 asignó **4/5** al aviso genérico y pidió conocer cuántos kWh representaba la variación. | P03 asignó **5/5** al aviso contextualizado; explicó el aumento del 38 % y la necesidad de revisarlo. | Ambos expresaron preferencia por una alerta que muestre gravedad, magnitud y valores en kWh. La puntuación inicial y la casilla de comprensión aparecen preseleccionadas en la interfaz, por lo que la explicación verbal tiene más valor que la casilla. Hubo un segundo envío de P02 en Control que se [excluyó](assets/evidence/cap8/intentos-excluidos.csv) del contraste. [Registro](assets/evidence/cap8/registro-ec05.csv). |
-| **EC-08 · Q08** | P02 respondió en **45 s**, incluyendo una aclaración de la consigna. Dijo que faltaban datos y describió el disparo intermitente de la llave térmica. En el seguimiento llamó «causa» a esa llave, sin explicar qué provoca su disparo, y propuso ir al taller a verla. | P03 respondió en **25 s**; citó fechas y sucesos del historial y consideró que respaldaban la alerta y la solicitud de revisión. En el seguimiento relacionó la posible llave térmica con el cambio de termomagnética de 32 A del 28/10/2026, reconoció que no podía localizar la causa con certeza y no propuso una comprobación. | El seguimiento se hizo después de detener el cronómetro y no forma parte de los 45 y 25 s. P02 sugirió una revisión visual sin describir precauciones; no se verificó una comprobación segura. La aclaración a P02 y la ausencia de una rúbrica de calidad aplicada impiden atribuir la diferencia de tiempos al historial o validar la meta del 25 %. [Registro inicial](assets/evidence/cap8/registro-ec08.csv) · [Seguimiento](assets/evidence/cap8/registro-ec08-seguimiento.csv). |
-| **EC-12 · Q12** | P02 preguntó dónde solicitar la revisión, volvió a leer el aviso y pulsó **«Ir a Solicitudes»**; esperaba que se abriera un formulario. | P03 pulsó **«Solicitar evaluación ahora»** porque interpretó que la alerta requería una revisión urgente. | Ambos iniciaron la acción (1/1 por variante). La pantalla marca el flujo como completado y genera el evento `request_completed` al pulsar, aunque no presenta un formulario; **no se observó una solicitud real finalizada**. Con una persona por variante no se demuestra mejora de la tasa de inicio. [Registro](assets/evidence/cap8/registro-ec12.csv). |
+| Experimento|Control observado|Experimental observado|Interpretación y límite |
+| :---|:---|:---|:--- |
+| **EC-01 · Q01**|P02 identificó noviembre en **5 s**.|P01 identificó noviembre en **7 s**.|Ambos acertaron. No se confirmó si el selector, que inicia en noviembre, se restableció antes de cada tarea; los tiempos no permiten evaluar la meta de reducción. [Registro](assets/evidence/cap8/registro-piloto.csv). |
+| **EC-05 · Q05**|P02 asignó **4/5** al aviso genérico y pidió conocer cuántos kWh representaba la variación.|P03 asignó **5/5** al aviso contextualizado; explicó el aumento del 38 % y la necesidad de revisarlo.|Ambos expresaron preferencia por una alerta que muestre gravedad, magnitud y valores en kWh. La puntuación inicial y la casilla de comprensión aparecen preseleccionadas en la interfaz, por lo que la explicación verbal tiene más valor que la casilla. Hubo un segundo envío de P02 en Control que se [excluyó](assets/evidence/cap8/intentos-excluidos.csv) del contraste. [Registro](assets/evidence/cap8/registro-ec05.csv). |
+| **EC-08 · Q08**|P02 respondió en **45 s**, incluyendo una aclaración de la consigna. Dijo que faltaban datos y describió el disparo intermitente de la llave térmica. En el seguimiento llamó «causa» a esa llave, sin explicar qué provoca su disparo, y propuso ir al taller a verla.|P03 respondió en **25 s**; citó fechas y sucesos del historial y consideró que respaldaban la alerta y la solicitud de revisión. En el seguimiento relacionó la posible llave térmica con el cambio de termomagnética de 32 A del 28/10/2026, reconoció que no podía localizar la causa con certeza y no propuso una comprobación.|El seguimiento se hizo después de detener el cronómetro y no forma parte de los 45 y 25 s. P02 sugirió una revisión visual sin describir precauciones; no se verificó una comprobación segura. La aclaración a P02 y la ausencia de una rúbrica de calidad aplicada impiden atribuir la diferencia de tiempos al historial o validar la meta del 25 %. [Registro inicial](assets/evidence/cap8/registro-ec08.csv) · [Seguimiento](assets/evidence/cap8/registro-ec08-seguimiento.csv). |
+| **EC-12 · Q12**|P02 preguntó dónde solicitar la revisión, volvió a leer el aviso y pulsó **«Ir a Solicitudes»**; esperaba que se abriera un formulario.|P03 pulsó **«Solicitar evaluación ahora»** porque interpretó que la alerta requería una revisión urgente.|Ambos iniciaron la acción (1/1 por variante). La pantalla marca el flujo como completado y genera el evento `request_completed` al pulsar, aunque no presenta un formulario; **no se observó una solicitud real finalizada**. Con una persona por variante no se demuestra mejora de la tasa de inicio. [Registro](assets/evidence/cap8/registro-ec12.csv). |
 
+
+**Evidencias visuales de la ronda piloto web:**
+
+EC-01 · P02 Control y P01 Experimental.
+
+![EC-01, P02, Control](assets/evidence/cap8/ec01-p02-control.png)
+
+![EC-01, P01, Experimental](assets/evidence/cap8/ec01-p01-experimental.png)
+
+EC-05 · P02 Control y P03 Experimental.
+
+![EC-05, P02, Control](assets/evidence/cap8/ec05-p02-control-submitted.png)
+
+![EC-05, P03, Experimental](assets/evidence/cap8/ec05-p03-experimental-submitted.png)
+
+EC-08 · P02 Control y P03 Experimental.
+
+![EC-08, P02, Control](assets/evidence/cap8/ec08-p02-control-submitted.png)
+
+![EC-08, P03, Experimental](assets/evidence/cap8/ec08-p03-experimental-submitted.png)
+
+EC-12 · P02 Control y P03 Experimental. «Flujo completado» no acredita una solicitud enviada.
+
+![EC-12, P02, Control](assets/evidence/cap8/ec12-p02-control-click.png)
+
+![EC-12, P03, Experimental](assets/evidence/cap8/ec12-p03-experimental-click.png)
 
 ### 8.4.2. Re-scored and Re-prioritized Question Backlog
 
 Se reevalúa el *Question Backlog* de 8.1.4 con los criterios de **Confianza, Riesgo, Impacto e Interés**. La ronda piloto aporta observaciones de tres personas, la última columna ordena la siguiente medición y los ajustes necesarios; no representa una validación experimental.
 
-| Pregunta | Confianza | Riesgo | Impacto | Interés | Puntaje revisado | Próxima decisión |
-| :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| Q01 | 7 | 6 | 9 | 8 | **30** | Restablecer el selector antes de repetir la tarea y ampliar la muestra. |
-| Q08 | 7 | 6 | 9 | 8 | **30** | Aclarar la consigna y puntuar la evaluación técnica con una rúbrica común. |
-| Q12 | 7 | 6 | 9 | 8 | **30** | Implementar y verificar el formulario antes de medir finalización. |
-| Q05 | 7 | 6 | 8 | 8 | **29** | Mostrar magnitud en kWh; quitar valores preseleccionados y comprobar comprensión verbal. |
-| Q03 | 6 | 7 | 8 | 7 | **28** | Mantener para segmentación posterior. |
-| Q02 | 8 | 5 | 7 | 7 | **27** | Mantener para entrevistas de motivación. |
-| Q09 | 6 | 6 | 8 | 7 | **27** | Contrastar el detalle del historial con técnicos. |
-| Q10 | 7 | 5 | 8 | 7 | **27** | Mantener para responsables multisede. |
-| Q11 | 6 | 6 | 8 | 7 | **27** | Estudiar el recorrido ante anomalías. |
-| Q14 | 5 | 7 | 8 | 7 | **27** | Revisar con Q05 el riesgo de falsas alarmas. |
-| Q04 | 7 | 5 | 7 | 6 | **25** | Evaluar contextos de instalación. |
-| Q06 | 6 | 5 | 7 | 7 | **25** | Contrastar después de Q01 la interpretación de gráficos. |
-| Q07 | 5 | 7 | 7 | 6 | **25** | Mantener para una prueba longitudinal. |
-| Q13 | 6 | 5 | 7 | 6 | **24** | Ajustar el detalle tras observar Q01. |
+| Pregunta|Confianza|Riesgo|Impacto|Interés|Puntaje revisado|Próxima decisión |
+| :---:|:---:|:---:|:---:|:---:|:---:|:--- |
+| Q01|7|6|9|8|**30**|Restablecer el selector antes de repetir la tarea y ampliar la muestra. |
+| Q08|7|6|9|8|**30**|Aclarar la consigna y puntuar la evaluación técnica con una rúbrica común. |
+| Q12|7|6|9|8|**30**|Implementar y verificar el formulario antes de medir finalización. |
+| Q05|7|6|8|8|**29**|Mostrar magnitud en kWh; quitar valores preseleccionados y comprobar comprensión verbal. |
+| Q03|6|7|8|7|**28**|Mantener para segmentación posterior. |
+| Q02|8|5|7|7|**27**|Mantener para entrevistas de motivación. |
+| Q09|6|6|8|7|**27**|Contrastar el detalle del historial con técnicos. |
+| Q10|7|5|8|7|**27**|Mantener para responsables multisede. |
+| Q11|6|6|8|7|**27**|Estudiar el recorrido ante anomalías. |
+| Q14|5|7|8|7|**27**|Revisar con Q05 el riesgo de falsas alarmas. |
+| Q04|7|5|7|6|**25**|Evaluar contextos de instalación. |
+| Q06|6|5|7|7|**25**|Contrastar después de Q01 la interpretación de gráficos. |
+| Q07|5|7|7|6|**25**|Mantener para una prueba longitudinal. |
+| Q13|6|5|7|6|**24**|Ajustar el detalle tras observar Q01. |
 
 **Prioridad operativa revisada:** antes de repetir las comparaciones se corregirán los estados iniciales de Q01 y Q05, la consigna y rúbrica de Q08 y la falsa finalización de Q12. Q14 se revisará junto con Q05 porque P03 interpretó la recomendación como urgente. Los puntajes se volverán a calcular tras una ronda comparable con más participantes.
 
@@ -8938,13 +5818,13 @@ Se reevalúa el *Question Backlog* de 8.1.4 con los criterios de **Confianza, Ri
 
 El primer *shareback* reúne los [registros de tareas y capturas](assets/evidence/cap8) de la ronda piloto. Para cada pregunta se conserva la variante, el participante, la respuesta observada, las intervenciones del moderador y los intentos excluidos. Quedan pendientes una exportación verificable de Matomo y una rúbrica técnica aplicada con la misma consigna a ambos grupos. La matriz de 8.4.1 relaciona estos datos con EC-01, EC-05, EC-08 y EC-12 y alimenta la priorización de 8.4.2.
 
-| Paso | Entrada | Artefacto de salida |
-| :--- | :--- | :--- |
-| **Reunir** | Capturas, cronometrajes manuales, respuestas verbales y eventos visibles en la interfaz. | Registros por experimento e [intento duplicado excluido](assets/evidence/cap8/intentos-excluidos.csv), sin datos personales. |
-| **Interpretar** | Metas de 8.2.4 y una observación por variante en cada comparación. | Matriz de 8.4.1 con resultados. |
-| **Compartir** | Matriz y comentarios de P01, P02 y P03. | Preferencia por cifras en la alerta; utilidad percibida del historial; confusión sobre el acceso a solicitudes. |
-| **Decidir** | Hallazgos y defectos de medición detectados. | Ajustes propuestos al selector, formulario, consigna, rúbrica e instrumentación antes de otra ronda. |
-| **Aprender** | Evidencia de una nueva ronda comparable y eventos recibidos por Matomo. | Revisión de hipótesis y puntajes del backlog con una muestra ampliada. |
+| Paso|Entrada|Artefacto de salida |
+| :---|:---|:--- |
+| **Reunir**|Capturas, cronometrajes manuales, respuestas verbales y eventos visibles en la interfaz.|Registros por experimento e [intento duplicado excluido](assets/evidence/cap8/intentos-excluidos.csv), sin datos personales. |
+| **Interpretar**|Metas de 8.2.4 y una observación por variante en cada comparación.|Matriz de 8.4.1 con resultados. |
+| **Compartir**|Matriz y comentarios de P01, P02 y P03.|Preferencia por cifras en la alerta; utilidad percibida del historial; confusión sobre el acceso a solicitudes. |
+| **Decidir**|Hallazgos y defectos de medición detectados.|Ajustes propuestos al selector, formulario, consigna, rúbrica e instrumentación antes de otra ronda. |
+| **Aprender**|Evidencia de una nueva ronda comparable y eventos recibidos por Matomo.|Revisión de hipótesis y puntajes del backlog con una muestra ampliada. |
 
 **New Raw Material.** P02 pidió que la alerta cuantificara la variación en kWh y esperaba un formulario al pulsar «Ir a Solicitudes». P03 utilizó las fechas y los eventos del historial para justificar una revisión. En el seguimiento técnico, ambos mencionaron la llave térmica; P03 vinculó su hipótesis al cambio de termomagnética de 32 A y dejó explícita su incertidumbre. P02 propuso ir al taller a mirar la llave sin detallar precauciones; P03 no propuso una comprobación. El registro de EC-12 reveló además que la interfaz declara completado el flujo con un solo clic. Estas observaciones generan nuevas preguntas sobre claridad, urgencia percibida, utilidad del historial y finalización real de solicitudes.
 
