@@ -41,8 +41,6 @@
 
 ---
 
-**Evidencias de 8.4 y 8.5:** [ver capturas y registros de la ronda piloto](docs/8.4-8.5.md).
-
 ## Registro de Versiones del Informe
 
 | Versión|Fecha|Autores|Contenido principal |
