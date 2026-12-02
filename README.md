@@ -41,6 +41,8 @@
 
 ---
 
+**Acceso al informe renderizado:** [secciones 8.4 y 8.5 con sus capturas de la ronda piloto](docs/8.4-8.5.md). GitHub recorta la vista previa de este README por su tamaño; el enlace abre estas secciones completas en Markdown.
+
 ## Registro de Versiones del Informe
 
 | Versión | Fecha | Autor(es) | Contenido |
