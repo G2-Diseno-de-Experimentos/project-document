@@ -1,0 +1,3 @@
+participant_id,experiment_id,variant,platform,request_started_observed,actual_completion_observed,reason,evidence_file
+P03,EC-12,experimental,web,true,not_measurable,"Interpretó la alerta como una indicación urgente de solicitar una revisión",ec12-p03-experimental-click.png
+P02,EC-12,control,web,true,not_measurable,"Preguntó dónde solicitar la revisión; el moderador respondió 'tú tienes que ver'. Volvió a leer la alerta, pulsó Ir a Solicitudes y esperaba que abriera un formulario. Prefiere un chequeo antes de que el problema sea crítico",ec12-p02-control-click.png

@@ -223,6 +223,11 @@ El panel **Contributors** muestra los commits acumulados por integrante: Wuux1 (
       - [8.3.3.4. Implemented To-Be Native-Mobile Application Evidence](#8334-implemented-to-be-native-mobile-application-evidence)
       - [8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence](#8335-implemented-to-be-restful-api-andor-serverless-backend-evidence)
       - [8.3.3.6. Team Collaboration Insights](#8336-team-collaboration-insights)
+  - [8.4. Experiment Aftermath & Analysis](#84-experiment-aftermath--analysis)
+    - [8.4.1. Analysis and Interpretation of Results](#841-analysis-and-interpretation-of-results)
+    - [8.4.2. Re-scored and Re-prioritized Question Backlog](#842-re-scored-and-re-prioritized-question-backlog)
+  - [8.5. Continuous Learning](#85-continuous-learning)
+    - [8.5.1. Shareback Session Artifacts: Learning Workflow](#851-shareback-session-artifacts-learning-workflow)
 - [Conclusiones](#conclusiones)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
@@ -8887,6 +8892,71 @@ Durante el ciclo To-Be, el equipo mantuvo el flujo GitFlow (`feature/*` → `dev
 ![Contribuciones del equipo en ElectroLink-Backend](assets/img/cap8/tb2/insights-backend.png)
 
 ![Contribuciones del equipo en Electrolink-Frontend](assets/img/cap8/tb2/insights-frontend.png)
+
+## 8.4. Experiment Aftermath & Analysis
+
+### 8.4.1. Analysis and Interpretation of Results
+
+Se realizó una **ronda piloto observada en la aplicación web** con tres participantes identificados como P01, P02 y P03. Las tareas se cronometraron manualmente y las respuestas se anotaron durante la sesión. Las capturas y los registros por intento están en [`assets/evidence/cap8`](assets/evidence/cap8). La lista visible de eventos en la interfaz muestra eventos generados localmente; esta ronda no incluye una exportación del servidor de Matomo que confirme su recepción. Las capturas de 8.3.3 documentan la implementación web y móvil, mientras que las observaciones siguientes corresponden solo a la web.
+
+| Experimento | Control observado | Experimental observado | Interpretación y límite |
+| :--- | :--- | :--- | :--- |
+| **EC-01 · Q01** | P02 identificó noviembre en **5 s**. | P01 identificó noviembre en **7 s**. | Ambos acertaron. No se confirmó si el selector, que inicia en noviembre, se restableció antes de cada tarea; los tiempos no permiten evaluar la meta de reducción. [Registro](assets/evidence/cap8/registro-piloto.csv). |
+| **EC-05 · Q05** | P02 asignó **4/5** al aviso genérico y pidió conocer cuántos kWh representaba la variación. | P03 asignó **5/5** al aviso contextualizado; explicó el aumento del 38 % y la necesidad de revisarlo. | Ambos expresaron preferencia por una alerta que muestre gravedad, magnitud y valores en kWh. La puntuación inicial y la casilla de comprensión aparecen preseleccionadas en la interfaz, por lo que la explicación verbal tiene más valor que la casilla. Hubo un segundo envío de P02 en Control que se [excluyó](assets/evidence/cap8/intentos-excluidos.csv) del contraste. [Registro](assets/evidence/cap8/registro-ec05.csv). |
+| **EC-08 · Q08** | P02 respondió en **45 s**, incluyendo una aclaración de la consigna. Dijo que faltaban datos y describió el disparo intermitente de la llave térmica. En el seguimiento llamó «causa» a esa llave, sin explicar qué provoca su disparo, y propuso ir al taller a verla. | P03 respondió en **25 s**; citó fechas y sucesos del historial y consideró que respaldaban la alerta y la solicitud de revisión. En el seguimiento relacionó la posible llave térmica con el cambio de termomagnética de 32 A del 28/10/2026, reconoció que no podía localizar la causa con certeza y no propuso una comprobación. | El seguimiento se hizo después de detener el cronómetro y no forma parte de los 45 y 25 s. P02 sugirió una revisión visual sin describir precauciones; no se verificó una comprobación segura. La aclaración a P02 y la ausencia de una rúbrica de calidad aplicada impiden atribuir la diferencia de tiempos al historial o validar la meta del 25 %. [Registro inicial](assets/evidence/cap8/registro-ec08.csv) · [Seguimiento](assets/evidence/cap8/registro-ec08-seguimiento.csv). |
+| **EC-12 · Q12** | P02 preguntó dónde solicitar la revisión, volvió a leer el aviso y pulsó **«Ir a Solicitudes»**; esperaba que se abriera un formulario. | P03 pulsó **«Solicitar evaluación ahora»** porque interpretó que la alerta requería una revisión urgente. | Ambos iniciaron la acción (1/1 por variante). La pantalla marca el flujo como completado y genera el evento `request_completed` al pulsar, aunque no presenta un formulario; **no se observó una solicitud real finalizada**. Con una persona por variante no se demuestra mejora de la tasa de inicio. [Registro](assets/evidence/cap8/registro-ec12.csv). |
+
+
+### 8.4.2. Re-scored and Re-prioritized Question Backlog
+
+Se reevalúa el *Question Backlog* de 8.1.4 con los criterios de **Confianza, Riesgo, Impacto e Interés**. La ronda piloto aporta observaciones de tres personas, la última columna ordena la siguiente medición y los ajustes necesarios; no representa una validación experimental.
+
+| Pregunta | Confianza | Riesgo | Impacto | Interés | Puntaje revisado | Próxima decisión |
+| :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| Q01 | 7 | 6 | 9 | 8 | **30** | Restablecer el selector antes de repetir la tarea y ampliar la muestra. |
+| Q08 | 7 | 6 | 9 | 8 | **30** | Aclarar la consigna y puntuar la evaluación técnica con una rúbrica común. |
+| Q12 | 7 | 6 | 9 | 8 | **30** | Implementar y verificar el formulario antes de medir finalización. |
+| Q05 | 7 | 6 | 8 | 8 | **29** | Mostrar magnitud en kWh; quitar valores preseleccionados y comprobar comprensión verbal. |
+| Q03 | 6 | 7 | 8 | 7 | **28** | Mantener para segmentación posterior. |
+| Q02 | 8 | 5 | 7 | 7 | **27** | Mantener para entrevistas de motivación. |
+| Q09 | 6 | 6 | 8 | 7 | **27** | Contrastar el detalle del historial con técnicos. |
+| Q10 | 7 | 5 | 8 | 7 | **27** | Mantener para responsables multisede. |
+| Q11 | 6 | 6 | 8 | 7 | **27** | Estudiar el recorrido ante anomalías. |
+| Q14 | 5 | 7 | 8 | 7 | **27** | Revisar con Q05 el riesgo de falsas alarmas. |
+| Q04 | 7 | 5 | 7 | 6 | **25** | Evaluar contextos de instalación. |
+| Q06 | 6 | 5 | 7 | 7 | **25** | Contrastar después de Q01 la interpretación de gráficos. |
+| Q07 | 5 | 7 | 7 | 6 | **25** | Mantener para una prueba longitudinal. |
+| Q13 | 6 | 5 | 7 | 6 | **24** | Ajustar el detalle tras observar Q01. |
+
+**Prioridad operativa revisada:** antes de repetir las comparaciones se corregirán los estados iniciales de Q01 y Q05, la consigna y rúbrica de Q08 y la falsa finalización de Q12. Q14 se revisará junto con Q05 porque P03 interpretó la recomendación como urgente. Los puntajes se volverán a calcular tras una ronda comparable con más participantes.
+
+## 8.5. Continuous Learning
+
+### 8.5.1. Shareback Session Artifacts: Learning Workflow
+
+El primer *shareback* reúne los [registros de tareas y capturas](assets/evidence/cap8) de la ronda piloto. Para cada pregunta se conserva la variante, el participante, la respuesta observada, las intervenciones del moderador y los intentos excluidos. Quedan pendientes una exportación verificable de Matomo y una rúbrica técnica aplicada con la misma consigna a ambos grupos. La matriz de 8.4.1 relaciona estos datos con EC-01, EC-05, EC-08 y EC-12 y alimenta la priorización de 8.4.2.
+
+| Paso | Entrada | Artefacto de salida |
+| :--- | :--- | :--- |
+| **Reunir** | Capturas, cronometrajes manuales, respuestas verbales y eventos visibles en la interfaz. | Registros por experimento e [intento duplicado excluido](assets/evidence/cap8/intentos-excluidos.csv), sin datos personales. |
+| **Interpretar** | Metas de 8.2.4 y una observación por variante en cada comparación. | Matriz de 8.4.1 con resultados. |
+| **Compartir** | Matriz y comentarios de P01, P02 y P03. | Preferencia por cifras en la alerta; utilidad percibida del historial; confusión sobre el acceso a solicitudes. |
+| **Decidir** | Hallazgos y defectos de medición detectados. | Ajustes propuestos al selector, formulario, consigna, rúbrica e instrumentación antes de otra ronda. |
+| **Aprender** | Evidencia de una nueva ronda comparable y eventos recibidos por Matomo. | Revisión de hipótesis y puntajes del backlog con una muestra ampliada. |
+
+**New Raw Material.** P02 pidió que la alerta cuantificara la variación en kWh y esperaba un formulario al pulsar «Ir a Solicitudes». P03 utilizó las fechas y los eventos del historial para justificar una revisión. En el seguimiento técnico, ambos mencionaron la llave térmica; P03 vinculó su hipótesis al cambio de termomagnética de 32 A y dejó explícita su incertidumbre. P02 propuso ir al taller a mirar la llave sin detallar precauciones; P03 no propuso una comprobación. El registro de EC-12 reveló además que la interfaz declara completado el flujo con un solo clic. Estas observaciones generan nuevas preguntas sobre claridad, urgencia percibida, utilidad del historial y finalización real de solicitudes.
+
+**Assumptions.** Siguen abiertas las hipótesis de que el gráfico facilita detectar variaciones, el contexto mejora la alerta, el historial acorta una evaluación técnica de calidad y el acceso directo facilita solicitar ayuda. La ronda piloto mostró dificultades para medirlas: selector ya correcto, valores de utilidad preseleccionados, aclaración de consigna en EC-08 y finalización automática en EC-12. También se examinará si el texto de la alerta comunica una urgencia proporcional al riesgo, cuestión que relaciona Q05 con Q14.
+
+**Business Outcomes.** El piloto mostró interés por una revisión preventiva en ambos recorridos de EC-12, pero no registró solicitudes enviadas. Antes de asociar esos clics con conversión o atención efectiva, el flujo debe permitir crear una solicitud real y medir su finalización.
+
+**User Outcomes.** Los participantes identificaron noviembre como el mes de mayor consumo y valoraron una alerta con cifras y una acción sugerida. P03 usó el historial para fundamentar la conveniencia de una revisión. Falta comprobar con más casos si estas señales mejoran de forma consistente la precisión, la comprensión y la calidad de una evaluación técnica.
+
+**Knowledge Gaps.** Falta determinar si los eventos llegaron a Matomo, si la mejora se mantiene en web y móvil, qué datos del historial ayudan a formular una hipótesis técnica y si el acceso directo produce solicitudes reales. La diferencia de 45 frente a 25 segundos en EC-08 no separa el efecto del historial del efecto de la aclaración del moderador.
+
+**Ideas.** Mostrar explícitamente la diferencia en kWh y el periodo de referencia, precisar el grado de urgencia, redactar una consigna técnica inequívoca y abrir un formulario real desde la alerta. La siguiente prueba debería exigir una hipótesis, su sustento y una primera comprobación segura antes de registrar una evaluación como completa.
+
+**Claims a contrastar.** «Los gráficos permiten encontrar antes una variación», «el contexto hace más útil la alerta», «el historial mejora la evaluación técnica» y «un acceso directo facilita pedir una revisión» continúan como afirmaciones por contrastar. El piloto orienta ajustes, pero una persona por variante y las limitaciones indicadas no sustentan una decisión de validación.
 
 # Conclusiones
 

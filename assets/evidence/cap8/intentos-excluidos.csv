@@ -1,0 +1,2 @@
+experiment_id,reported_participant,visible_variant,reported_score,reason,evidence_file
+EC-05,P01,control,5,"Envío repetido con el mismo attempt_id de P02; no corresponde a la variante Experimental",ec05-duplicate-control-excluded.png

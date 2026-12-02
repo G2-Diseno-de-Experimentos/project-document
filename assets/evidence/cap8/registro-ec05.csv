@@ -1,0 +1,3 @@
+participant_id,experiment_id,variant,platform,usefulness_score,feedback,comprehension_assessed,event_status,evidence_file
+P02,EC-05,control,web,4,"Quiere conocer cuántos kWh representa la variación detectada; prefiere la alerta que muestra magnitud y consumo en kWh",pending,shown_in_local_event_log,ec05-p02-control-submitted.png
+P03,EC-05,experimental,web,5,"Reconoce un consumo 38 % mayor y considera que debe revisarse; valora la información y la acción sugerida; prefiere la alerta crítica con cifras en kWh",aligned_with_alert,shown_in_local_event_log,ec05-p03-experimental-submitted.png

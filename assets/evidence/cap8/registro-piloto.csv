@@ -1,0 +1,3 @@
+participant_id,experiment_id,variant,platform,elapsed_seconds,response,correct,timing_method,evidence_file,selector_reset_before_task
+P01,EC-01,experimental,web,7,Nov,true,manual,ec01-p01-experimental.png,pending_confirmation
+P02,EC-01,control,web,5,Nov,true,manual,ec01-p02-control.png,pending_confirmation
