@@ -4718,7 +4718,7 @@ El piloto comprobará en ambas variantes que Matomo reciba cada evento con su ve
 
 La experimentación de ElectroLink convierte las preguntas Q01, Q05, Q08 y Q12 en incrementos que permitan evaluar la gestión preventiva del consumo eléctrico. Las historias, el backlog y los sprints de esta sección mantienen la relación con las Experiment Cards EC-01, EC-05, EC-08 y EC-12 y con las métricas definidas en 8.2.
 
-El corte de planificación corresponde al 30/11/2026. Las cuatro historias experimentales se registran en estado **To Do**. Las estimaciones expresan el esfuerzo previsto para preparar las variantes, la instrumentación y las pruebas. La ejecución con participantes y sus resultados se documentarán al completar los experimentos.
+Los Sprint Backlogs recogen la planificación del 30/11/2026, incluidos los estados iniciales y las estimaciones de esfuerzo. El Product Backlog muestra el avance documentado para la entrega final y [8.4.1](#841-analysis-and-interpretation-of-results) recoge los resultados del piloto web.
 
 ### 8.3.1. To-Be User Stories
 
@@ -4810,18 +4810,18 @@ Las historias describen el comportamiento esperado en Angular y Flutter. Cada un
 
 El Product Backlog experimental prioriza las cuatro historias según la incertidumbre que permiten estudiar, el valor para cada actor y sus dependencias. Las estimaciones conservan la escala Fibonacci utilizada en el proyecto y suman **21 Story Points**.
 
-| Orden|Historia de usuario|Experimento / pregunta|SP|Dependencia|Sprint previsto|Estado |
+| Orden|Historia de usuario|Experimento / pregunta|SP|Dependencia|Sprint previsto|Estado al cierre |
 |:---:|---|---|:---:|---|---|---|
-| 1|[EXP-US-001](https://trello.com/c/QUpSzbyz) · Visualización comparativa del consumo eléctrico.|EC-01 · Q01|5|Casos ficticios y asignación experimental.|Experimental 1|To Do |
-| 2|[EXP-US-002](https://trello.com/c/wjvEXJDZ) · Consulta de alertas contextualizadas.|EC-05 · Q05|5|Escenario de consumo de EXP-US-001.|Experimental 1|To Do |
-| 3|[EXP-US-003](https://trello.com/c/Jw4Q1mXl) · Consulta del historial estructurado para evaluación técnica.|EC-08 · Q08|8|Contrato de antecedentes del caso y rúbrica común.|Experimental 2|To Do |
-| 4|[EXP-US-004](https://trello.com/c/iGZaTA9Z) · Solicitud de evaluación profesional desde una alerta.|EC-12 · Q12|3|Alerta de EXP-US-002 y formulario de solicitud del producto.|Experimental 2|To Do |
+| 1|[EXP-US-001](https://trello.com/c/QUpSzbyz) · Visualización comparativa del consumo eléctrico.|EC-01 · Q01|5|Casos ficticios y asignación experimental.|Experimental 1|Prototipo probado en web. Reducción de tiempo por confirmar. |
+| 2|[EXP-US-002](https://trello.com/c/wjvEXJDZ) · Consulta de alertas contextualizadas.|EC-05 · Q05|5|Escenario de consumo de EXP-US-001.|Experimental 1|Prototipo probado en web. Utilidad y comprensión por confirmar. |
+| 3|[EXP-US-003](https://trello.com/c/Jw4Q1mXl) · Consulta del historial estructurado para evaluación técnica.|EC-08 · Q08|8|Contrato de antecedentes del caso y rúbrica común.|Experimental 2|Prototipo probado en web. Rúbrica de calidad pendiente de aplicar. |
+| 4|[EXP-US-004](https://trello.com/c/iGZaTA9Z) · Solicitud de evaluación profesional desde una alerta.|EC-12 · Q12|3|Alerta de EXP-US-002 y formulario de solicitud del producto.|Experimental 2|Flujo parcial en web. Formulario y envío pendientes. |
 
 **Criterios de priorización**
 
 EXP-US-001 y EXP-US-002 se seleccionan para el primer incremento porque permiten estudiar cómo los propietarios detectan y comprenden una variación. Comparten escenarios de consumo y preparan el contexto que después utilizará la solicitud de asistencia. EXP-US-003 amplía ese contexto hacia la evaluación de los técnicos y requiere una rúbrica y antecedentes organizados. EXP-US-004 aprovecha la alerta y el formulario de solicitudes para medir el paso desde la consulta hacia una acción.
 
-El trabajo se gestiona en el mismo tablero público de ElectroLink. Las historias EXP-US-001 y EXP-US-002 están en **Sprint Backlog**, mientras que EXP-US-003 y EXP-US-004 permanecen en **Product Backlog** para el siguiente incremento. Cada tarjeta contiene sus criterios de aceptación, el experimento relacionado y una lista de tareas pendientes. [Product Backlog de ElectroLink en Trello](https://trello.com/b/vEA621A6/electrolink-product-backlog)
+Las tarjetas de [Trello](https://trello.com/b/vEA621A6/electrolink-product-backlog) conservan la planificación. La evidencia muestra las variantes en [web](#8333-implemented-to-be-frontend-web-application-evidence) y [móvil](#8334-implemented-to-be-native-mobile-application-evidence). El estado al cierre se basa en el [piloto web](#841-analysis-and-interpretation-of-results).
 
 **Impact Map de los experimentos**
 
@@ -4853,7 +4853,7 @@ Para relacionar el incremento con los resultados se conservarán el ID de histor
 
 #### 8.3.3.1. To-Be Sprint Backlogs
 
-Los sprints experimentales continúan la planificación del producto y agrupan los cambios que permiten preparar los cuatro experimentos priorizados. Se propone trabajar en dos iteraciones. Las fechas de inicio y cierre y la asignación individual se acordarán en el Sprint Planning del equipo.
+Las tablas recogen la planificación inicial de los dos sprints experimentales. Los estados de las tareas corresponden al corte del 30/11/2026. El avance de la entrega se presenta en el [Product Backlog](#832-to-be-product-backlog).
 
 **Sprint experimental 1. Gráficos y alertas**
 
