@@ -1,3 +1,5 @@
+<a id="caratula"></a>
+
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png" alt="upc-logo" width="120px" height="120px"/>
 </p>
@@ -17,7 +19,7 @@
     <br> <br>
     Ciclo: 2026-20 
     <br> <br>
-    Informe de Avance 2
+    Informe Final de Proyecto
     <br> <br>
     Startup: HampCoders
     <br> <br>
@@ -36,7 +38,7 @@
 
 </div>
 
-<div align="center"> Noviembre 2026 </div>
+<div align="center"> Diciembre 2026 </div>
 <div style="page-break-after: always;"></div>
 
 ---
@@ -48,7 +50,8 @@
 | Avance 1|16/09/2026|Ivo Machado, Leonardo Prieto, Juan Wang y Jorge Retuerto|Capítulos I–V; investigación, requisitos, diseño e implementación inicial. |
 | Trabajo Parcial|16/10/2026|Ivo Machado, Leonardo Prieto, Juan Wang y Jorge Retuerto|Student Outcome 4 y revisión de requisitos, diseño e implementación. |
 | Avance 2|12/11/2026|Ivo Machado, Leonardo Prieto, Juan Wang y Jorge Retuerto|Student Outcome 4; capítulos VI–VIII, verificación, DevOps y planificación experimental. |
-| Entrega final|01/12/2026|Ivo Machado, Leonardo Prieto, Juan Wang y Jorge Retuerto|Actualización de los capítulos VIII, 8.4 y 8.5 con la ronda piloto y el aprendizaje continuo. |
+| Entrega final|01/12/2026|Ivo Machado, Leonardo Prieto, Juan Wang y Jorge Retuerto|Capítulo VIII, ronda piloto, aprendizaje continuo, pre-lanzamiento y matriz ética. |
+| Revisión del AV1 para entrega final|02/12/2026|HampCoders|Actualización del diseño As-Is, trazabilidad del backlog, evidencia de la API y registro de mejoras. |
 
 <div style="page-break-after: always;"></div>
 ---
@@ -72,6 +75,7 @@ El panel **Contributors** muestra los commits acumulados por integrante: Wuux1 (
 
 ## Contenido
 
+- [Carátula](#caratula)
 - [Registro de Versiones del Informe](#registro-de-versiones-del-informe)
 - [Student Outcome 4](#student-outcome-4)
 - [Capítulo I: Introducción](#capítulo-i-introducción)
@@ -85,14 +89,14 @@ El panel **Contributors** muestra los commits acumulados por integrante: Wuux1 (
       - [1.2.2.2. Lean UX Assumptions](#1222-lean-ux-assumptions)
       - [1.2.2.3. Lean UX Hypothesis Statements](#1223-lean-ux-hypothesis-statements)
       - [1.2.2.4. Lean UX Canvas](#1224-lean-ux-canvas)
-  - [1.3. Segmentos objetivos](#13-segmentos-objetivos)
+  - [1.3. Segmentos objetivo](#13-segmentos-objetivo)
 - [Capítulo II: Requirements Elicitation & Analysis](#capítulo-ii-requirements-elicitation--analysis)
   - [2.1. Competidores](#21-competidores)
     - [2.1.1. Análisis competitivo](#211-análisis-competitivo)
     - [2.1.2. Estrategias y tácticas frente a competidores](#212-estrategias-y-tácticas-frente-a-competidores)
   - [2.2. Entrevistas](#22-entrevistas)
     - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
-    - [2.2.2. Segmentación de entrevistas](#222-segmentación-de-entrevistas)
+    - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
     - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
   - [2.3. Needfinding](#23-needfinding)
     - [2.3.1. User Personas](#231-user-personas)
@@ -229,6 +233,10 @@ El panel **Contributors** muestra los commits acumulados por integrante: Wuux1 (
     - [8.4.2. Re-scored and Re-prioritized Question Backlog](#842-re-scored-and-re-prioritized-question-backlog)
   - [8.5. Continuous Learning](#85-continuous-learning)
     - [8.5.1. Shareback Session Artifacts: Learning Workflow](#851-shareback-session-artifacts-learning-workflow)
+  - [8.6. To-Be Software Platform Pre-launch](#86-to-be-software-platform-pre-launch)
+    - [8.6.1. About-the-Product Intro Video](#861-about-the-product-intro-video)
+    - [8.6.2. Resumen usando Gees FrameWork](#862-resumen-usando-gees-framework)
+    - [8.6.3. Matríz GEES Framework](#863-matríz-gees-framework)
 - [Conclusiones](#conclusiones)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
@@ -570,7 +578,7 @@ La solución considera tres grupos principales de usuarios:
 
 <hr>
 
-## 1.3. Segmentos Objetivos
+## 1.3. Segmentos objetivo
 
 Esta sección caracteriza los segmentos identificados durante el análisis. Los usuarios principales son propietarios de hogares urbanos, responsables de PYMES u oficinas y proveedores certificados de componentes o servicios eléctricos.
 
@@ -801,7 +809,7 @@ Easwaramoorthy y Zarinpoush (2006) presentan la entrevista como una técnica de 
 
 <hr>
 
-### 2.2.2 Segmentación de Entrevistas
+### 2.2.2. Registro de entrevistas
 
 ### Segmento #1: Propietarios de hogares urbanos
 
@@ -1264,7 +1272,7 @@ Este capítulo convierte las necesidades identificadas en requerimientos estruct
 
 Los To-Be Scenario Maps muestran la experiencia esperada de los User Personas una vez incorporada la solución propuesta para cada segmento.
 
-Semgmento 1
+Segmento 1
 <img src="https://i.postimg.cc/QxR9064h/imagen-2025-07-08-205917558.png"/>
 
 Segmento 2
@@ -1278,7 +1286,7 @@ En esta sección se organizan las épicas y las historias de usuario, cada una a
 
 <hr>
 
-# Epics
+### Epics
 
 <table border="1"><tr><th>EpicId<th>Título<th>Descripción<tr><td>EP-01<td>Gestión de Acceso de Usuarios<td>Como usuario, quiero un sistema completo de acceso para registrarme, autenticarme y gestionar mis credenciales de manera segura según mi perfil específico.<tr><td>EP-02<td>Experiencia de Usuario en Procesos de Autenticación<td>Como usuario, quiero tener una experiencia clara y asistida durante los procesos de registro y autenticación para completarlos con éxito y sin frustraciones.<tr><td>EP-03<td>Personalización y Seguridad de la Cuenta<td>Como usuario, quiero tener control sobre la seguridad y la configuración de mi cuenta para proteger mi información y adaptarla a mis necesidades específicas.<tr><td>EP-04<td>Contratación y Seguimiento de Servicios Eléctricos<td>Como propietario o PYME, quiero contratar servicios paso a paso y darles seguimiento, para resolver mis problemas eléctricos de manera estructurada y segura.<tr><td>EP-05<td>Programación y Gestión de Servicios Preventivos<td>Como propietario o PYME, quiero programar mantenimientos preventivos y revisar mi historial de servicios, para garantizar un sistema eléctrico seguro y funcional.<tr><td>EP-06<td>Gestión Operativa de los Proveedores<td>Como proveedor, quiero administrar mi agenda, servicios y pagos, para tener control sobre mis operaciones y oportunidades de negocio.<tr><td>EP-07<td>Funcionalidades de Confianza y Transparencia en el Ecosistema<td>Como usuario, quiero interactuar con un entorno confiable, transparente y claro, para sentirme seguro al contratar servicios, comparar opciones y tomar decisiones informadas.<tr><td>EP-08<td>Navegación en la Landing Page<td>Como visitante, quiero navegar en una Landing page que me brinde información necesaria para tomar una decisión informada.<tr><td>EP-09<td>Gestión de Suscripciones y Pagos (Proveedores)<td>Como proveedor, quiero gestionar mis planes de suscripción, procesar pagos de forma segura y acceder a mi historial de facturación, para mantener mi cuenta activa y funcional.<tr><td>EP-10<td>Gestión de Activos y Recursos<td>Como usuario (propietario o proveedor), quiero registrar y gestionar mis activos relevantes (propiedades, inventario de componentes) para facilitar la operativa del sistema.<tr><td>EP-11<td>Gestión de Servicios Ofrecidos<td>Como técnico, quiero gestionar mi catálogo de servicios ofrecidos, para mantenerlo actualizado y mostrar claramente a los clientes mi oferta y especialidades.<tr><td>EP-12<td>Gestión de Propiedades<td>Como desarrollador, quiero implementar endpoints para registrar, consultar y administrar propiedades de los propietarios, para permitir la selección de ubicación durante la solicitud.<tr><td>EP-13<td>Gestión de Componentes Técnicos<td>Como desarrollador, quiero crear endpoints CRUD para administrar el inventario de componentes eléctricos de los técnicos, para garantizar el stock durante la asignación de servicios.<tr><td>EP-14<td>Asistente de Solicitud de Servicio<td>Como desarrollador, quiero implementar la lógica escalonada del flujo de solicitud del propietario, para validar planes, verificar límites y facilitar la selección guiada.<tr><td>EP-15<td>Evaluación de Servicios Completados<td>Como desarrollador, quiero permitir que los usuarios dejen evaluaciones tras completar un servicio, para alimentar las métricas del sistema y mejorar la calidad del servicio.<tr><th>Story ID<th>User<th>Priority<th>Epic<tr><td>US-01<td>visitante de la landing page<td>Media<td>EP-08<tr><th>Title<td colspan="3">Visualización de Características y Beneficios<tr><th colspan=4>Description<tr><td colspan=4>
 Como un <b>visitante de la landing page</b>, quiero <b>ver claramente las características y beneficios de la plataforma</b>, para así <b>entender cómo puede ayudarme y decidir si registrarme</b>.
