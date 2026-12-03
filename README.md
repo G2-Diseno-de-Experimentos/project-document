@@ -228,6 +228,9 @@ El panel **Contributors** muestra los commits acumulados por integrante: Wuux1 (
       - [8.3.3.4. Implemented To-Be Native-Mobile Application Evidence](#8334-implemented-to-be-native-mobile-application-evidence)
       - [8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence](#8335-implemented-to-be-restful-api-andor-serverless-backend-evidence)
       - [8.3.3.6. Team Collaboration Insights](#8336-team-collaboration-insights)
+    - [8.3.4. To-Be Validation Interviews](#834-to-be-validation-interviews)
+      - [8.3.4.1. Diseño de entrevistas](#8341-diseño-de-entrevistas)
+      - [8.3.4.2. Registro de entrevistas](#8342-registro-de-entrevistas)
   - [8.4. Experiment Aftermath & Analysis](#84-experiment-aftermath--analysis)
     - [8.4.1. Analysis and Interpretation of Results](#841-analysis-and-interpretation-of-results)
     - [8.4.2. Re-scored and Re-prioritized Question Backlog](#842-re-scored-and-re-prioritized-question-backlog)
@@ -4892,6 +4895,33 @@ Durante el ciclo To-Be, el equipo mantuvo el flujo GitFlow (`feature/*` → `dev
 ![Contribuciones del equipo en ElectroLink-Backend](assets/img/cap8/tb2/insights-backend.png)
 
 ![Contribuciones del equipo en Electrolink-Frontend](assets/img/cap8/tb2/insights-frontend.png)
+
+### 8.3.4. To-Be Validation Interviews
+
+La evidencia disponible corresponde a un piloto moderado en la **aplicación web**. Los registros reúnen tareas, comentarios verbales y preguntas de seguimiento de tres participantes identificados como P01, P02 y P03. Las capturas documentan la interacción con el prototipo y los CSV conservan las observaciones. El análisis por variante se presenta en [8.4.1](#841-analysis-and-interpretation-of-results).
+
+#### 8.3.4.1. Diseño de entrevistas
+
+Se propone una entrevista semiestructurada después de las tareas para explorar cómo se interpretan los datos de consumo, las alertas y el historial técnico, y en qué momento se decide solicitar una evaluación profesional. La guía se dirige a propietarios o responsables de PYMEs para las tareas de consumo, alertas y solicitud, y a técnicos electricistas para la revisión del historial. Estos son los perfiles objetivo del diseño.
+
+| Experimento | Pregunta de la guía propuesta | Evidencia a registrar |
+|---|---|---|
+| EC-01 · Consumo | ¿En qué mes hubo mayor consumo y qué información usaste para identificarlo? | Periodo elegido, dato consultado y dudas sobre el selector. |
+| EC-05 · Alertas | ¿Qué entendiste del aviso? ¿Qué información necesitarías para decidir si corresponde pedir una revisión? | Comprensión de la magnitud y la urgencia, utilidad percibida y datos faltantes. |
+| EC-08 · Historial técnico | ¿Qué antecedentes sustentan tu hipótesis y qué primera comprobación segura propondrías? | Antecedente citado, incertidumbre expresada y comprobación sugerida. |
+| EC-12 · Solicitud | ¿Qué harías después de ver la alerta? ¿Qué esperas que ocurra al seleccionar esa opción? | Ruta elegida, expectativa sobre el formulario y resultado observado. |
+
+Para la siguiente ronda, se solicitará consentimiento antes de registrar la sesión y se utilizarán casos ficticios y códigos de participante. El moderador aplicará la misma consigna en ambas variantes, anotará las aclaraciones y registrará el seguimiento verbal después de detener el cronómetro. La guía propuesta formaliza las preguntas para esa ronda. El registro siguiente identifica los comentarios que sí quedaron documentados en el piloto.
+
+#### 8.3.4.2. Registro de entrevistas
+
+| Participante | Tareas y variante documentadas | Observación o comentario registrado | Evidencia |
+|---|---|---|---|
+| P01 | EC-01, Experimental | Identificó noviembre como el mes de mayor consumo en 7 s. El registro conserva la respuesta de la tarea. | [Registro de EC-01](assets/evidence/cap8/registro-piloto.csv) · [Captura](assets/evidence/cap8/ec01-p01-experimental.png). |
+| P02 | EC-01, EC-05, EC-08 y EC-12, Control | Identificó noviembre en 5 s. Pidió ver la variación en kWh. En la revisión técnica expresó dudas sobre la información disponible. Al pulsar «Ir a Solicitudes», esperaba que se abriera un formulario. | [Consumo](assets/evidence/cap8/registro-piloto.csv) · [Alertas](assets/evidence/cap8/registro-ec05.csv) · [Seguimiento técnico](assets/evidence/cap8/registro-ec08-seguimiento.csv) · [Solicitud](assets/evidence/cap8/registro-ec12.csv). |
+| P03 | EC-05, EC-08 y EC-12, Experimental | Interpretó la alerta como un aumento de consumo del 38 %. Citó antecedentes del historial y reconoció incertidumbre sobre la causa. Pulsó «Solicitar evaluación ahora» porque interpretó el aviso como urgente. | [Alertas](assets/evidence/cap8/registro-ec05.csv) · [Seguimiento técnico](assets/evidence/cap8/registro-ec08-seguimiento.csv) · [Solicitud](assets/evidence/cap8/registro-ec12.csv). |
+
+**Evidencia de entrevista pendiente.** Los archivos disponibles incluyen registros de tareas, notas del moderador y capturas. Queda pendiente incorporar fichas de sesión con fecha, duración y perfil, la constancia de consentimiento y las grabaciones o transcripciones completas que se hayan generado y autorizado para el informe. El registro de P01 solo permite acreditar su respuesta en EC-01.
 
 ## 8.4. Experiment Aftermath & Analysis
 
