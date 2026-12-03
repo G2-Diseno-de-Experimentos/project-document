@@ -1,0 +1,64 @@
+@startuml
+title ElectroLink — Clases de operaciones, reportes y calificaciones
+
+class ServiceOperation {
+    - requestId: RequestId
+    - technicianId: TechnicianId
+    - currentStatus: ServiceStatus
+    - startedAt: OffsetDateTime
+    - completedAt: OffsetDateTime
+    + complete(completedAt: OffsetDateTime): void
+    + updateStatus(status: ServiceStatus): void
+}
+
+enum ServiceStatus {
+    PENDING
+    IN_PROGRESS
+    COMPLETED
+    CANCELLED
+}
+
+class Report {
+    - id: Long
+    - requestId: RequestId
+    - reportType: ReportType
+    - description: String
+}
+
+enum ReportType {
+    INCIDENT
+    COMPLETION
+    MAINTENANCE
+    OBSERVATION
+}
+
+class ReportPhoto {
+    - id: ReportPhotoId
+    - reportId: ReportId
+    - url: String
+    + getId(): ReportPhotoId
+}
+
+class Rating {
+    - id: Long
+    - requestId: RequestId
+    - score: Integer
+    - comment: String
+    - raterId: String
+    - technicianId: TechnicianId
+    + updateScore(score: int): void
+    + updateComment(comment: String): void
+}
+
+class Request <<SDP>>
+class Technician <<Profiles>>
+
+ServiceOperation ..> ServiceStatus : currentStatus
+ServiceOperation ..> Request : requestId
+ServiceOperation ..> Technician : technicianId
+Report ..> ReportType : reportType
+Report ..> Request : requestId
+ReportPhoto ..> Report : reportId
+Rating ..> Technician : technicianId
+Rating ..> Request : requestId
+@enduml

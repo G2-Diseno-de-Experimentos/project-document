@@ -1,0 +1,16 @@
+@startuml
+!include <C4/C4_Context.puml>
+
+title ElectroLink — Contexto del sistema (C4)
+LAYOUT_TOP_DOWN()
+LAYOUT_WITH_LEGEND()
+
+Person(owner, "Propietario o responsable de PYME", "Gestiona inmuebles y solicita servicios eléctricos.")
+Person(technician, "Técnico electricista", "Administra su agenda, catálogo e inventario y registra la atención.")
+System(electrolink, "ElectroLink", "Plataforma de gestión de servicios eléctricos con acceso web y móvil.")
+System_Ext(matomo, "Matomo", "Recibe eventos de experimentación del piloto.")
+
+Rel_D(owner, electrolink, "Consulta y solicita servicios")
+Rel_D(technician, electrolink, "Planifica y atiende solicitudes")
+Rel_D(electrolink, matomo, "Envía eventos del piloto")
+@enduml

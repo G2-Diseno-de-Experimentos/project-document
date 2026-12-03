@@ -1,0 +1,117 @@
+@startuml
+title ElectroLink — Clases de identidad, perfiles y activos
+
+class User {
+    - username: String
+    - password: String
+    - roles: Set<Role>
+    + addRole(role: Role): User
+    + addRoles(roles: List<Role>): User
+}
+
+class Role {
+    - id: Long
+    - name: Roles
+    + getStringName(): String
+    {static} + getDefaultRole(): Role
+}
+
+enum Roles {
+    ROLE_HOMEOWNER
+    ROLE_TECHNICIAN
+    ROLE_CLIENT
+}
+
+class Profile {
+    - personName: PersonName
+    - email: EmailAddress
+    - address: StreetAddress
+    - role: Role
+    + assignHomeOwner(homeOwner: HomeOwner): void
+    + assignTechnician(technician: Technician): void
+}
+
+enum "Role" as ProfileRole <<Profiles>> {
+    HOMEOWNER
+    TECHNICIAN
+}
+
+class HomeOwner {
+    - id: Long
+    - additionalInfo: String
+    + updateInfo(newInfo: String): void
+}
+
+class Technician {
+    - id: Long
+    - certificationCode: String
+    + updateCertification(newCode: String): void
+}
+
+class Property {
+    - id: UUID
+    - ownerId: OwnerId
+    - address: Address
+    - region: Region
+    - district: District
+    + update(command: UpdatePropertyCommand): void
+    + deactivate(): void
+}
+
+class PropertyStatus {
+    - id: Long
+    - name: PropertyStatuses
+    + getStringName(): String
+}
+
+enum PropertyStatuses {
+    ACTIVE
+    DEFAULT
+    INACTIVE
+}
+
+class ComponentType {
+    - id: Long
+    - name: String
+    - description: String
+    + update(name: String, description: String): void
+}
+
+class Component {
+    - componentUid: Long
+    - name: String
+    - componentTypeId: Long
+    - isActive: Boolean
+    - version: Long
+    + updateInfo(name: String, description: String): void
+    + deactivate(): void
+}
+
+class TechnicianInventory {
+    - id: UUID
+    - technicianId: Long
+    - stockList: InventoryStockList
+    + addToStock(component: Component, quantity: int, threshold: int): void
+    + removeStockItem(componentId: Long): boolean
+}
+
+class ComponentStock {
+    - id: UUID
+    - quantityAvailable: int
+    - alertThreshold: int
+    + updateQuantity(newQuantity: int): void
+    + increaseQuantity(amount: int): void
+}
+
+User "0..*" -- "0..*" Role : roles
+Role ..> Roles : name
+Profile ..> ProfileRole : role
+Profile "0..1" *-- "0..1" HomeOwner : homeOwner
+Profile "0..1" *-- "0..1" Technician : technician
+Property ..> HomeOwner : ownerId
+PropertyStatus ..> PropertyStatuses : name
+TechnicianInventory ..> Technician : technicianId
+TechnicianInventory "1" *-- "0..*" ComponentStock : stockList
+ComponentStock "0..*" --> "1" Component : component
+Component ..> ComponentType : componentTypeId
+@enduml

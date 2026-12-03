@@ -1941,64 +1941,60 @@ Prototipo de referencia: [ElectroLink en Figma](https://www.figma.com/design/sU4
 
 ## 4.8. Domain-Driven Software Architecture
 
-La arquitectura se organiza por capacidades del negocio: identidad y acceso, perfiles, catálogo, solicitudes, ejecución, suscripciones y notificaciones. Esta separación reduce el acoplamiento y permite que las reglas de negocio evolucionen sin depender de la interfaz.
-
-Los diagramas siguientes utilizan la notación C4: primero muestran el entorno del sistema, luego sus contenedores ejecutables y finalmente los componentes internos del backend.
+ElectroLink utiliza una API REST modular en Spring Boot, organizada por contextos de dominio. Angular consume la API mediante HTTPS y JSON. La landing se publica como sitio estático. La aplicación Flutter incluye flujos con datos locales y un adaptador de eventos para el piloto. Su integración con la API del producto queda pendiente. PostgreSQL en Neon centraliza la persistencia de la API.
 
 ### 4.8.1. Software Architecture Context Diagram
 
-El diagrama de contexto presenta a ElectroLink como un único sistema y señala a sus actores y servicios externos. Los clientes solicitan atenciones, los técnicos administran y ejecutan trabajos, y los administradores supervisan la operación.
+Propietarios y responsables de PYMES gestionan inmuebles y solicitan servicios. Los técnicos administran agenda, catálogo e inventario y registran la ejecución. Matomo recibe eventos de experimentación.
 
-![Diagrama C4 de contexto de ElectroLink](assets/img/cap4/c4/Context-diagram.png)
+![Contexto C4 As-Is de ElectroLink](assets/img/cap4/asis/contexto.svg)
 
 ### 4.8.2. Software Architecture Container Diagrams
 
-El nivel de contenedores distingue la landing page, la aplicación web, la aplicación móvil, la API REST y la base de datos PostgreSQL. La API concentra las reglas de negocio y se integra con pagos, mapas y notificaciones.
+La landing dirige a la aplicación web. La API se despliega en Render mediante Docker y se conecta a Neon mediante JDBC con TLS. La línea discontinua indica la integración de Flutter con la API que queda por realizar.
 
-![Diagrama C4 de contenedores de ElectroLink](assets/img/cap4/c4/Diagrama-contenedores.png)
+![Contenedores C4 As-Is de ElectroLink](assets/img/cap4/asis/contenedores.svg)
 
 ### 4.8.3. Software Architecture Components Diagrams
 
-El nivel de componentes detalla la API. Los controladores reciben solicitudes, los servicios de aplicación coordinan casos de uso, el dominio protege las reglas y los repositorios aíslan la persistencia y las integraciones externas.
+La API separa interfaces REST, servicios de aplicación, modelo de dominio e infraestructura de persistencia. Los controladores reciben los DTO, los servicios coordinan comandos y consultas y los repositorios de Spring Data JPA acceden a PostgreSQL. IAM concentra JWT y el hash de contraseñas con BCrypt. El backend es una sola unidad de despliegue con cinco contextos.
 
-![Diagrama C4 de componentes de ElectroLink](assets/img/cap4/c4/Components-diagram.png)
+![Componentes del backend y dependencias internas](assets/img/cap4/asis/componentes.svg)
+
+[Fuentes editables de los diagramas C4 en VPasCode](docs/diseno-asis.md#diagramas-c4)
 
 ## 4.9. Software Object-Oriented Design
 
-El diseño orientado a objetos representa las entidades y servicios necesarios para gestionar usuarios, propiedades, catálogo, solicitudes, asignaciones, ejecución, pagos y comunicaciones.
-
 ### 4.9.1. Class Diagrams
 
-El modelo mantiene a `ServiceRequest` como eje del proceso de contratación. Una solicitud relaciona al cliente, la propiedad y el servicio; posteriormente puede originar una asignación, ejecución, pago y reseña.
+Las vistas PlantUML usan las clases de la revisión 8f19098. Las líneas continuas muestran asociaciones y composiciones. Las discontinuas representan dependencias por identificador o por tipo.
 
-![Diagrama de clases de ElectroLink](assets/img/cap4/object-design/Diagrama-de-clases.png)
+![Clases de identidad, perfiles y activos](assets/img/cap4/asis/clases-identidad-activos.svg)
+
+![Clases de solicitudes, catálogo y agenda](assets/img/cap4/asis/clases-planificacion.svg)
+
+![Clases de operaciones, reportes y calificaciones](assets/img/cap4/asis/clases-seguimiento.svg)
 
 ### 4.9.2. Class Dictionary
 
-| Clase|Atributos principales|Responsabilidad y relaciones |
+| Contexto | Clases de referencia | Responsabilidad |
 |---|---|---|
-| `User`|id, name, email, role, status|Mantiene la identidad y credenciales; origina los perfiles de cliente o técnico. |
-| `ClientProfile`|phone, address, preferences|Completa los datos del cliente y agrupa sus propiedades y solicitudes. |
-| `ProviderProfile`|bio, rating, availability, verified|Describe al técnico, su reputación y disponibilidad. |
-| `Property`|address, type, description|Identifica el lugar donde se prestará el servicio; pertenece a un cliente. |
-| `ServiceCatalog`|name, category, basePrice|Define los servicios que pueden buscarse y contratarse. |
-| `ServiceRequest`|description, status, scheduledAt, address|Registra la necesidad del cliente y controla su ciclo de vida. |
-| `ServiceAssignment`|acceptedAt, assignmentStatus|Vincula una solicitud aceptada con el técnico responsable. |
-| `ServiceExecution`|startedAt, finishedAt, notes, evidence|Documenta el desarrollo y cierre del trabajo. |
-| `Review`|score, comment, createdAt|Conserva la valoración del cliente después de una atención. |
-| `Subscription`|plan, status, startedAt, expiresAt|Administra el plan y beneficios asociados al técnico. |
-| `PaymentRecord`|amount, currency, status, externalId|Registra el resultado de una operación de pago. |
-| `Notification`|channel, message, status, sentAt|Comunica eventos relevantes a clientes y técnicos. |
+| IAM y Profiles | User, Role, Profile, HomeOwner, Technician | Identidad, roles y datos específicos de cada tipo de perfil. |
+| Assets | Property, PropertyStatus, Component, ComponentType, TechnicianInventory, ComponentStock | Inmuebles, componentes e inventario. |
+| SDP | Request, Bill, Photo, ServiceEntity, Tag, ComponentQuantity, ScheduleAggregate, Schedule | Solicitudes y evidencias, catálogo, restricciones y agenda. |
+| Monitoring | ServiceOperation, Report, ReportPhoto, Rating | Estado de atención, reportes y valoraciones. |
+
 
 ## 4.10. Database Design
 
-La persistencia principal sigue un modelo relacional sobre PostgreSQL. Las claves foráneas conservan la trazabilidad entre usuarios, solicitudes y resultados del servicio; los campos de estado permiten controlar la evolución del proceso sin eliminar su historial.
-
 ### 4.10.1. Relational/Non-Relational Database Diagram
 
-Para el alcance actual se selecciona una base relacional, ya que las operaciones requieren consistencia entre contratación, asignación, ejecución y pago. El modelo puede complementarse en el futuro con almacenamiento especializado para archivos, sin alterar las relaciones centrales.
+El diagrama relacional cubre las **25 tablas y 11 claves foráneas** observadas en el esquema `public` de PostgreSQL en Neon. Se editó y exportó con ERD Editor en Visual Studio Code. Haz clic en la imagen para ampliarla.
 
-![Diagrama de base de datos relacional de ElectroLink](assets/img/cap4/database-design/Database-design.png)
+Nueve tablas aparecen sin líneas porque carecen de claves foráneas entrantes y salientes. Algunos vínculos se representan mediante identificadores, como `reports.request_id` en el modelo de solicitudes. La tabla de referencias por ID detalla estos casos.
+
+[![Diagrama relacional de ElectroLink en PostgreSQL](assets/img/cap4/asis/er-electrolink.svg)](assets/img/cap4/asis/er-electrolink.svg)
+
 
 # Capítulo V: Product Implementation
 

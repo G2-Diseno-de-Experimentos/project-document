@@ -1,0 +1,26 @@
+@startuml
+!include <C4/C4_Component.puml>
+
+title ElectroLink — Componentes de la API REST (C4)
+LAYOUT_TOP_DOWN()
+
+Container(web, "Aplicación web", "Angular · Netlify", "Gestiona solicitudes y trabajo técnico.")
+ContainerDb(postgres, "Base de datos", "PostgreSQL 18 · Neon", "Persiste los datos de ElectroLink.")
+
+Container_Boundary(api, "API REST de ElectroLink") {
+    Component(security, "Seguridad e IAM", "Spring Security", "Valida JWT y aplica las reglas de autorización.")
+    Component(rest, "Interfaces REST", "Controladores y DTO", "Expone los recursos HTTP de cada contexto.")
+    Component(application, "Servicios de aplicación", "Comandos y consultas", "Coordina los casos de uso.")
+    Component(domain, "Modelo de dominio", "Java", "Agrupa IAM, Profiles, Assets, SDP y Monitoring.")
+    Component(persistence, "Infraestructura de persistencia", "Spring Data JPA", "Implementa repositorios y el mapeo relacional.")
+}
+
+Rel_D(web, security, "Envía peticiones", "HTTPS / JSON · JWT")
+Rel_D(security, rest, "Autoriza la petición")
+Rel_D(rest, application, "Invoca casos de uso")
+Rel_D(application, domain, "Aplica reglas del dominio")
+Rel_D(application, persistence, "Consulta y persiste")
+Rel_D(persistence, postgres, "Lee y escribe datos", "JDBC sobre TLS")
+
+SHOW_LEGEND()
+@enduml

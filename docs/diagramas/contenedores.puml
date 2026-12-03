@@ -1,0 +1,33 @@
+@startuml
+!include <C4/C4_Container.puml>
+
+title ElectroLink — Contenedores (C4)
+LAYOUT_TOP_DOWN()
+AddRelTag("pendiente", $lineStyle=DashedLine(), $legendText="Integración pendiente")
+
+Person(owner, "Propietario o responsable de PYME", "Solicita servicios eléctricos.")
+Person(technician, "Técnico electricista", "Gestiona el trabajo técnico.")
+
+System_Boundary(electrolink, "ElectroLink") {
+    Container(landing, "Landing page", "HTML, CSS y JavaScript · GitHub Pages", "Presenta la plataforma y dirige a la aplicación web.")
+    Container(web, "Aplicación web", "Angular · Netlify", "Gestiona solicitudes y trabajo técnico.")
+    Container(mobile, "Aplicación móvil", "Flutter", "Ejecuta los flujos del piloto con datos locales.")
+    Container(api, "API REST", "Spring Boot · Docker · Render", "Expone la autenticación y los casos de uso del producto.")
+    ContainerDb(postgres, "Base de datos", "PostgreSQL 18 · Neon", "Persiste los datos de ElectroLink.")
+}
+
+System_Ext(matomo, "Matomo", "Recibe eventos de experimentación del piloto.")
+
+Rel_D(owner, landing, "Visita", "HTTPS")
+Rel_D(owner, mobile, "Usa")
+Rel_D(technician, web, "Gestiona servicios", "HTTPS")
+Rel_D(landing, web, "Dirige a la aplicación")
+Rel_D(web, api, "Consume los servicios de la API", "HTTPS / JSON · JWT")
+Rel_D(mobile, api, "Integración pendiente", $tags="pendiente")
+Rel_D(api, postgres, "Consulta y persiste", "JDBC sobre TLS")
+Rel(landing, matomo, "Envía eventos web")
+Rel(web, matomo, "Envía eventos del piloto")
+Rel(mobile, matomo, "Envía eventos por HTTP")
+
+SHOW_LEGEND()
+@enduml

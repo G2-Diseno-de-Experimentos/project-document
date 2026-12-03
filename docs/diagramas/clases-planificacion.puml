@@ -1,0 +1,71 @@
+@startuml
+title ElectroLink — Clases de solicitudes, catálogo y agenda
+
+class Request {
+    - clientId: String
+    - technicianId: String
+    - propertyId: String
+    - serviceId: String
+    - problemDescription: String
+    - scheduledDate: LocalDate
+    + updateFrom(resource: CreateRequestResource): void
+}
+
+class Bill {
+    - billingPeriod: String
+    - energyConsumed: double
+    - amountPaid: double
+    - billImageUrl: String
+}
+
+class Photo {
+    - id: Long
+    - photoId: String
+    - url: String
+}
+
+class ServiceEntity {
+    - name: String
+    - basePrice: Double
+    - createdBy: String
+    - policy: Policy
+    - restriction: Restriction
+    + updateFrom(updated: ServiceEntity): void
+}
+
+class Tag {
+    - id: Long
+    - name: String
+}
+
+class ComponentQuantity {
+    - id: Long
+    - componentId: String
+    - quantity: int
+}
+
+class ScheduleAggregate {
+    - technicianId: String
+    - day: String
+    - startTime: String
+    - endTime: String
+    + updateFrom(day: String, startTime: String, endTime: String): void
+}
+
+class Schedule {
+    - technicianId: String
+    - day: String
+    - startTime: String
+    - endTime: String
+    + updateFrom(command: UpdateScheduleCommand): void
+    + updateFrom(resource: UpdateScheduleResource): void
+}
+
+Request "1" *-- "0..1" Bill : bill
+Request "1" *-- "0..*" Photo : photos
+Request ..> ServiceEntity : serviceId
+ServiceEntity "1" *-- "0..*" Tag : tags
+ServiceEntity "1" *-- "0..*" ComponentQuantity : components
+ScheduleAggregate -[hidden]right- Schedule
+Request -[hidden]right- ScheduleAggregate
+@enduml
