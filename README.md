@@ -5302,12 +5302,13 @@ Las referencias empleadas para sustentar la investigación, el diseño de la sol
 
 # Anexos
 
-- Organización Github: https://github.com/G2-Diseno-de-Experimentos
-- Repositorio de la Landing Page: https://github.com/G2-Diseno-de-Experimentos/Landing-Page
-- Repositorio Frontend: https://github.com/G2-Diseno-de-Experimentos/Electrolink-Frontend
-- Repositorio Mobile: https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Mobile
-- Repositorio Backend: https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend
-- Landing Page: https://g2-diseno-de-experimentos.github.io/Landing-Page/
-- Backend: https://electrolink-backend-9u9l.onrender.com/swagger-ui/index.html
-- [Evidencias reproducibles del Capítulo VI – Avance 2](assets/evidence/cap6/av2/README.md).
-- [Informe de TextilFlow, G-0X – Diseño de Experimentos](https://github.com/G-0X-Diseno-de-Experimentos/Docs/blob/main/README.md#614-core-system-tests): referencia de estructura para casos de sistema y análisis estático. Sus resultados no se usaron como evidencia de ElectroLink.
+- Video About the Team (Microsoft Stream) · <https://upcedupe-my.sharepoint.com/personal/u202318609_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202318609_upc_edu_pe%2FDocuments%2FDocuments%2FVideo%20about-the-team.mp4>
+- Organización Github · <https://github.com/G2-Diseno-de-Experimentos>
+- Repositorio de la Landing Page · <https://github.com/G2-Diseno-de-Experimentos/Landing-Page>
+- Repositorio Frontend · <https://github.com/G2-Diseno-de-Experimentos/Electrolink-Frontend>
+- Repositorio Mobile · <https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Mobile>
+- Repositorio Backend · <https://github.com/G2-Diseno-de-Experimentos/ElectroLink-Backend>
+- Landing Page · <https://g2-diseno-de-experimentos.github.io/Landing-Page/>
+- Backend · <https://electrolink-backend-9u9l.onrender.com/swagger-ui/index.html>
+- Evidencias reproducibles del Capítulo VI – Avance 2 · <https://github.com/G2-Diseno-de-Experimentos/project-document/blob/develop/assets/evidence/cap6/av2/README.md>
+- Informe de TextilFlow, G-0X – Diseño de Experimentos. Referencia de estructura para casos de sistema y análisis estático. Sus resultados no se usaron como evidencia de ElectroLink. <https://github.com/G-0X-Diseno-de-Experimentos/Docs/blob/main/README.md#614-core-system-tests>
