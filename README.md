@@ -282,8 +282,9 @@ El panel **Contributors** muestra los commits acumulados por integrante: Wuux1 (
                 <h4 style="margin-top: 20px; margin-bottom: 5px;">Jorge Manuel Retuerto Rodriguez</h4>
                 <p style="font-size: 14px; margin: 0;">
                 - <strong>AV1:</strong> Elaboró las User Personas y la User Task Matrix, desarrolló prototipos web y la guía de estilos, y colaboró en las mejoras y el despliegue del backend.<br>
-                - <strong>TP:</strong> Implementó las pruebas unitarias de los servicios de SDP (solicitudes, horarios y servicios), sus escenarios Karate y la prueba de autenticación de IAM, y configuró las dependencias de pruebas del proyecto (JUnit 5, Mockito y Karate).<br>
+                - <strong>TB1:</strong> Implementó las pruebas unitarias de los servicios de SDP (solicitudes, horarios y servicios), sus escenarios Karate y la prueba de autenticación de IAM, y configuró las dependencias de pruebas del proyecto (JUnit 5, Mockito y Karate).<br>
                 - <strong>AV2:</strong> Desarrolló la planificación de experimentos para la extensión preventiva de ElectroLink, definiendo hipótesis, métricas y criterios de aceptación. Evaluó herramientas de analítica considerando la privacidad de los usuarios e integró Matomo en la Landing Page como prueba técnica de seguimiento. Delimitó el uso responsable de los datos recopilados, diferenciando las interacciones de prueba de los resultados experimentales y evitando presentar alertas de consumo como diagnósticos eléctricos concluyentes.<br>
+                - <strong>TB2:</strong> Elaboró la Matriz de Evaluación Ética y de Impacto de ElectroLink, identificando los riesgos asociados a la seguridad eléctrica, accesibilidad, privacidad de los datos y responsabilidad profesional. Formuló estrategias de mitigación para las funcionalidades preventivas propuestas.<br>
                 </p>
             </td>
             <td style="border: 1px solid #ccc; padding: 10px; vertical-align: top;">
@@ -318,8 +319,9 @@ El panel **Contributors** muestra los commits acumulados por integrante: Wuux1 (
                 <h4 style="margin-top: 20px; margin-bottom: 5px;">Jorge Manuel Retuerto Rodriguez</h4>
                 <p style="font-size: 14px; margin: 0;">
                     - <strong>AV1:</strong> Elaboró las User Personas y la User Task Matrix, desarrolló prototipos web y la guía de estilos, y colaboró en las mejoras y el despliegue del backend.<br>
-                    - <strong>TP:</strong> Verificó con escenarios de prueba el control de acceso por rol en las solicitudes de servicio, que protege la información de clientes y técnicos frente a usos no autorizados (impacto social).<br>
+                    - <strong>TB1:</strong> Verificó con escenarios de prueba el control de acceso por rol en las solicitudes de servicio, que protege la información de clientes y técnicos frente a usos no autorizados (impacto social).<br>
                     - <strong>AV2:</strong> Planificó experimentos para evaluar funcionalidades de monitoreo preventivo del consumo eléctrico, considerando su potencial impacto económico en la identificación de consumos anómalos, ambiental en la gestión eficiente de la energía y social en el acceso a evaluaciones técnicas oportunas. Definió KPIs y métricas de validación, comparó herramientas de analítica según su capacidad, facilidad de uso y privacidad, y verificó la integración inicial de Matomo. Estas actividades permitieron fundamentar decisiones sobre la evolución del producto mediante evidencia medible, sin atribuir beneficios que todavía no han sido validados experimentalmente.<br>
+                  - <strong>TB2:</strong> Desarrolló el resumen de ElectroLink mediante el GEES Framework, analizando las implicaciones globales, económicas, ambientales y sociales de las funcionalidades preventivas propuestas. Evaluó su potencial contribución a la digitalización del sector eléctrico, la optimización de recursos económicos, el consumo responsable de energía y la seguridad de los usuarios. Complementó este análisis mediante la Matriz de Evaluación Ética y de Impacto, identificando los grupos afectados, la magnitud potencial de los riesgos y las estrategias de mitigación necesarias para orientar responsablemente la evolución del producto.<br>
                 </p>
             </td>
             <td style="border: 1px solid #ccc; padding: 10px; vertical-align: top;">
@@ -4346,7 +4348,7 @@ Tarjeta de Experimento 1
 | **Question**|¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas? |
 | **Why**|<ul><li>Evaluar cuantitativa y cualitativamente si el formato visual comparativo acelera y facilita la detección de anomalías frente al uso de tablas de datos numéricos aislados.</li><li>Comprender la comprensión cognitiva de los usuarios ante diferentes esquemas de visualización de métricas eléctricas.</li><li>Optimizar el diseño de la interfaz analítica para reducir la fatiga de lectura y mejorar la toma de decisiones preventivas.</li></ul> |
 | **What**|<ul><li>Implementar una prueba A/B exponiendo a un grupo de usuarios a tablas numéricas convencionales (Variante A) y a otro grupo a gráficos comparativos de consumo (Variante B).</li><li>Registrar métricas analíticas de tiempo medio de respuesta y tasa de acierto en la detección de un pico anómalo insertado en los datos.</li><li>Aplicar encuestas breves de usabilidad y satisfacción tras la interacción con ambas interfaces.</li></ul> |
-| **Hypothesis**|Se espera que la presentación visual de gráficos comparativos reduzca de forma estadísticamente significativa el tiempo de identificación de anomalías y aumente la precisión de los propietarios frente a una tabla convencional. |
+| **Hypothesis**|Se espera que la presentación visual mediante gráficos comparativos reduzca en **al menos un 15 %** el tiempo medio de identificación de variaciones de consumo frente a una tabla convencional, sin disminuir la precisión de las respuestas. |
 
 ---
 
@@ -4357,7 +4359,7 @@ Tarjeta de Experimento 2
 | **Question**|¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones? |
 | **Why**|<ul><li>Descubrir los detonantes comportamentales y psicológicos que motivan el uso recurrente de herramientas de seguimiento energético.</li><li>Comprender si el motor de consulta responde a la optimización de gastos, la prevención de fallas o la curiosidad operativa.</li><li>Alinear las propuestas de valor de la interfaz de usuario con las verdaderas expectativas de consulta del cliente.</li></ul> |
 | **What**|<ul><li>Realizar diarios de uso simulados y entrevistas de seguimiento con usuarios piloto tras interactuar durante una semana con un prototipo de historial de consumo.</li><li>Categorizar las motivaciones expresadas durante las sesiones de retroalimentación según su frecuencia e intensidad emocional.</li><li>Identificar las funcionalidades del historial que generan mayor retención de consulta.</li></ul> |
-| **Hypothesis**|Se espera que el control y reducción del gasto económico mensual constituya el principal motor de consulta periódica para más del 60% de los usuarios, seguido de cerca por el temor a daños imprevistos en equipos. |
+| **Hypothesis**|Se espera que **más del 60 % de los propietarios y responsables de PYMES** identifiquen el control y la reducción del gasto económico mensual como su principal motivación para consultar periódicamente el comportamiento eléctrico de sus instalaciones. |
 
 ---
 
@@ -4368,7 +4370,7 @@ Tarjeta de Experimento 3
 | **Question**|¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES? |
 | **Why**|<ul><li>Identificar los perfiles operativos, de riesgo y de costos que impulsan a un grupo específico a priorizar el monitoreo proactivo frente a la reacción tradicional.</li><li>Segmentar adecuadamente las estrategias de comunicación y comercialización de las nuevas extensiones de servicio.</li><li>Optimizar el enfoque de diseño según las prioridades particulares de hogares versus negocios comerciales.</li></ul> |
 | **What**|<ul><li>Aplicar cuestionarios de segmentación y entrevistas semiestructuradas a una muestra mixta de propietarios residenciales y gestores de PYMES.</li><li>Cruzar las variables de tamaño de la instalación, costos energéticos asumidos e historial de incidencias previas con el nivel de interés manifestado en el monitoreo.</li><li>Analizar estadísticamente qué variables determinan una mayor propensión hacia la prevención.</li></ul> |
-| **Hypothesis**|Se espera demostrar que los responsables de PYMES con costos operativos sensibles presentan un interés de supervisión preventiva un 35% mayor que los propietarios residenciales, impulsados por el riesgo de interrupción de su actividad comercial. |
+| **Hypothesis**|Se espera que los responsables de PYMES con costos operativos sensibles presenten una puntuación media de interés en la supervisión preventiva **al menos un 35 % superior** a la de los propietarios residenciales, debido al riesgo de interrupción de su actividad comercial. |
 
 ---
 
@@ -4379,7 +4381,7 @@ Tarjeta de Experimento 4
 | **Question**|¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico? |
 | **Why**|<ul><li>Identificar los nichos de infraestructura donde la trazabilidad histórica aporta mayor valor preventivo y económico.</li><li>Focalizar los esfuerzos de despliegue inicial de la extensión en aquellos espacios con mayor criticidad operativa.</li><li>Optimizar la comunicación de los casos de uso más exitosos para la plataforma.</li></ul> |
 | **What**|<ul><li>Analizar la correlación entre la complejidad de las instalaciones (viviendas antiguas, talleres artesanales, comercios de alta demanda) y la utilidad percibida del historial mediante paneles de expertos y entrevistas a administradores.</li><li>Evaluar escenarios de riesgo de sobrecarga según el tipo de carga instalada.</li><li>Categorizar las instalaciones según su grado de dependencia del suministro eléctrico continuo.</li></ul> |
-| **Hypothesis**|Se espera que los talleres artesanales y comercios minoristas con maquinaria sensible identifiquen un valor crítico en la información histórica, superando la utilidad percibida en viviendas residenciales estándar. |
+| **Hypothesis**|Se espera que los responsables de talleres artesanales y comercios minoristas con maquinaria sensible otorguen a la información histórica del comportamiento eléctrico una valoración media de utilidad **superior a 4,5 sobre 5**, superando la valoración obtenida en viviendas residenciales estándar. |
 
 ---
 
@@ -4390,7 +4392,7 @@ Tarjeta de Experimento 5
 | **Question**|¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación? |
 | **Why**|<ul><li>Determinar los umbrales de sensibilidad y las circunstancias en las que una notificación automatizada aporta valor real sin generar fatiga de alertas.</li><li>Comprender qué niveles de desviación en el consumo activan una preocupación genuina en propietarios de viviendas y administradores de PYMES.</li><li>Evitar la saturación de notificaciones innecesarias que provoquen el rechazo o desactivación de las alertas de la plataforma.</li></ul> |
 | **What**|<ul><li>Conducir entrevistas en profundidad y sesiones de evaluación con mockups de notificaciones móviles configuradas con diferentes porcentajes de variación (+15%, +30%, +50%).</li><li>Evaluar la percepción de utilidad y urgencia de los usuarios ante diversos escenarios de anomalías energéticas simuladas.</li><li>Identificar el rango de sensibilidad óptimo consensuado por los segmentos evaluados.</li></ul> |
-| **Hypothesis**|Se espera que los usuarios consideren útiles las alertas únicamente cuando el desvío porcentual supera un umbral crítico de su media histórica y se acompaña de una recomendación de acción clara. |
+| **Hypothesis**|Se espera que las alertas acompañadas de información contextual, porcentajes de variación y recomendaciones de acción obtengan una valoración media de utilidad de **al menos 4 sobre 5**, superando a las alertas genéricas sin disminuir la comprensión del mensaje. |
 
 ---
 
@@ -4401,7 +4403,7 @@ Tarjeta de Experimento 6
 | **Question**|¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa? |
 | **Why**|<ul><li>Comprender el modelo mental que emplean los usuarios no técnicos al analizar datos evolutivos de su consumo eléctrico.</li><li>Detectar qué términos, métricas o referencias comparativas facilitan una interpretación correcta sin caer en confusiones.</li><li>Mejorar el diseño de las leyendas explicativas y la interfaz de análisis dentro de la plataforma.</li></ul> |
 | **What**|<ul><li>Conducir sesiones de observación y análisis de protocolos concurrentes (*think-aloud testing*) mientras los usuarios examinan gráficos comparativos históricos.</li><li>Registrar las expresiones, dudas y conclusiones verbalizadas por los participantes al interpretar diferentes variaciones de consumo simuladas.</li><li>Evaluar la precisión de sus deducciones frente a la realidad de los datos presentados.</li></ul> |
-| **Hypothesis**|Se espera que los usuarios dependan principalmente de comparativas directas con el mes anterior y el mismo mes del año previo para interpretar una variación, requiriendo apoyos textuales breves para comprender fluctuaciones porcentuales complejas. |
+| **Hypothesis**|Se espera que **más del 75 % de las respuestas** de los usuarios sean correctas al interpretar variaciones de consumo mediante comparativas con el mes anterior y el mismo periodo del año previo, acompañadas de apoyos textuales breves. |
 
 ---
 
@@ -4412,7 +4414,7 @@ Tarjeta de Experimento 7
 | **Question**|¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones? |
 | **Why**|<ul><li>Definir los patrones de engagement y los momentos de contacto óptimos entre el usuario y las herramientas de seguimiento preventivo.</li><li>Comprender si el registro manual de datos representa una fricción insostenible frente a la necesidad de automatización.</li><li>Calibrar las estrategias de recordatorios y notificaciones de revisión periódica dentro de la aplicación.</li></ul> |
 | **What**|<ul><li>Monitorear la frecuencia voluntaria de acceso a prototipos de seguimiento durante pruebas de campo de dos semanas con usuarios seleccionados.</li><li>Evaluar mediante encuestas de salida la disposición a realizar registros manuales periódicos de lecturas frente a la expectativa de automatización.</li><li>Analizar las tasas de retención de uso de las herramientas preventivas.</li></ul> |
-| **Hypothesis**|Se espera que la mayoría de los usuarios muestren resistencia a realizar registros manuales frecuentes (superiores a una vez por semana), prefiriendo consultas mensuales asociadas a la llegada de sus recibos de servicio eléctrico. |
+| **Hypothesis**|Se espera que las solicitudes de registro manual diario o semanal generen una tasa de abandono **superior al 30 %** durante el periodo de experimentación de dos semanas, mientras que los usuarios manifiesten una mayor preferencia por las consultas mensuales asociadas a sus recibos eléctricos. |
 
 ---
 
@@ -4423,7 +4425,7 @@ Tarjeta de Experimento 8
 | **Question**|¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas? |
 | **Why**|<ul><li>Medir la utilidad operativa del acceso al historial y a los reportes previos de la instalación durante el diagnóstico de una avería.</li><li>Comprender cómo los antecedentes de mantenimiento reducen la incertidumbre técnica antes de la intervención física en campo.</li><li>Validar la propuesta de valor de la plataforma hacia los profesionales del sector eléctrico.</li></ul> |
 | **What**|<ul><li>Simular casos de estudio técnicos con electricistas certificados divididos en dos grupos: un grupo con acceso previo al historial estructurado y un grupo de control sin antecedentes.</li><li>Registrar y comparar el tiempo medio de diagnóstico (*Mean Time to Resolution* - MTTR) y la precisión en la identificación de la causa raíz.</li><li>Recopilar retroalimentación cualitativa sobre la relevancia de los datos suministrados.</li></ul> |
-| **Hypothesis**|Se espera que el acceso previo al historial estructurado de la instalación reduzca el tiempo medio de diagnóstico (*Mean Time to Resolution* - MTTR) de los técnicos electricistas en al menos un 25%. |
+| **Hypothesis**|Se espera que el acceso previo a un historial estructurado de consumo y eventos anteriores reduzca en **al menos un 25 %** el tiempo medio de evaluación técnica inicial de los electricistas, sin disminuir la calidad de sus conclusiones. |
 
 ---
 
@@ -4434,7 +4436,7 @@ Tarjeta de Experimento 9
 | **Question**|¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención? |
 | **Why**|<ul><li>Precintar el alcance y formato de los reportes históricos que deben integrarse en el perfil técnico de cada propiedad o sede.</li><li>Evitar la sobrecarga de datos irrelevantes que entorpezcan la revisión rápida previa a una visita de campo.</li><li>Garantizar que los antecedentes de fallas pasadas, reparaciones y variaciones de consumo se presenten de forma accionable.</li></ul> |
 | **What**|<ul><li>Someter a evaluación tarjetas de prototipo con diferentes niveles de resumen histórico (cronología de eventos, gráficas de picos, bitácoras de técnicos anteriores) ante un panel de electricistas expertos.</li><li>Registrar mediante pruebas de ordenamiento (*card sorting* y entrevistas de priorización) qué datos consideran indispensables para su labor diagnóstica.</li><li>Evaluar el tiempo de asimilación de la información por parte de los profesionales.</li></ul> |
-| **Hypothesis**|Se espera que los técnicos prioricen la visualización de un registro cronológico de reparaciones previas y alertas de sobrecarga recientes por encima de los gráficos globales de consumo histórico detallado. |
+| **Hypothesis**|Se espera que **al menos 7 de cada 10 técnicos electricistas (70 %)** prioricen un registro cronológico de reparaciones previas y alertas recientes por encima de los gráficos globales de consumo histórico como principal fuente de consulta antes de una intervención. |
 
 ---
 
@@ -4445,7 +4447,7 @@ Tarjeta de Experimento 10
 | **Question**|¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican? |
 | **Why**|<ul><li>Evaluar la conveniencia y el atractivo comercial de una vista centralizada o multidestino para la gestión de múltiples locales comerciales.</li><li>Identificar posibles cuellos de botella de usabilidad al consolidar información de diferentes ubicaciones en un solo panel de control.</li><li>Dimensionar el potencial de expansión de la plataforma hacia segmentos corporativos con sucursales múltiples.</li></ul> |
 | **What**|<ul><li>Conducir pruebas de concepto y entrevistas con administradores que operan dos o más sedes comerciales utilizando un prototipo de vista consolidada de instalaciones.</li><li>Evaluar la claridad comparativa entre sedes y registrar las limitaciones de visualización o control reportadas por los participantes.</li><li>Medir la disposición a pagar un valor diferencial por la funcionalidad de gestión multisede.</li></ul> |
-| **Hypothesis**|Se espera que los responsables de múltiples sedes valoren positivamente la vista consolidada para detectar rápidamente anomalías entre locales, identificando como principal limitación la falta de filtros avanzados por tipo de consumo comercial. |
+| **Hypothesis**|Se espera que **más del 80 % de los responsables de PYMES con múltiples sedes** valoren positivamente la utilidad de una vista consolidada para identificar variaciones entre sus instalaciones, señalando la ausencia de filtros avanzados como una de sus principales limitaciones. |
 
 ---
 
@@ -4456,7 +4458,7 @@ Tarjeta de Experimento 11
 | **Question**|¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variación inusual en el comportamiento eléctrico de su instalación? |
 | **Why**|<ul><li>Mapear el recorrido de decisión y los puntos de contacto del usuario cuando surge una sospecha de anomalía en su suministro.</li><li>Identificar en qué momento del proceso de reacción el usuario suele recurrir a soluciones informales o plataformas digitales.</li><li>Diseñar intervenciones de marketing y flujos de soporte en el instante exacto en que se manifiesta la necesidad de ayuda.</li></ul> |
 | **What**|<ul><li>Desarrollar entrevistas retrospectivas y dinámicas de mapeo de recorrido (*customer journey mapping*) con usuarios que hayan enfrentado anomalías eléctricas recientes en sus inmuebles.</li><li>Registrar la secuencia exacta de pasos adoptados (desde la revisión del recibo o tablero hasta la búsqueda de un técnico).</li><li>Detectar puntos de fricción y abandono en la búsqueda de soluciones.</li></ul> |
-| **Hypothesis**|Se espera que ante una variación inusual los propietarios recurran primero a la revisión visual de interruptores o a consultar con conocidos, demorando la búsqueda de un profesional certificado hasta que la falla se torna evidente o persistente. |
+| **Hypothesis**|Se espera que **más del 70 % de los propietarios** recurran inicialmente a revisiones visuales o consultas informales ante una variación inusual del comportamiento eléctrico, antes de solicitar asistencia a un profesional certificado. |
 
 ---
 
@@ -4467,7 +4469,7 @@ Tarjeta de Experimento 12
 | **Question**|¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario? |
 | **Why**|<ul><li>Validar si la integración de un llamado a la acción (CTA) preventivo basado en anomalías estimula la contratación oportuna de servicios en ElectroLink.</li><li>Comprender la conexión mental que hacen los usuarios entre la detección de un riesgo técnico y la necesidad de asistencia especializada.</li><li>Potenciar la conversión cruzada desde las herramientas de monitoreo hacia los servicios correctivos y preventivos de la plataforma.</li></ul> |
 | **What**|<ul><li>Desplegar un prototipo interactivo con flujos de alerta simulados que incluyan un acceso directo (CTA) para solicitar una revisión profesional.</li><li>Medir las tasas de interacción, clics y conversión de los usuarios al enfrentarse a una notificación de variación inusual.</li><li>Analizar el comportamiento del usuario mediante pruebas de usabilidad guiadas en un entorno controlado.</li></ul> |
-| **Hypothesis**|Se espera que al menos el 40% de los usuarios evaluados identifiquen la conexión directa entre la alerta y la solicitud de soporte técnico, ejecutando el flujo de contacto ante una variación inusual simulada. |
+| **Hypothesis**|Se espera que **al menos 4 de cada 10 usuarios (40 %)** expuestos a una alerta con acceso directo a una evaluación profesional inicien el flujo de solicitud de servicio, superando la tasa de inicio obtenida mediante la navegación convencional. |
 
 ---
 
@@ -4478,7 +4480,7 @@ Tarjeta de Experimento 13
 | **Question**|¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones? |
 | **Why**|<ul><li>Equilibrar la riqueza analítica de los datos históricos con la simplicidad visual requerida por un usuario promedio no especializado.</li><li>Evitar la parálisis por análisis o la saturación de información en los paneles de control de la aplicación.</li><li>Determinar las agrupaciones temporales ideales (diaria, semanal, mensual) para la visualización efectiva de tendencias.</li></ul> |
 | **What**|<ul><li>Probar iterativamente interfaces con diferentes niveles de granularidad temporal (desde detalle diario hasta vistas anuales resumidas) en sesiones de prueba con usuarios.</li><li>Medir la claridad de comprensión y la capacidad de aislamiento de anomalías en cada nivel de profundidad visual.</li><li>Recopilar preferencias sobre el grado de detalle preferido para la toma de decisiones cotidianas.</li></ul> |
-| **Hypothesis**|Se espera que una vista agregada por semanas con opción de desglose mensual ofrezca el equilibrio óptimo de detalle, permitiendo a los usuarios identificar variaciones relevantes sin abrumarse con datos diarios excesivos. |
+| **Hypothesis**|Se espera que la presentación de información histórica mediante vistas agregadas por semanas y con opción de desglose mensual permita alcanzar tasas de comprensión y satisfacción **superiores al 85 %**, evitando la sobrecarga de información asociada a las vistas de detalle diario. |
 
 ---
 
@@ -4489,7 +4491,7 @@ Tarjeta de Experimento 14
 | **Question**|¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada? |
 | **Why**|<ul><li>Establecer límites estrictos en los algoritmos de notificación para evitar falsos positivos que alarmen indebidamente al usuario.</li><li>Proteger la confianza en la plataforma asegurando que cada aviso esté respaldado por datos concluyentes y explicaciones comprensibles.</li><li>Reducir el riesgo de abandono de la aplicación motivado por la ansiedad o frustración ante alertas confusas.</li></ul> |
 | **What**|<ul><li>Probar escenarios de alertas generadas por fluctuaciones menores o estacionales ante un grupo de usuarios sin conocimientos técnicos especializados.</li><li>Evaluar el nivel de estrés, confusión o desconfianza generado mediante escalas de percepción cualitativa.</li><li>Recopilar propuestas de redacción y aclaración contextual sugeridas por los participantes para mitigar alarmas falsas.</li></ul> |
-| **Hypothesis**|Se espera que las alertas disparadas por variaciones estacionales normales (como el uso de calefacción o aire acondicionado) sin la debida contextualización generen preocupación injustificada y desconfianza en más del 50% de los usuarios residenciales. |
+| **Hypothesis**|Se espera que las alertas generadas por variaciones estacionales normales, sin información contextual que explique su origen, provoquen preocupación injustificada o desconfianza en **más del 50 % de los usuarios residenciales** evaluados. |
 
 ### Experiment Card of Priority
 
@@ -4628,401 +4630,6 @@ EC-12 — Q12: Solicitud de evaluación profesional desde una alerta
   - **Control de sesgos:** Asignación aleatoria, mismo contenido de alerta, acceso equivalente a las demás funcionalidades y registro separado de clic, inicio y finalización.
   - **Escala de decisión:** Desfavorable: tasa inferior al 30 %. Aceptable: desde 30 % hasta menos del 40 %. Ideal: desde 40 % hasta menos del 50 %. Excelente: 50 % o más. También debe superarse la tasa del control.
   - **Método:** Experimento A/B con prototipo interactivo, telemetría de eventos y análisis de tasas de inicio y finalización del flujo.
-
-## 8.2. Experiment Design
-
-### 8.2.1. Hypotheses
-
-**Experimento EC-01 – Q01: Interpretación del comportamiento eléctrico mediante gráficos comparativos**
-
-* **H1 (Hipótesis alternativa):** Los propietarios de viviendas y responsables de PYMES que consultan gráficos comparativos identifican variaciones en menos tiempo que quienes consultan una tabla. La precisión se controla como métrica secundaria.
-* **H0 (Hipótesis nula):** El tiempo medio de identificación con gráficos es igual o mayor que el tiempo medio con la tabla.
-* **Criterio de evaluación:** Se establece como diferencia mínima de interés una reducción del 15% en el tiempo de identificación, sin disminuir la precisión de las respuestas (umbral de diseño experimental propuesto por el equipo).
-
----
-
-**Experimento EC-02 – Q02: Motivos de consulta periódica del comportamiento eléctrico**
-
-* **H1 (Hipótesis alternativa):** El control y la reducción del gasto económico mensual constituyen el principal detonante que motiva a más del 60% de los propietarios y responsables de PYMES a consultar periódicamente el comportamiento eléctrico de sus instalaciones.
-* **H0 (Hipótesis nula):** La consulta periódica de las instalaciones no está motivada principalmente por el control del gasto económico, sino por factores aleatorios o de simple curiosidad operativa sin patrón definido.
-* **Criterio de evaluación:** Validar mediante diarios de uso simulados y entrevistas que al menos el 60% de los usuarios priorizan la optimización económica frente a otros factores.
-
----
-
-**Experimento EC-03 – Q03: Diferenciación de segmentos en la supervisión preventiva**
-
-* **H1 (Hipótesis alternativa):** Los responsables de PYMES con costos operativos sensibles presentan un interés de supervisión preventiva un 35% mayor que los propietarios residenciales, impulsados por el riesgo de interrupción de su actividad comercial.
-* **H0 (Hipótesis nula):** No existe una diferencia estadísticamente significativa en el nivel de interés ni en la percepción de necesidad de supervisión preventiva entre propietarios residenciales y responsables de PYMES.
-* **Criterio de evaluación:** Analizar estadísticamente las encuestas de segmentación para comprobar una diferencia del 35% en la propensión hacia la prevención a favor de las PYMES.
-
----
-
-**Experimento EC-04 – Q04: Contextos operativos y tipos de instalación para la información histórica**
-
-* **H1 (Hipótesis alternativa):** Los talleres artesanales y comercios minoristas con maquinaria sensible identifican un valor crítico en la información histórica del comportamiento eléctrico, superando la utilidad percibida en viviendas residenciales estándar.
-* **H0 (Hipótesis nula):** La utilidad percibida de la información histórica es homogénea en todos los tipos de instalación, sin que los comercios o talleres presenten una valoración diferencial significativa.
-* **Criterio de evaluación:** Evaluar mediante paneles de expertos y entrevistas si los nichos de alta criticidad otorgan una calificación de utilidad superior a 4.5/5 frente al sector residencial.
-
----
-
-**Experimento EC-05 – Q05: Utilidad de las alertas ante variaciones relevantes**
-
-* **H1 (Hipótesis alternativa):** Los propietarios y responsables de PYMES otorgan una valoración media de utilidad mayor a las alertas con contexto y una acción sugerida que a las alertas genéricas.
-* **H0 (Hipótesis nula):** La valoración media de utilidad de las alertas contextualizadas es igual o menor que la de las alertas genéricas.
-* **Criterio de evaluación:** Comparar las valoraciones de ambas variantes en una escala de 1 a 5. La meta para la variante contextualizada es alcanzar una media de al menos 4 sobre 5 y mantener la comprensión del aviso.
-
----
-
-**Experimento EC-06 – Q06: Interpretación de variaciones con información histórica y comparativa**
-
-* **H1 (Hipótesis alternativa):** Los usuarios interpretan correctamente las variaciones de consumo apoyándose principalmente en comparativas directas con el mes anterior y el mismo periodo del año previo, requiriendo apoyos textuales breves para fluctuaciones complejas.
-* **H0 (Hipótesis nula):** Los usuarios no logran interpretar de manera consistente las variaciones de consumo a partir de la información histórica y comparativa presentada, incurriendo en confusiones sistemáticas.
-* **Criterio de evaluación:** Alcanzar un porcentaje de acierto superior al 75% en las pruebas de interpretación de escenarios de consumo simulados con apoyos textuales.
-
----
-
-**Experimento EC-07 – Q07: Frecuencia y circunstancias de registro o consulta**
-
-* **H1 (Hipótesis alternativa):** Los usuarios muestran resistencia a realizar registros manuales frecuentes (superiores a una vez por semana), prefiriendo consultas mensuales asociadas a la llegada de sus recibos de servicio eléctrico.
-* **H0 (Hipótesis nula):** Los usuarios están dispuestos a realizar registros manuales frecuentes de manera constante sin que se observe una caída en la retención o rechazo al método manual.
-* **Criterio de evaluación:** Registrar tasas de abandono superiores al 30% en pruebas de registro manual diario o semanal frente a la consulta pasiva o automatizada.
-
----
-
-**Experimento EC-08 – Q08: Utilidad del historial eléctrico durante la evaluación técnica**
-
-* **H1 (Hipótesis alternativa):** Los técnicos electricistas que disponen de un historial estructurado de consumo y eventos anteriores realizan una evaluación inicial en menos tiempo que aquellos que no disponen de dicha información.
-* **H0 (Hipótesis nula):** La disponibilidad de un historial estructurado no produce una reducción estadísticamente significativa en el tiempo de evaluación inicial de los técnicos electricistas.
-* **Criterio de evaluación:** Alcanzar una reducción de al menos el 25 % en el tiempo medio de evaluación inicial y mantener la calidad de las conclusiones técnicas. Para una evaluación confirmatoria se propone un nivel de significancia de 0,05.
-
----
-
-**Experimento EC-09 – Q09: Información y nivel de detalle requerido por los técnicos**
-
-* **H1 (Hipótesis alternativa):** Los técnicos electricistas priorizan la visualización de un registro cronológico de reparaciones previas y alertas de sobrecarga recientes por encima de los gráficos globales de consumo histórico detallado.
-* **H0 (Hipótesis nula):** Los técnicos electricistas no muestran una preferencia estadísticamente significativa por el registro cronológico frente a los gráficos globales de consumo.
-* **Criterio de evaluación:** Validar mediante pruebas de priorización (*card sorting*) que al menos el 70% de los técnicos seleccionen el registro cronológico como su herramienta principal de consulta inicial.
-
----
-
-**Experimento EC-10 – Q10: Valor de la vista consolidada para PYMES con múltiples sedes**
-
-* **H1 (Hipótesis alternativa):** Los responsables de múltiples sedes valoran positivamente la vista consolidada para detectar rápidamente anomalías entre locales, identificando como principal limitación la falta de filtros avanzados por tipo de consumo comercial.
-* **H0 (Hipótesis nula):** La vista consolidada no aporta un valor perceptible para los administradores multisede frente al monitoreo individual de cada local.
-* **Criterio de evaluación:** Obtener una valoración de utilidad superior al 80% en las pruebas de concepto con administradores que operan dos o más sedes comerciales.
-
----
-
-**Experimento EC-11 – Q11: Acciones secuenciales de los propietarios ante una variación inusual**
-
-* **H1 (Hipótesis alternativa):** Ante una variación inusual, los propietarios recurren primero a la revisión visual de interruptores o consultas informales, demorando la búsqueda de un profesional certificado hasta que la falla se torna evidente o persistente.
-* **H0 (Hipótesis nula):** Los propietarios buscan asistencia profesional de manera inmediata al primer indicio de variación inusual en su instalación.
-* **Criterio de evaluación:** Mapear mediante entrevistas retrospectivas que más del 70% de los usuarios siguen una secuencia de auto-revisión antes de contactar a un especialista.
-
----
-
-**Experimento EC-12 – Q12: Integración de una solicitud de evaluación profesional**
-
-* **H1 (Hipótesis alternativa):** La incorporación de un acceso directo para solicitar una evaluación profesional desde una alerta o variación identificada incrementa la proporción de usuarios que inicia el flujo de solicitud de un servicio.
-* **H0 (Hipótesis nula):** La incorporación del acceso directo no genera un incremento significativo en la proporción de usuarios que inicia el flujo de solicitud frente a una presentación de la alerta sin dicho acceso.
-* **Criterio de evaluación:** Se establece como expectativa preliminar que al menos el 40% de los usuarios expuestos a la alerta con acceso directo inicie el flujo de solicitud de servicio.
-
----
-
-**Experimento EC-13 – Q13: Nivel de detalle y profundidad histórica para evitar confusiones**
-
-* **H1 (Hipótesis alternativa):** Una vista agregada por semanas con opción de desglose mensual ofrece el equilibrio óptimo de detalle, permitiendo a los usuarios identificar variaciones relevantes sin abrumarse con datos diarios excesivos.
-* **H0 (Hipótesis nula):** El nivel de agregación temporal no influye de forma significativa en la capacidad de comprensión del usuario ni evita la confusión frente a datos detallados.
-* **Criterio de evaluación:** Lograr una tasa de comprensión y satisfacción superior al 85% utilizando vistas semanales/mensuales en las pruebas de usabilidad iterativas.
-
----
-
-**Experimento EC-14 – Q14: Circunstancias en que una alerta resulta contraproducente o innecesaria**
-
-* **H1 (Hipótesis alternativa):** Las alertas disparadas por variaciones estacionales normales (como calefacción o aire acondicionado) sin la debida contextualización generan preocupación injustificada y desconfianza en más del 50% de los usuarios residenciales.
-* **H0 (Hipótesis nula):** Las fluctuaciones estacionales notificadas sin contexto no generan niveles significativos de desconfianza ni preocupación en los usuarios.
-* **Criterio de evaluación:** Registrar niveles de ansiedad o rechazo superiores al 50% mediante escalas de percepción cualitativa ante escenarios de alertas por variaciones estacionales sin contexto.
-
-### 8.2.2. Experiment Measures
-
-**EC-01**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q01 |
-| **Question**|¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas? |
-| **Measure**|Tiempo medio de respuesta (en segundos) y porcentaje de acierto en la identificación de anomalías comparando la variante gráfica frente a la tabla numérica tradicional. |
-
----
-
-**EC-02**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q02 |
-| **Question**|¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones? |
-| **Measure**|Porcentaje de menciones clasificadas por categoría (optimización de costos, prevención de fallas, curiosidad) obtenidas mediante diarios de uso simulados y entrevistas. |
-
----
-
-**EC-03**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q03 |
-| **Question**|¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES? |
-| **Measure**|Diferencia porcentual en la puntuación media de interés preventivo (escala de 1 a 5) y análisis de correlación cruzada con el tamaño y costos operativos del segmento. |
-
----
-
-**EC-04**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q04 |
-| **Question**|¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico? |
-| **Measure**|Calificación promedio de utilidad percibida (escala Likert de 1 a 5) segmentada por tipo de inmueble (vivienda residencial, taller artesanal, comercio minorista). |
-
----
-
-**EC-05**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q05 |
-| **Question**|¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación? |
-| **Measure**|Valoración promedio de utilidad de las alertas (escala de 1 a 5) ante distintos escenarios de umbrales porcentuales de desviación simulados. |
-
----
-
-**EC-06**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q06 |
-| **Question**|¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa? |
-| **Measure**|Tasa de acierto y porcentaje de expresiones de comprensión correcta frente a confusiones durante las pruebas de protocolos concurrentes (*think-aloud*). |
-
----
-
-**EC-07**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q07 |
-| **Question**|¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones? |
-| **Measure**|Tasa de retención de uso voluntario y porcentaje de abandono ante solicitudes de registro manual durante un periodo de prueba de dos semanas. |
-
----
-
-**EC-08**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q08 |
-| **Question**|¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas? |
-| **Measure**|Tiempo medio de evaluación inicial en minutos y puntuación de calidad de las conclusiones en casos simulados con y sin acceso al historial. |
-
----
-
-**EC-09**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q09 |
-| **Question**|¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención? |
-| **Measure**|Porcentaje de preferencias asignadas a cada componente de información (cronología de fallas, gráficos globales, bitácoras) en pruebas de priorización (*card sorting*). |
-
----
-
-**EC-10**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q10 |
-| **Question**|¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican? |
-| **Measure**|Porcentaje de satisfacción y valoración de utilidad con la vista consolidada en administradores con dos o más locales comerciales. |
-
----
-
-**EC-11**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q11 |
-| **Question**|¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variación inusual en el comportamiento eléctrico de su instalación? |
-| **Measure**|Frecuencia y porcentaje de usuarios que ejecutan cada paso secuencial (auto-revisión física vs. contacto con técnico) mapeados mediante entrevistas retrospectivas. |
-
----
-
-**EC-12**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q12 |
-| **Question**|¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario? |
-| **Measure**|Tasa de conversión (porcentaje de usuarios expuestos a la alerta que hacen clic e inician el flujo de solicitud de servicio profesional). |
-
----
-
-**EC-13**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q13 |
-| **Question**|¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones? |
-| **Measure**|Porcentaje de comprensión y claridad reportada por los usuarios evaluando diferentes agrupaciones temporales (diaria, semanal, mensual). |
-
----
-
-**EC-14**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q14 |
-| **Question**|¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada? |
-| **Measure**|Porcentaje de usuarios que manifiestan ansiedad, confusión o desconfianza ante escenarios simulados de alertas por fluctuaciones menores o estacionales. |
-
-### 8.2.3. Conditions
-
-**EC-01**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q01 |
-| **Question**|¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas? |
-| **Condición experimental**|Los usuarios evalúan el historial de consumo mediante una interfaz basada en gráficos comparativos interactivos con desglose temporal. |
-| **Condición de control**|Los usuarios evalúan el mismo conjunto de datos e historial de consumo mediante una presentación convencional de tablas numéricas estáticas. |
-
----
-
-**EC-02**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q02 |
-| **Question**|¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones? |
-| **Condición experimental**|Los usuarios interactúan durante un ciclo completo de dos semanas con un prototipo funcional de seguimiento y alertas de consumo energético. |
-| **Condición de control**|Los usuarios responden a cuestionarios retrospectivos basados en sus experiencias pasadas de consumo sin haber interactuado con el prototipo preventivo. |
-
----
-
-**EC-03**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q03 |
-| **Question**|¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES? |
-| **Condición experimental**|El segmento evaluado corresponde a administradores y responsables de PYMES con instalaciones comerciales e industriales de alta criticidad operativa. |
-| **Condición de control**|El segmento evaluado corresponde exclusivamente a propietarios de viviendas residenciales estándar con consumo doméstico básico. |
-
----
-
-**EC-04**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q04 |
-| **Question**|¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico? |
-| **Condición experimental**|Instalaciones clasificadas con alta sensibilidad operativa y de cargas eléctricas continuas (talleres artesanales y comercios minoristas). |
-| **Condición de control**|Instalaciones clasificadas con baja criticidad y cargas eléctricas estables (viviendas unifamiliares residenciales estándar). |
-
----
-
-**EC-05**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q05 |
-| **Question**|¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación? |
-| **Condición experimental**|Los usuarios reciben notificaciones de alerta enriquecidas con contexto detallado, porcentaje de desviación y una recomendación de acción correctiva clara. |
-| **Condición de control**|Los usuarios reciben notificaciones de alerta genéricas que solo indican la ocurrencia de una anomalía numérica sin contexto ni acciones sugeridas. |
-
----
-
-**EC-06**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q06 |
-| **Question**|¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa? |
-| **Condición experimental**|Los usuarios interpretan los escenarios de variación acompañados de guías contextuales breves y referencias comparativas directas (mes anterior / año previo). |
-| **Condición de control**|Los usuarios interpretan los escenarios de variación únicamente mediante datos métricos aislados sin ayudas visuales ni referencias comparativas guiadas. |
-
----
-
-**EC-07**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q07 |
-| **Question**|¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones? |
-| **Condición experimental**|El sistema exige a los usuarios un registro manual periódico y activo de las lecturas de medidores dentro de la plataforma durante el periodo de prueba. |
-| **Condición de control**|El sistema presenta la información de manera automatizada y pasiva sin requerir ninguna acción de registro manual por parte del usuario. |
-
----
-
-**EC-08**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q08 |
-| **Question**|¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas? |
-| **Condición experimental**|Los técnicos electricistas disponen de acceso previo a un historial estructurado de consumo, picos y reportes de eventos anteriores de la instalación. |
-| **Condición de control**|Los técnicos electricistas realizan la evaluación inicial sin acceso a ningún antecedente histórico ni bitácora previa de la instalación. |
-
----
-
-**EC-09**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q09 |
-| **Question**|¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención? |
-| **Condición experimental**|Los técnicos evalúan prototipos que organizan la información mediante una cronología detallada de reparaciones previas y alertas de sobrecarga recientes. |
-| **Condición de control**|Los técnicos evalúan prototipos que presentan la información únicamente mediante gráficos globales de consumo histórico general sin desglose cronológico. |
-
----
-
-**EC-10**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q10 |
-| **Question**|¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican? |
-| **Condición experimental**|Los administradores con múltiples locales utilizan una vista centralizada y consolidada de todas sus sedes en un único panel de control. |
-| **Condición de control**|Los administradores con múltiples locales deben navegar de forma independiente y aislada por perfiles separados para cada una de sus sedes. |
-
----
-
-**EC-11**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q11 |
-| **Question**|¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variación inusual en el comportamiento eléctrico de su instalación? |
-| **Condición experimental**|Los usuarios enfrentan una simulación de variación inusual con acceso inmediato a herramientas digitales de autodiagnóstico y contacto guiado. |
-| **Condición de control**|Los usuarios enfrentan la misma variación inusual en un entorno tradicional sin herramientas de soporte digital integradas. |
-
----
-
-**EC-12**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q12 |
-| **Question**|¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario? |
-| **Condición experimental**|La notificación de alerta incluye un acceso directo (CTA) integrado que permite iniciar el flujo de contratación de un técnico con un solo clic. |
-| **Condición de control**|La notificación de alerta se presenta de manera informativa sin ningún enlace ni acceso directo para contratar servicios profesionales. |
-
----
-
-**EC-13**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q13 |
-| **Question**|¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones? |
-| **Condición experimental**|Los usuarios interactúan con una interfaz que ofrece agregación temporal flexible basada en vistas semanales con opción de desglose mensual. |
-| **Condición de control**|Los usuarios interactúan con una interfaz rígida que presenta datos diarios detallados y continuos sin opciones de agrupación temporal resumida. |
-
----
-
-**EC-14**
-| Campo|Detalle |
-| :---|:--- |
-| **ID**|Q14 |
-| **Question**|¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada? |
-| **Condición experimental**|Los usuarios reciben alertas generadas por fluctuaciones menores o estacionales acompañadas de explicaciones sobre el clima o uso estacional. |
-| **Condición de control**|Los usuarios reciben las mismas alertas por fluctuaciones menores o estacionales presentadas de forma abrupta y sin ninguna contextualización explicativa. |
-
-### 8.2.4. Scale Calculations and Decisions
-
-La siguiente matriz permitirá evaluar el cumplimiento de las hipótesis relacionadas con las funcionalidades propuestas para la extensión preventiva de ElectroLink. Para ello, se establece una escala de cuatro niveles: **Desfavorable, Aceptable, Ideal y Excelente**, tomando como referencia el valor mínimo y el valor ideal definido para cada experimento.
-
-El nivel **Ideal** comienza en la meta de cada métrica. El umbral **Excelente** equivale a la meta más un 25 %. Los límites de **Aceptable** y **Desfavorable** se indican en la matriz para cada experimento. Para decidir si una variante puede avanzar, se revisarán también sus métricas secundarias.
-
-Los valores establecidos representan criterios de decisión propuestos para la experimentación.
-
-| Scale Calculation|Decision|Desfavorable|Aceptable|Ideal|Excelente |
-| :---|:---|:---:|:---:|:---:|:---: |
-| **EC-01.** Reducción del tiempo medio para identificar una variación con gráficos.|Incorporar gráficos comparativos si se alcanza la meta y se mantiene la precisión.|< 7,5 %|≥ 7,5 % y < 15 %|≥ 15 % y < 18,75 %|≥ 18,75 % |
-| **EC-05.** Valoración media de utilidad de la alerta contextualizada.|Incorporar alertas con contexto si superan al control, alcanzan la meta y mantienen la comprensión.|< 3,5/5|≥ 3,5/5 y < 4/5|≥ 4/5 y < 5/5|5/5 |
-| **EC-08.** Reducción del tiempo medio de evaluación técnica inicial.|Incorporar el historial si se alcanza la meta y se mantiene la calidad de la evaluación.|< 12,5 %|≥ 12,5 % y < 25 %|≥ 25 % y < 31,25 %|≥ 31,25 % |
-| **EC-12.** Tasa de inicio de la solicitud en la variante con acceso directo.|Incorporar el acceso si se alcanza la meta, se supera la tasa del control y se mantiene la finalización.|< 30 %|≥ 30 % y < 40 %|≥ 40 % y < 50 %|≥ 50 % |
 
 ### 8.2.5. Methods Selection
 
@@ -5484,6 +5091,97 @@ El primer *shareback* reúne los [registros de tareas y capturas](assets/evidenc
 
 **Claims a contrastar.** «Los gráficos permiten encontrar antes una variación», «el contexto hace más útil la alerta», «el historial mejora la evaluación técnica» y «un acceso directo facilita pedir una revisión» continúan como afirmaciones por contrastar. El piloto orienta ajustes, pero una persona por variante y las limitaciones indicadas no sustentan una decisión de validación.
 
+## 8.6. To-Be Software Platform Pre-launch
+
+### 8.6.1. About-the-Product Intro Video
+
+Enlace del video: [https://youtu.be/z5KrWLrW3fg](https://youtu.be/z5KrWLrW3fg)
+
+<div align="center">
+<a href="https://postimg.cc/XGJvQYSZ">
+    <img src="https://i.postimg.cc/LXkZ4JxV/To-Be-About-The-Product.png" alt="To-Be-About-The-Product.png" style="width: 50%; max-width: 300px; height: auto; display: block; margin: 0 auto;">
+</a>
+</div>
+
+### 8.6.2. Resumen usando Gees FrameWork
+
+El GEES Framework permite analizar el impacto de ElectroLink desde cuatro dimensiones fundamentales: global (Global), económica (Economic), ambiental (Environmental) y social (Social). Su aplicación nos permite evaluar la evolución de la plataforma desde una perspectiva integral, considerando tanto los beneficios potenciales de las funcionalidades implementadas como las responsabilidades éticas y profesionales asociadas a su desarrollo.
+
+A continuación, se presenta el desrrollo de las dimensiones del GEES Framework, basado en el escenario To-Be de Electrolink y las funcionalidades implementadas.
+
+- Global Impact
+
+ElectroLink contribuye a la digitalización del sector de servicios eléctricos mediante una plataforma que centraliza la información de las instalaciones, facilita el acceso a profesionales especializados e incorpora herramientas orientadas al mantenimiento preventivo.
+
+La incorporación de funcionalidades experimentales en las aplicaciones web y móvil permite ampliar los canales de acceso a la información eléctrica. Asimismo, la integración de herramientas de analítica como Matomo establece una base para la evaluación continua del comportamiento de los usuarios y la toma de decisiones basada en evidencia.
+
+El impacto global de ElectroLink se proyecta hacia la reducción de las barreras de acceso a servicios eléctricos especializados y la promoción de una cultura de prevención. No obstante, su expansión hacia otros mercados deberá considerar las normativas eléctricas locales, las diferencias en infraestructura tecnológica y las necesidades particulares de cada segmento objetivo.
+
+- Economic Impact
+
+ElectroLink busca generar valor económico para propietarios de viviendas, responsables de PYMES y técnicos electricistas mediante herramientas que faciliten la identificación de variaciones de consumo, la evaluación preventiva de instalaciones y la contratación oportuna de servicios especializados.
+
+Los experimentos EC-01, EC-08 y EC-12 establecen objetivos cuantificables relacionados con la eficiencia operativa:
+
+- - Reducir en al menos un 15 % el tiempo medio de identificación de variaciones de consumo mediante gráficos comparativos.
+
+- - Reducir en al menos un 25 % el tiempo medio de evaluación técnica inicial mediante el acceso a historiales estructurados.
+
+- - Conseguir que al menos el 40 % de los usuarios expuestos a una alerta con acceso directo a una evaluación profesional inicien el flujo de solicitud.
+
+Desde la perspectiva de los propietarios y responsables de PYMES, la identificación oportuna de variaciones podría contribuir a reducir gastos asociados a consumos inesperados, reparaciones correctivas e interrupciones operativas. Para los técnicos electricistas, la plataforma representa una oportunidad de ampliar su visibilidad comercial y disponer de información previa que facilite la preparación de sus servicios.
+
+- Environmental Impact
+
+La propuesta preventiva de ElectroLink promueve una gestión más consciente del consumo eléctrico mediante la presentación de historiales, gráficos comparativos y alertas contextualizadas sobre variaciones relevantes en las instalaciones.
+
+El experimento EC-01 aborda la capacidad de los usuarios para identificar variaciones de consumo mediante diferentes formatos de visualización, mientras que el EC-05 evalúa la utilidad y comprensión de alertas acompañadas de información contextual y recomendaciones de acción.
+
+La disponibilidad de estas herramientas podría favorecer la identificación de patrones de consumo ineficientes, promover hábitos responsables y facilitar la adopción de medidas preventivas. Asimismo, el mantenimiento oportuno de las instalaciones podría contribuir a prolongar la vida útil de determinados componentes eléctricos y reducir su reemplazo prematuro.
+
+- Social Impact
+
+ElectroLink busca contribuir al bienestar y la seguridad de los usuarios mediante el acceso a información comprensible sobre sus instalaciones eléctricas y la conexión con profesionales especializados.
+
+Las funcionalidades de monitoreo preventivo pretenden reducir las barreras de conocimiento técnico que enfrentan los propietarios de viviendas y responsables de PYMES, facilitando la interpretación de variaciones de consumo y orientando la toma de decisiones ante situaciones que podrían requerir una evaluación profesional.
+
+El experimento EC-05 busca alcanzar una valoración media de utilidad de al menos 4 sobre 5 mediante alertas contextualizadas, mientras que el EC-12 evalúa si la incorporación de un acceso directo desde la alerta facilita el inicio de una solicitud de evaluación profesional.
+
+Desde una perspectiva ética y profesional, ElectroLink reconoce que las variaciones de consumo no constituyen por sí mismas un diagnóstico concluyente sobre el estado de una instalación eléctrica. Por ello, las alertas deben comunicar información objetiva, evitar generar preocupación injustificada y orientar al usuario hacia una evaluación especializada cuando corresponda.
+
+Asimismo, la plataforma busca promover la formalización de los servicios eléctricos, fortalecer la confianza entre clientes y técnicos y facilitar el acceso a oportunidades laborales dentro del sector.
+
+### 8.6.3. Matríz GEES Framework
+
+| Dimensión     | Aporte de ElectroLink                                                                           | Impacto esperado                                                                      |
+| ------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| Global        | Digitalización de servicios eléctricos y disponibilidad de funcionalidades web y móvil.         | Mayor acceso a servicios especializados y adaptación a diferentes mercados.           |
+| Economic      | Historiales estructurados, gráficos comparativos y acceso directo a evaluaciones profesionales. | Reducción de tiempos operativos, gastos evitables y nuevas oportunidades comerciales. |
+| Environmental | Visualización del consumo eléctrico y alertas contextualizadas.                                 | Uso responsable de la energía y reducción potencial del desperdicio de recursos.      |
+| Social        | Información comprensible, orientación preventiva y acceso a profesionales especializados.       | Mayor confianza, seguridad y accesibilidad a servicios eléctricos.                    |
+
+# Matriz de Evaluación Ética y de Impacto- Reflexión ética y profesional
+
+El desarrollo de ElectroLink implica asumir responsabilidades que trascienden los objetivos técnicos y comerciales del producto. La naturaleza del dominio eléctrico exige especial atención a la seguridad de las personas, la confiabilidad de la información proporcionada y las consecuencias derivadas de decisiones sustentadas en la plataforma.
+
+El equipo reconoce que el seguimiento del consumo eléctrico y la generación de alertas constituyen herramientas de apoyo para la prevención, pero no reemplazan la evaluación realizada por un profesional calificado. Por ello, las funcionalidades propuestas deberán establecer límites claros sobre el alcance de la información presentada y evitar generar interpretaciones que comprometan la seguridad del usuario.
+
+Asimismo, la incorporación de prácticas de experimentación, verificación de software y mejora continua permite identificar riesgos antes de introducir nuevas funcionalidades en el entorno de producción. Los resultados obtenidos durante las pruebas deben comunicarse de manera objetiva, reconociendo sus limitaciones y evitando atribuir a la solución beneficios económicos, sociales o ambientales que todavía no han sido demostrados.
+
+De esta manera, HampCoders reafirma su compromiso con el ejercicio responsable de la ingeniería de software, considerando el bienestar de los usuarios, la transparencia de sus decisiones y las implicaciones globales, económicas, ambientales y sociales de ElectroLink, en concordancia con el Student Outcome 4 de ABET.
+
+La evaluación considera tanto el alcance actual de ElectroLink como las funcionalidades preventivas propuestas para su versión To-Be.
+
+| Dimensión / Criterio a Evaluar | Identificación de Riesgos e Impactos (Positivos y Negativos) | Evaluación del Impacto (¿A quién afecta y cuál es la magnitud?) | Estrategias de Mitigación y Acciones de Diseño |
+|---|---|---|---|
+| **Salud Pública y Seguridad** | **Positivo:** Facilitar el acceso a técnicos electricistas certificados y promover el mantenimiento preventivo de las instalaciones eléctricas. **Negativo:** Una interpretación incorrecta de las alertas de consumo podría generar una falsa sensación de seguridad, preocupación injustificada o motivar intervenciones eléctricas por parte de personas no capacitadas. | **Afectados:** Propietarios de viviendas, responsables de PYMES, técnicos electricistas y ocupantes de las instalaciones. **Magnitud potencial:** Alta, debido a las posibles consecuencias físicas y materiales de una intervención eléctrica inadecuada. | Diferenciar claramente las alertas informativas de los diagnósticos técnicos. Evitar recomendaciones que impliquen intervenciones peligrosas por parte del usuario. Orientar las situaciones de riesgo hacia profesionales calificados y establecer mecanismos de verificación de las credenciales de los técnicos. |
+| **Inclusión y Accesibilidad** | **Positivo:** Facilitar el acceso a información eléctrica y servicios especializados mediante aplicaciones web y móvil. **Negativo:** Las interfaces complejas, las limitaciones de conectividad y la falta de conocimientos técnicos o habilidades digitales podrían excluir a determinados usuarios. | **Afectados:** Adultos mayores, personas con discapacidad, usuarios con conocimientos tecnológicos limitados y personas con acceso restringido a dispositivos o Internet. **Magnitud potencial:** Media-alta, debido a las barreras de acceso que podrían limitar los beneficios de la plataforma. | Diseñar interfaces responsivas, incorporar etiquetas accesibles, utilizar contrastes adecuados y presentar la información eléctrica mediante lenguaje comprensible. Considerar criterios de accesibilidad digital y optimizar el consumo de recursos de las aplicaciones. |
+| **Impacto Social y Cultural** | **Positivo:** Promover una cultura de prevención, fortalecer la confianza entre clientes y técnicos e incentivar la formalización de los servicios eléctricos. **Negativo:** Los sistemas de calificación podrían perjudicar injustamente la reputación de los profesionales mediante comentarios falsos, discriminatorios o carentes de fundamento. | **Afectados:** Técnicos electricistas, propietarios de viviendas, responsables de PYMES y comunidades que utilizan servicios eléctricos. **Magnitud potencial:** Media-alta, debido a las consecuencias sobre la reputación profesional, la confianza y las oportunidades laborales. | Establecer mecanismos de moderación y reporte de comentarios inapropiados. Vincular las calificaciones a servicios efectivamente realizados y permitir que los profesionales respondan ante valoraciones injustificadas. Promover criterios objetivos y transparentes de evaluación. |
+| **Impacto Económico** | **Positivo:** Generar oportunidades comerciales para técnicos electricistas y facilitar la identificación de consumos inesperados y necesidades de mantenimiento preventivo. **Negativo:** Las alertas imprecisas podrían motivar gastos innecesarios en evaluaciones técnicas. Asimismo, condiciones comerciales poco accesibles podrían excluir a profesionales independientes con recursos económicos limitados. | **Afectados:** Propietarios de viviendas, responsables de PYMES y proveedores de servicios eléctricos. **Magnitud potencial:** Media-alta, considerando los posibles gastos evitables y las oportunidades de generación de ingresos. | Presentar condiciones comerciales transparentes y evitar inducir contrataciones innecesarias. Evaluar modelos de suscripción accesibles para profesionales independientes. Comprobar experimentalmente los beneficios económicos antes de utilizarlos como argumentos comerciales. |
+| **Impacto Ambiental (Antrópico)** | **Positivo:** Promover el uso responsable de la energía mediante herramientas de seguimiento del consumo y mantenimiento preventivo. **Negativo:** La infraestructura tecnológica necesaria para operar la plataforma genera consumo energético. Además, recomendaciones incorrectas podrían incentivar el reemplazo innecesario de componentes eléctricos y aumentar la generación de residuos. | **Afectados:** Medio ambiente, comunidades y usuarios de recursos energéticos. **Magnitud potencial:** Media, con posibilidad de aumentar conforme crezca la infraestructura tecnológica y la cantidad de usuarios. | Optimizar las consultas al backend, evitar la recopilación innecesaria de datos y utilizar eficientemente los recursos computacionales. Promover evaluaciones profesionales antes del reemplazo de componentes eléctricos. Definir indicadores que permitan medir el impacto ambiental real de la solución. |
+| **Enfoque Global** | **Positivo:** La naturaleza digital de ElectroLink permite proyectar su adaptación a diferentes regiones y mercados del sector eléctrico. **Negativo:** Las diferencias normativas, culturales, tecnológicas y de certificación profesional podrían generar incompatibilidades al trasladar la solución hacia otros contextos geográficos. Asimismo, el tratamiento de datos personales podría verse afectado por diferentes legislaciones. | **Afectados:** Usuarios, proveedores de servicios eléctricos y organizaciones pertenecientes a distintos contextos geográficos. **Magnitud potencial:** Media-alta, dependiendo del alcance de una futura expansión. | Adaptar los requisitos funcionales y comerciales a las normativas de cada región. Considerar las diferencias en certificaciones profesionales, unidades de medición y necesidades locales. Incorporar mecanismos de protección de datos personales y revisar las obligaciones aplicables antes de expandir la plataforma. |
+| **Revelación de Peligros y Responsabilidad** | **Positivo:** La identificación y comunicación transparente de defectos permite reducir riesgos y fortalecer la confianza en el producto. **Negativo:** Ocultar vulnerabilidades, errores de funcionamiento, limitaciones experimentales o defectos en las alertas podría comprometer la seguridad, privacidad y bienestar de los usuarios. | **Afectados:** Todos los usuarios de ElectroLink, técnicos electricistas y organizaciones que dependan de la plataforma. **Magnitud potencial:** Alta, debido a las posibles consecuencias sobre la integridad de la información y la seguridad de las personas. | Documentar los defectos identificados mediante pruebas y auditorías. Comunicar oportunamente los riesgos relevantes a las partes afectadas y restringir las funcionalidades que representen un peligro hasta implementar las correcciones correspondientes. Mantener transparencia respecto a los resultados experimentales, evitando presentar hipótesis o beneficios esperados como resultados comprobados. |
+
 # Conclusiones
 
 - El desarrollo del proyecto **ElectroLink** demostró la efectividad de integrar el enfoque Lean UX con un riguroso proceso de investigación y análisis de requerimientos. Esto permitió comprender las necesidades críticas del sector eléctrico y consolidar una propuesta de valor sólida que promueve la formalización de servicios, aporta seguridad a los usuarios y genera nuevas oportunidades de negocio para los técnicos certificados.
@@ -5492,11 +5190,11 @@ El primer *shareback* reúne los [registros de tareas y capturas](assets/evidenc
 - La verificación del backend mediante pruebas unitarias con JUnit 5 y Mockito, pruebas de integración con Karate contra la API real y escenarios de comportamiento escritos en Gherkin permitió validar las reglas de negocio de los bounded contexts y detectar defectos que las pruebas aisladas no revelaban, como errores de consulta y de persistencia del inventario. Estos defectos se corrigieron antes de su integración.
 - El pipeline de Jenkins compila, valida el estilo con Checkstyle, ejecuta las pruebas, controla la cobertura con JaCoCo y empaqueta la aplicación al detectar cambios en `main`. Las integraciones HTTP se validan por separado sobre `develop` antes de integrar a `main`.
 
-**Avance 2.** En la revisión del 10/11/2026 se aprobaron 59 escenarios HTTP de Karate y tres de cinco casos de sistema. La prueba web encontró un problema de navegación hacia el registro y otro de separación de datos entre propietarios, aun con las suites de integración aprobadas. Se prioriza corregir la titularidad de propiedades antes de ampliar el uso del sistema y repetir los casos afectados. El análisis estático aporta una línea base de calidad, no una certificación de seguridad. La ejecución móvil sigue pendiente.
+- **Avance 2.** En la revisión del 10/11/2026 se aprobaron 59 escenarios HTTP de Karate y tres de cinco casos de sistema. La prueba web encontró un problema de navegación hacia el registro y otro de separación de datos entre propietarios, aun con las suites de integración aprobadas. Se prioriza corregir la titularidad de propiedades antes de ampliar el uso del sistema y repetir los casos afectados. El análisis estático aporta una línea base de calidad, no una certificación de seguridad. La ejecución móvil sigue pendiente.
 
-Jenkins dejó evidencia de la compilación, las pruebas, la cobertura y la aprobación local de la imagen candidata. Render publicó el backend y el equipo verificó la carga de Swagger. El monitoreo local registró la disponibilidad HTTP y la recepción de alertas de prueba. Para que la aprobación controle la publicación, queda pendiente vincularla al despliegue de Render.
+- Jenkins dejó evidencia de la compilación, las pruebas, la cobertura y la aprobación local de la imagen candidata. Render publicó el backend y el equipo verificó la carga de Swagger. El monitoreo local registró la disponibilidad HTTP y la recepción de alertas de prueba. Para que la aprobación controle la publicación, queda pendiente vincularla al despliegue de Render.
 
-El equipo priorizó cuatro hipótesis para evaluar la gestión preventiva del consumo. El primer sprint experimental propone implementar los gráficos comparativos y las alertas contextualizadas. La prueba de Matomo en la landing confirmó la recepción de un evento. La instrumentación en web y móvil, la ejecución con participantes y la evaluación de los KPIs quedan pendientes.
+- El equipo priorizó cuatro hipótesis para evaluar la gestión preventiva del consumo. El primer sprint experimental propone implementar los gráficos comparativos y las alertas contextualizadas. La prueba de Matomo en la landing confirmó la recepción de un evento. La instrumentación en web y móvil, la ejecución con participantes y la evaluación de los KPIs quedan pendientes.
 
 # Bibliografía
 
