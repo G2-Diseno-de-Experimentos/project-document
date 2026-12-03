@@ -2077,8 +2077,6 @@ La API separa interfaces REST, servicios de aplicación, modelo de dominio e inf
 
 ![Componentes del backend y dependencias internas](assets/img/cap4/asis/componentes.svg)
 
-[Fuentes editables de los diagramas C4 en VPasCode](docs/diseno-asis.md#diagramas-c4)
-
 ## 4.9. Software Object-Oriented Design
 
 ### 4.9.1. Class Diagrams
@@ -5023,8 +5021,6 @@ Para la siguiente ronda, se solicitará consentimiento antes de registrar la ses
 | P01 | EC-01, Experimental | Identificó noviembre como el mes de mayor consumo en 7 s. El registro conserva la respuesta de la tarea. | [Registro de EC-01](assets/evidence/cap8/registro-piloto.csv) · [Captura](assets/evidence/cap8/ec01-p01-experimental.png). |
 | P02 | EC-01, EC-05, EC-08 y EC-12, Control | Identificó noviembre en 5 s. Pidió ver la variación en kWh. En la revisión técnica expresó dudas sobre la información disponible. Al pulsar «Ir a Solicitudes», esperaba que se abriera un formulario. | [Consumo](assets/evidence/cap8/registro-piloto.csv) · [Alertas](assets/evidence/cap8/registro-ec05.csv) · [Seguimiento técnico](assets/evidence/cap8/registro-ec08-seguimiento.csv) · [Solicitud](assets/evidence/cap8/registro-ec12.csv). |
 | P03 | EC-05, EC-08 y EC-12, Experimental | Interpretó la alerta como un aumento de consumo del 38 %. Citó antecedentes del historial y reconoció incertidumbre sobre la causa. Pulsó «Solicitar evaluación ahora» porque interpretó el aviso como urgente. | [Alertas](assets/evidence/cap8/registro-ec05.csv) · [Seguimiento técnico](assets/evidence/cap8/registro-ec08-seguimiento.csv) · [Solicitud](assets/evidence/cap8/registro-ec12.csv). |
-
-**Evidencia de entrevista pendiente.** Los archivos disponibles incluyen registros de tareas, notas del moderador y capturas. Queda pendiente incorporar fichas de sesión con fecha, duración y perfil, la constancia de consentimiento y las grabaciones o transcripciones completas que se hayan generado y autorizado para el informe. El registro de P01 solo permite acreditar su respuesta en EC-01.
 
 ## 8.4. Experiment Aftermath & Analysis
 
