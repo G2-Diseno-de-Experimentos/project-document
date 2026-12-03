@@ -4513,6 +4513,8 @@ EC-01 — Q01: Interpretación del consumo mediante gráficos comparativos
 
 - **Hipótesis (Hypothesis):** Los usuarios que consultan gráficos comparativos identificarán variaciones de consumo en menos tiempo que quienes utilizan tablas convencionales, alcanzando una reducción mínima del 15 % sin disminuir la precisión.
 
+- **H0 (Hipótesis nula):** El tiempo medio de identificación con gráficos es igual o mayor que el tiempo medio con la tabla.
+
 **Reverso (Reverse Side)**
 
 - **Medidas (Measures):**
@@ -4545,6 +4547,8 @@ EC-05 — Q05: Utilidad de las alertas contextualizadas
 - **Lo Más Simple Útil (What):** Presentar dos versiones de una alerta simulada: una genérica y otra con porcentaje de variación, información comparativa y una acción sugerida. Solicitar a los participantes que valoren su utilidad y expliquen qué interpretaron.
 
 - **Hipótesis (Hypothesis):** Los usuarios valorarán más positivamente las alertas contextualizadas que las alertas genéricas. Se espera una utilidad media de al menos 4 sobre 5, sin perjudicar la comprensión del mensaje.
+
+- **H0 (Hipótesis nula):** La valoración media de utilidad de las alertas contextualizadas es igual o menor que la de las alertas genéricas.
 
 **Reverso (Reverse Side)**
 
@@ -4579,6 +4583,8 @@ EC-08 — Q08: Historial eléctrico para evaluación técnica
 
 - **Hipótesis (Hypothesis):** Los técnicos con acceso al historial estructurado realizarán la evaluación inicial en menos tiempo, con una reducción mínima esperada del 25 %, manteniendo la calidad de sus conclusiones.
 
+- **H0 (Hipótesis nula):** La disponibilidad de un historial estructurado no produce una reducción estadísticamente significativa en el tiempo de evaluación inicial de los técnicos electricistas.
+
 **Reverso (Reverse Side)**
 
 - **Medidas (Measures):**
@@ -4611,6 +4617,8 @@ EC-12 — Q12: Solicitud de evaluación profesional desde una alerta
 - **Lo Más Simple Útil (What):** Crear dos variantes de una alerta simulada. La primera permitirá acceder a la solicitud mediante la navegación habitual de ElectroLink. La segunda incorporará un botón directo para solicitar una evaluación profesional desde la propia alerta.
 
 - **Hipótesis (Hypothesis):** Incorporar un acceso directo desde la alerta incrementará la proporción de usuarios que inicia el flujo de solicitud, con una meta preliminar de al menos el 40 % de los participantes expuestos a la variante experimental.
+
+- **H0 (Hipótesis nula):** La incorporación del acceso directo no genera un incremento significativo en la proporción de usuarios que inicia el flujo de solicitud frente a una presentación de la alerta sin dicho acceso.
 
 **Reverso (Reverse Side)**
 
