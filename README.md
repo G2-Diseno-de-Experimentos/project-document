@@ -5010,7 +5010,7 @@ Durante el ciclo To-Be, el equipo mantuvo el flujo GitFlow (`feature/*` → `dev
 
 ### 8.3.4. To-Be Validation Interviews
 
-La evidencia disponible corresponde a un piloto moderado en la **aplicación web**. Los registros reúnen tareas, comentarios verbales y preguntas de seguimiento de tres participantes identificados como P01, P02 y P03. Las capturas documentan la interacción con el prototipo y los CSV conservan las observaciones. El análisis por variante se presenta en [8.4.1](#841-analysis-and-interpretation-of-results).
+El registro reúne la evidencia de un piloto moderado en la **aplicación web** y una entrevista de validación grabada. Las capturas y los CSV del piloto documentan las tareas, los comentarios verbales y las preguntas de seguimiento de P01, P02 y P03. El análisis por variante se presenta en [8.4.1](#841-analysis-and-interpretation-of-results).
 
 #### 8.3.4.1. Diseño de entrevistas
 
@@ -5023,7 +5023,7 @@ Se propone una entrevista semiestructurada después de las tareas para explorar 
 | EC-08 · Historial técnico | ¿Qué antecedentes sustentan tu hipótesis y qué primera comprobación segura propondrías? | Antecedente citado, incertidumbre expresada y comprobación sugerida. |
 | EC-12 · Solicitud | ¿Qué harías después de ver la alerta? ¿Qué esperas que ocurra al seleccionar esa opción? | Ruta elegida, expectativa sobre el formulario y resultado observado. |
 
-Para la siguiente ronda, se solicitará consentimiento antes de registrar la sesión y se utilizarán casos ficticios y códigos de participante. El moderador aplicará la misma consigna en ambas variantes, anotará las aclaraciones y registrará el seguimiento verbal después de detener el cronómetro. La guía propuesta formaliza las preguntas para esa ronda. El registro siguiente identifica los comentarios que sí quedaron documentados en el piloto.
+Para la siguiente ronda, se solicitará consentimiento antes de registrar la sesión y se utilizarán casos ficticios y códigos de participante. El moderador aplicará la misma consigna en ambas variantes, anotará las aclaraciones y registrará el seguimiento verbal después de detener el cronómetro. La guía propuesta formaliza las preguntas para esa ronda.
 
 #### 8.3.4.2. Registro de entrevistas
 
@@ -5032,6 +5032,21 @@ Para la siguiente ronda, se solicitará consentimiento antes de registrar la ses
 | P01 | EC-01, Experimental | Identificó noviembre como el mes de mayor consumo en 7 s. El registro conserva la respuesta de la tarea. | [Registro de EC-01](assets/evidence/cap8/registro-piloto.csv) · [Captura](assets/evidence/cap8/ec01-p01-experimental.png). |
 | P02 | EC-01, EC-05, EC-08 y EC-12, Control | Identificó noviembre en 5 s. Pidió ver la variación en kWh. En la revisión técnica expresó dudas sobre la información disponible. Al pulsar «Ir a Solicitudes», esperaba que se abriera un formulario. | [Consumo](assets/evidence/cap8/registro-piloto.csv) · [Alertas](assets/evidence/cap8/registro-ec05.csv) · [Seguimiento técnico](assets/evidence/cap8/registro-ec08-seguimiento.csv) · [Solicitud](assets/evidence/cap8/registro-ec12.csv). |
 | P03 | EC-05, EC-08 y EC-12, Experimental | Interpretó la alerta como un aumento de consumo del 38 %. Citó antecedentes del historial y reconoció incertidumbre sobre la causa. Pulsó «Solicitar evaluación ahora» porque interpretó el aviso como urgente. | [Alertas](assets/evidence/cap8/registro-ec05.csv) · [Seguimiento técnico](assets/evidence/cap8/registro-ec08-seguimiento.csv) · [Solicitud](assets/evidence/cap8/registro-ec12.csv). |
+
+#### Entrevista de validación To-Be n.º 1
+
+**Entrevista:** To-Be Interview N1
+
+- **Perfil:** Trabajador del rubro eléctrico.
+- **Link:** <https://youtu.be/O5Z_GqWXeYA>
+- **Inicia en:** 0:02.
+- **Duración del video:** 3:23.
+
+![Captura de la videollamada de validación To-Be en el segundo 0:13](assets/img/cap8/tb2/entrevista-validacion-to-be-01.jpg)
+
+**Resumen**
+
+Al revisar el panel experimental, el participante señaló noviembre como el mes con una variación anormal (EC-01). Calificó la utilidad de la alerta con 5/5 y explicó que la comparación entre meses le ayudaba a reconocer cambios en el consumo (EC-05). En la revisión del historial se destacaron las fechas y los sucesos que sustentaban la solicitud de revisión (EC-08). Al cierre, el participante indicó que solicitaría una evaluación desde el mismo panel (EC-12).
 
 ## 8.4. Experiment Aftermath & Analysis
 
