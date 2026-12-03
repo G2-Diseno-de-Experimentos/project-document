@@ -3719,8 +3719,8 @@ La integración continua del backend de ElectroLink se implementó con un pipeli
 | **JUnit 5, Mockito y AssertJ**|JUnit 5, Mockito 5.19|Pruebas unitarias de entidades y servicios de los bounded contexts |
 | **JaCoCo**|jacoco-maven-plugin 0.8.15|Medición de la cobertura de líneas y validación de un mínimo de 30 % |
 | **JUnit plugin**|Plugin de Jenkins|Publicación del reporte de pruebas de cada build |
-| **SonarQube Community**|26.11 (imagen Docker `sonarqube:community`)|Análisis estático de calidad y seguridad, con el Quality Gate *Sonar way*. Se ejecuta en otro contenedor, en la misma red de Docker que Jenkins |
-| **SonarQube Scanner**|Plugin de Jenkins 2.19.0 y sonar-maven-plugin 5.8.0.7211|Paso `withSonarQubeEnv`, que entrega a Maven la URL del servidor y el token guardado como credencial (`sonarqube-token`) |
+| **SonarQube LTS Community**|9.9.8 LTS (imagen Docker `sonarqube:lts-community`)|Análisis estático de calidad y seguridad, con el Quality Gate *Sonar way*. Se ejecuta en el contenedor `sonarqube-server` dentro de la red compartida `upc-net` junto con `jenkins-master` |
+| **SonarQube Scanner**|Plugin de Jenkins 2.19.0 y sonar-maven-plugin 5.8.0.7211|Paso `withSonarQubeEnv('MiSonarServer')`, que entrega a Maven la URL del servidor (`http://sonarqube-server:9000`) y el token guardado como credencial (`sonarqube-token-id`) |
 
 **Prácticas aplicadas**
 
@@ -3735,7 +3735,7 @@ La integración continua del backend de ElectroLink se implementó con un pipeli
 | **Detener la línea ante fallos**|Si una etapa falla, las siguientes no se ejecutan y el build queda en rojo. |
 | **Separación entre pruebas unitarias y de integración**|En la etapa de pruebas solo se ejecutan las pruebas unitarias, que usan mocks y no requieren servicios externos. Las pruebas de integración (clases `*IT` y el runner global de Karate) necesitan la API y PostgreSQL en ejecución, por lo que se ejecutan fuera del pipeline (sección 6.1.2). |
 | **Umbral de calidad**|JaCoCo exige al menos 30 % de cobertura de líneas; si la cobertura baja de ese valor, el build falla. |
-| **Quality Gate en el pipeline**|La etapa *SonarQube Analysis* ejecuta el escáner con `sonar.qualitygate.wait=true`: espera el resultado del Quality Gate *Sonar way* y detiene el build si no se cumple. Se usa esta opción en lugar de `waitForQualityGate` porque SonarQube rechaza webhooks hacia direcciones internas como la del contenedor de Jenkins. |
+| **Quality Gate en el pipeline**|La etapa *SonarQube Analysis* envía el escaneo a `MiSonarServer` y espera la respuesta asíncrona del Quality Gate *Sonar way* mediante el webhook **`Jenkins-CI-Webhook`** (`http://jenkins-master:9089/sonarqube-webhook/`) y `waitForQualityGate()`, deteniendo el build si el estado es distinto de `OK`. |
 | **Publicación de evidencias**|El bloque `post` publica el reporte de JUnit y archiva el reporte de cobertura, el resultado de Checkstyle y el `.jar` generado. |
 | **Ejecución del pipeline**|Jenkins se ejecuta en un entorno local y no puede recibir *webhooks* de GitHub, por eso usa *polling*. Un cambio en `main` inicia el pipeline en dos minutos como máximo. *Construir ahora* sigue disponible para ejecuciones manuales. |
 
@@ -3810,11 +3810,19 @@ pipeline {
 
     stage('SonarQube Analysis') {
       steps {
-        // Server URL and token come from the 'SonarQube' server configured in Jenkins.
-        // sonar.qualitygate.wait makes the scanner fail the build if the Quality Gate fails.
-        withSonarQubeEnv('SonarQube') {
+        // Server URL and token come from the 'MiSonarServer' server configured in Jenkins.
+        withSonarQubeEnv('MiSonarServer') {
           withMaven(maven: 'MAVEN_3_9', options: [junitPublisher(disabled: true)]) {
-            sh 'mvn -B org.sonarsource.scanner.maven:sonar-maven-plugin:5.8.0.7211:sonar -Dsonar.projectKey=electrolink-backend -Dsonar.projectName=ElectroLink-Backend -Dsonar.coverage.jacoco.xmlReportPaths=target/site/jacoco/jacoco.xml -Dsonar.qualitygate.wait=true -Dsonar.qualitygate.timeout=300'
+            sh 'mvn -B org.sonarsource.scanner.maven:sonar-maven-plugin:5.8.0.7211:sonar -Dsonar.projectKey=electrolink-backend -Dsonar.projectName=ElectroLink-Backend -Dsonar.coverage.jacoco.xmlReportPaths=target/site/jacoco/jacoco.xml'
+          }
+        }
+        // Wait for the SonarQube webhook notification ('Jenkins-CI-Webhook') with the Quality Gate result.
+        script {
+          timeout(time: 10, unit: 'MINUTES') {
+            def qg = waitForQualityGate()
+            if (qg.status != 'OK') {
+              error "Pipeline stopped because SonarQube Quality Gate failed. Status: ${qg.status}"
+            }
           }
         }
       }
@@ -3831,6 +3839,7 @@ pipeline {
     // Delivery stages, described in 7.2.2
     stage('Build Docker Image') { ... }
     stage('Approve Delivery') { ... }
+    stage('Publish Docker Image') { ... }
   }
 
   post {
@@ -3887,44 +3896,44 @@ Las capturas de esta sección corresponden al build #5, que se ejecutó sobre el
 
 <img src="assets/img/cap7/jenkins-artifacts.jpg" width="700"/>
 
-**Análisis estático con SonarQube: build #14**
+**Análisis estático con SonarQube LTS: build #4**
 
-La etapa *SonarQube Analysis* se agregó después de *Validate Test Coverage*, para que el análisis incluya el reporte de JaCoCo. Jenkins se conecta con el servidor `SonarQube` (`http://sonarqube:9000`) mediante el token guardado como credencial:
+Para la entrega final se migró la instancia inicial de `sonarqube:community` al contenedor estándar **`sonarqube:lts-community` (v9.9.8 LTS)** bajo la red compartida `upc-net`. La etapa *SonarQube Analysis* se conecta al servidor **`MiSonarServer`** (`http://sonarqube-server:9000`) usando la credencial `sonarqube-token-id`:
 
 <img src="assets/img/cap7/jenkins-sonarqube-server.png" width="700"/>
 
-El build #14 se inició solo al integrar en `main` el commit `ci: add SonarQube analysis stage with quality gate` (`4d56227`). El escáner analizó 317 archivos fuente y 32 de prueba, importó el reporte de JaCoCo y esperó el resultado del Quality Gate: **`QUALITY GATE STATUS: PASSED`**.
+El build #4 de `main` integró la configuración LTS junto con las correcciones de seguridad y confiabilidad (`8790184`, `f086677`, `8f19098`). El escáner envió el reporte con cobertura de JaCoCo y `waitForQualityGate()` recibió la confirmación asíncrona del webhook **`Jenkins-CI-Webhook`** (HTTP `200`): **`Quality gate is 'OK'`**.
 
 <img src="assets/img/cap7/jenkins-sonar-quality-gate-log.png" width="700"/>
 
-El pipeline terminó en verde en 1 minuto y 47 segundos. *SonarQube Analysis* tardó 24 segundos:
+El pipeline completo terminó en verde en 1 minuto y 42 segundos, incluyendo *SonarQube Analysis* (27 s), construcción multiplataforma `linux/amd64` y publicación aprobada en Docker Hub:
 
 <img src="assets/img/cap7/jenkins-sonar-stages-success.png" width="700"/>
 
-El panel del proyecto `electrolink-backend` en SonarQube resume el análisis del código completo:
+El panel del proyecto `ElectroLink-Backend` en **SonarQube 9.9.8 LTS** confirma el estado **Passed** con **0 vulnerabilidades** y **0 *security hotspots*** sobre el código completo (`Overall Code`):
 
 <img src="assets/img/cap7/sonarqube-dashboard.png" width="700"/>
 
 | Métrica|Resultado |
 |---|---|
 | Quality Gate (*Sonar way*)|**Passed** |
-| Líneas de código|6 505 |
-| Cobertura|30,9 % |
-| Duplicación|0,3 % |
-| Seguridad|2 *issues* abiertos (calificación D) |
-| Confiabilidad|1 *issue* abierto (calificación C) |
-| Mantenibilidad|0 *issues* (calificación A) |
-| *Security Hotspots*|0 |
+| Líneas de código analizadas|6,5k (2k líneas por cubrir) |
+| Cobertura|30,9 % (125 pruebas unitarias) |
+| Duplicación|0,3 % (2 bloques duplicados) |
+| Vulnerabilidades (Seguridad)|**0** (calificación **A**) |
+| *Security Hotspots*|**0** (calificación **A**) |
+| *Bugs* (Confiabilidad)|2 (calificación C) |
+| *Code Smells* (Mantenibilidad)|213 (deuda 2d, calificación **A**) |
 
-El Quality Gate *Sonar way* evalúa el código nuevo. Como este fue el primer análisis del proyecto, no había un período de código nuevo y la puerta resultó aprobada aunque el código completo tiene tres *issues*:
+En el análisis previo de AV2 (`sonarqube:community`) se habían detectado dos hallazgos accionables (`java:S5122` por `@CrossOrigin(origins = "*")` en `ProfilesController` y `java:S8786` por una expresión regular en `AssetsApiSupport`). Ambos fueron corregidos en el ciclo final (`8790184`), por lo que la vista de *Issues* en SonarQube LTS registra **0 vulnerabilidades**, **0 bloqueadores** y **215 hallazgos** restantes (2 *bugs* y 213 *code smells* de estilo/imports sin uso):
 
 <img src="assets/img/cap7/sonarqube-issues.png" width="700"/>
 
-| Regla|Ubicación|Hallazgo|Valoración y acción |
+| Regla / Estado|Ubicación|Hallazgo|Resolución en TB2 |
 |---|---|---|---|
-| `java:S4502` · Seguridad, alta|`WebSecurityConfiguration`, línea 78|La protección CSRF de Spring Security está desactivada.|La API es sin estado (`SessionCreationPolicy.STATELESS`) y se autentica con JWT en la cabecera `Authorization`, sin cookies de sesión, por lo que CSRF no aplica en la práctica. Se debe revisar y, si se confirma, marcar como aceptado en SonarQube con esa justificación. |
-| `java:S5122` · Seguridad, media|`ProfilesController`, línea 22|El controlador habilita CORS para cualquier origen.|`@CrossOrigin(origins = "*")` ignora la configuración global de `WebSecurityConfiguration`, que toma los orígenes de `CORS_ALLOWED_ORIGINS` (por defecto `*`). Conviene quitar la anotación del controlador y definir en `CORS_ALLOWED_ORIGINS` solo los dominios del front-end. |
-| `java:S8786` · Confiabilidad, media|`AssetsApiSupport` (código de prueba), línea 26|Una expresión regular puede tener un tiempo de ejecución super lineal por *backtracking*.|Afecta solo a una clase de apoyo de las pruebas Karate. Se puede simplificar la expresión sin impacto en producción. |
+| `java:S5122` · Seguridad, media (resuelto)|`ProfilesController`, línea 22|El controlador habilitaba CORS para cualquier origen sobrescribiendo la configuración global.|Corregido en `8790184` eliminando `@CrossOrigin(origins = "*")`; `WebSecurityConfiguration` gestiona los orígenes vía `CORS_ALLOWED_ORIGINS`. |
+| `java:S8786` · Confiabilidad, media (resuelto)|`AssetsApiSupport` (pruebas), línea 26|Una expresión regular podía presentar *backtracking* superlineal.|Corregido en `8790184` reemplazando el regex por recorte iterativo de `/` finales. |
+| `java:S1128` · *Code Smell*, menor|`ComponentQueryServiceImpl` y clases de `assets`|Imports sin uso y advertencias menores de mantenibilidad.|Documentados como deuda técnica menor (calificación de mantenibilidad **A**), sin bloquear el Quality Gate. |
 
 A partir de este análisis, cada cambio que llegue a `main` se compara con esta línea base: si introduce *issues* que incumplan el Quality Gate en el código nuevo, el build se detiene antes de construir la imagen Docker.
 
@@ -4984,6 +4993,10 @@ En `ElectroLink-Backend` (Spring Boot 3.5, Java 21) se actualizó el pipeline de
 **Resultado del análisis estático en SonarQube LTS (Quality Gate Passed, 0 vulnerabilidades):**
 
 ![Dashboard de SonarQube LTS con Quality Gate Passed](assets/img/cap8/tb2/sonarqube-lts-passed.png)
+
+**Entrega del webhook `Jenkins-CI-Webhook` hacia Jenkins (HTTP 200 OK):**
+
+![Webhook de SonarQube LTS respondiendo 200 a Jenkins](assets/img/cap8/tb2/sonarqube-lts-webhook.png)
 
 #### 8.3.3.6. Team Collaboration Insights
 
