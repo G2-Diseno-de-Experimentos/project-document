@@ -211,13 +211,9 @@ El panel **Contributors** muestra los commits acumulados por integrante: Wuux1 (
     - [8.1.4. Question Backlog](#814-question-backlog)
     - [8.1.5. Experiment Cards](#815-experiment-cards)
   - [8.2. Experiment Design](#82-experiment-design)
-    - [8.2.1. Hypotheses](#821-hypotheses)
-    - [8.2.2. Experiment Measures](#822-experiment-measures)
-    - [8.2.3. Conditions](#823-conditions)
-    - [8.2.4. Scale Calculations and Decisions](#824-scale-calculations-and-decisions)
-    - [8.2.5. Methods Selection](#825-methods-selection)
-    - [8.2.6. Data Analytics: Goals, KPIs and Metrics Selection](#826-data-analytics-goals-kpis-and-metrics-selection)
-    - [8.2.7. Web and Mobile Tracking Plan](#827-web-and-mobile-tracking-plan)
+    - [8.2.1. Methods Selection](#821-methods-selection)
+    - [8.2.2. Data Analytics: Goals, KPIs and Metrics Selection](#822-data-analytics-goals-kpis-and-metrics-selection)
+    - [8.2.3. Web and Mobile Tracking Plan](#823-web-and-mobile-tracking-plan)
   - [8.3. Experimentation](#83-experimentation)
     - [8.3.1. To-Be User Stories](#831-to-be-user-stories)
     - [8.3.2. To-Be Product Backlog](#832-to-be-product-backlog)
@@ -4626,428 +4622,9 @@ EC-12 — Q12: Solicitud de evaluación profesional desde una alerta
 
 ## 8.2. Experiment Design
 
-### 8.2.1. Hypotheses
+### 8.2.1. Methods Selection
 
-**Experimento EC-01 – Q01: Interpretación del comportamiento eléctrico mediante gráficos comparativos**
-
-* **H1 (Hipótesis alternativa):** Los propietarios de viviendas y responsables de PYMES que consultan gráficos comparativos identifican variaciones en menos tiempo que quienes consultan una tabla. La precisión se controla como métrica secundaria.
-* **H0 (Hipótesis nula):** El tiempo medio de identificación con gráficos es igual o mayor que el tiempo medio con la tabla.
-* **Criterio de evaluación:** Se establece como diferencia mínima de interés una reducción del 15% en el tiempo de identificación, sin disminuir la precisión de las respuestas (umbral de diseño experimental propuesto por el equipo).
-
----
-
-**Experimento EC-02 – Q02: Motivos de consulta periódica del comportamiento eléctrico**
-
-* **H1 (Hipótesis alternativa):** El control y la reducción del gasto económico mensual constituyen el principal detonante que motiva a más del 60% de los propietarios y responsables de PYMES a consultar periódicamente el comportamiento eléctrico de sus instalaciones.
-* **H0 (Hipótesis nula):** La consulta periódica de las instalaciones no está motivada principalmente por el control del gasto económico, sino por factores aleatorios o de simple curiosidad operativa sin patrón definido.
-* **Criterio de evaluación:** Validar mediante diarios de uso simulados y entrevistas que al menos el 60% de los usuarios priorizan la optimización económica frente a otros factores.
-
----
-
-**Experimento EC-03 – Q03: Diferenciación de segmentos en la supervisión preventiva**
-
-* **H1 (Hipótesis alternativa):** Los responsables de PYMES con costos operativos sensibles presentan un interés de supervisión preventiva un 35% mayor que los propietarios residenciales, impulsados por el riesgo de interrupción de su actividad comercial.
-* **H0 (Hipótesis nula):** No existe una diferencia estadísticamente significativa en el nivel de interés ni en la percepción de necesidad de supervisión preventiva entre propietarios residenciales y responsables de PYMES.
-* **Criterio de evaluación:** Analizar estadísticamente las encuestas de segmentación para comprobar una diferencia del 35% en la propensión hacia la prevención a favor de las PYMES.
-
----
-
-**Experimento EC-04 – Q04: Contextos operativos y tipos de instalación para la información histórica**
-
-* **H1 (Hipótesis alternativa):** Los talleres artesanales y comercios minoristas con maquinaria sensible identifican un valor crítico en la información histórica del comportamiento eléctrico, superando la utilidad percibida en viviendas residenciales estándar.
-* **H0 (Hipótesis nula):** La utilidad percibida de la información histórica es homogénea en todos los tipos de instalación, sin que los comercios o talleres presenten una valoración diferencial significativa.
-* **Criterio de evaluación:** Evaluar mediante paneles de expertos y entrevistas si los nichos de alta criticidad otorgan una calificación de utilidad superior a 4.5/5 frente al sector residencial.
-
----
-
-**Experimento EC-05 – Q05: Utilidad de las alertas ante variaciones relevantes**
-
-* **H1 (Hipótesis alternativa):** Los propietarios y responsables de PYMES otorgan una valoración media de utilidad mayor a las alertas con contexto y una acción sugerida que a las alertas genéricas.
-* **H0 (Hipótesis nula):** La valoración media de utilidad de las alertas contextualizadas es igual o menor que la de las alertas genéricas.
-* **Criterio de evaluación:** Comparar las valoraciones de ambas variantes en una escala de 1 a 5. La meta para la variante contextualizada es alcanzar una media de al menos 4 sobre 5 y mantener la comprensión del aviso.
-
----
-
-**Experimento EC-06 – Q06: Interpretación de variaciones con información histórica y comparativa**
-
-* **H1 (Hipótesis alternativa):** Los usuarios interpretan correctamente las variaciones de consumo apoyándose principalmente en comparativas directas con el mes anterior y el mismo periodo del año previo, requiriendo apoyos textuales breves para fluctuaciones complejas.
-* **H0 (Hipótesis nula):** Los usuarios no logran interpretar de manera consistente las variaciones de consumo a partir de la información histórica y comparativa presentada, incurriendo en confusiones sistemáticas.
-* **Criterio de evaluación:** Alcanzar un porcentaje de acierto superior al 75% en las pruebas de interpretación de escenarios de consumo simulados con apoyos textuales.
-
----
-
-**Experimento EC-07 – Q07: Frecuencia y circunstancias de registro o consulta**
-
-* **H1 (Hipótesis alternativa):** Los usuarios muestran resistencia a realizar registros manuales frecuentes (superiores a una vez por semana), prefiriendo consultas mensuales asociadas a la llegada de sus recibos de servicio eléctrico.
-* **H0 (Hipótesis nula):** Los usuarios están dispuestos a realizar registros manuales frecuentes de manera constante sin que se observe una caída en la retención o rechazo al método manual.
-* **Criterio de evaluación:** Registrar tasas de abandono superiores al 30% en pruebas de registro manual diario o semanal frente a la consulta pasiva o automatizada.
-
----
-
-**Experimento EC-08 – Q08: Utilidad del historial eléctrico durante la evaluación técnica**
-
-* **H1 (Hipótesis alternativa):** Los técnicos electricistas que disponen de un historial estructurado de consumo y eventos anteriores realizan una evaluación inicial en menos tiempo que aquellos que no disponen de dicha información.
-* **H0 (Hipótesis nula):** La disponibilidad de un historial estructurado no produce una reducción estadísticamente significativa en el tiempo de evaluación inicial de los técnicos electricistas.
-* **Criterio de evaluación:** Alcanzar una reducción de al menos el 25 % en el tiempo medio de evaluación inicial y mantener la calidad de las conclusiones técnicas. Para una evaluación confirmatoria se propone un nivel de significancia de 0,05.
-
----
-
-**Experimento EC-09 – Q09: Información y nivel de detalle requerido por los técnicos**
-
-* **H1 (Hipótesis alternativa):** Los técnicos electricistas priorizan la visualización de un registro cronológico de reparaciones previas y alertas de sobrecarga recientes por encima de los gráficos globales de consumo histórico detallado.
-* **H0 (Hipótesis nula):** Los técnicos electricistas no muestran una preferencia estadísticamente significativa por el registro cronológico frente a los gráficos globales de consumo.
-* **Criterio de evaluación:** Validar mediante pruebas de priorización (*card sorting*) que al menos el 70% de los técnicos seleccionen el registro cronológico como su herramienta principal de consulta inicial.
-
----
-
-**Experimento EC-10 – Q10: Valor de la vista consolidada para PYMES con múltiples sedes**
-
-* **H1 (Hipótesis alternativa):** Los responsables de múltiples sedes valoran positivamente la vista consolidada para detectar rápidamente anomalías entre locales, identificando como principal limitación la falta de filtros avanzados por tipo de consumo comercial.
-* **H0 (Hipótesis nula):** La vista consolidada no aporta un valor perceptible para los administradores multisede frente al monitoreo individual de cada local.
-* **Criterio de evaluación:** Obtener una valoración de utilidad superior al 80% en las pruebas de concepto con administradores que operan dos o más sedes comerciales.
-
----
-
-**Experimento EC-11 – Q11: Acciones secuenciales de los propietarios ante una variación inusual**
-
-* **H1 (Hipótesis alternativa):** Ante una variación inusual, los propietarios recurren primero a la revisión visual de interruptores o consultas informales, demorando la búsqueda de un profesional certificado hasta que la falla se torna evidente o persistente.
-* **H0 (Hipótesis nula):** Los propietarios buscan asistencia profesional de manera inmediata al primer indicio de variación inusual en su instalación.
-* **Criterio de evaluación:** Mapear mediante entrevistas retrospectivas que más del 70% de los usuarios siguen una secuencia de auto-revisión antes de contactar a un especialista.
-
----
-
-**Experimento EC-12 – Q12: Integración de una solicitud de evaluación profesional**
-
-* **H1 (Hipótesis alternativa):** La incorporación de un acceso directo para solicitar una evaluación profesional desde una alerta o variación identificada incrementa la proporción de usuarios que inicia el flujo de solicitud de un servicio.
-* **H0 (Hipótesis nula):** La incorporación del acceso directo no genera un incremento significativo en la proporción de usuarios que inicia el flujo de solicitud frente a una presentación de la alerta sin dicho acceso.
-* **Criterio de evaluación:** Se establece como expectativa preliminar que al menos el 40% de los usuarios expuestos a la alerta con acceso directo inicie el flujo de solicitud de servicio.
-
----
-
-**Experimento EC-13 – Q13: Nivel de detalle y profundidad histórica para evitar confusiones**
-
-* **H1 (Hipótesis alternativa):** Una vista agregada por semanas con opción de desglose mensual ofrece el equilibrio óptimo de detalle, permitiendo a los usuarios identificar variaciones relevantes sin abrumarse con datos diarios excesivos.
-* **H0 (Hipótesis nula):** El nivel de agregación temporal no influye de forma significativa en la capacidad de comprensión del usuario ni evita la confusión frente a datos detallados.
-* **Criterio de evaluación:** Lograr una tasa de comprensión y satisfacción superior al 85% utilizando vistas semanales/mensuales en las pruebas de usabilidad iterativas.
-
----
-
-**Experimento EC-14 – Q14: Circunstancias en que una alerta resulta contraproducente o innecesaria**
-
-* **H1 (Hipótesis alternativa):** Las alertas disparadas por variaciones estacionales normales (como calefacción o aire acondicionado) sin la debida contextualización generan preocupación injustificada y desconfianza en más del 50% de los usuarios residenciales.
-* **H0 (Hipótesis nula):** Las fluctuaciones estacionales notificadas sin contexto no generan niveles significativos de desconfianza ni preocupación en los usuarios.
-* **Criterio de evaluación:** Registrar niveles de ansiedad o rechazo superiores al 50% mediante escalas de percepción cualitativa ante escenarios de alertas por variaciones estacionales sin contexto.
-
-### 8.2.2. Experiment Measures
-
-**EC-01**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q01 |
-| **Question** | ¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas? |
-| **Measure** | Tiempo medio de respuesta (en segundos) y porcentaje de acierto en la identificación de anomalías comparando la variante gráfica frente a la tabla numérica tradicional. |
-
----
-
-**EC-02**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q02 |
-| **Question** | ¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones? |
-| **Measure** | Porcentaje de menciones clasificadas por categoría (optimización de costos, prevención de fallas, curiosidad) obtenidas mediante diarios de uso simulados y entrevistas. |
-
----
-
-**EC-03**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q03 |
-| **Question** | ¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES? |
-| **Measure** | Diferencia porcentual en la puntuación media de interés preventivo (escala de 1 a 5) y análisis de correlación cruzada con el tamaño y costos operativos del segmento. |
-
----
-
-**EC-04**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q04 |
-| **Question** | ¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico? |
-| **Measure** | Calificación promedio de utilidad percibida (escala Likert de 1 a 5) segmentada por tipo de inmueble (vivienda residencial, taller artesanal, comercio minorista). |
-
----
-
-**EC-05**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q05 |
-| **Question** | ¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación? |
-| **Measure** | Valoración promedio de utilidad de las alertas (escala de 1 a 5) ante distintos escenarios de umbrales porcentuales de desviación simulados. |
-
----
-
-**EC-06**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q06 |
-| **Question** | ¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa? |
-| **Measure** | Tasa de acierto y porcentaje de expresiones de comprensión correcta frente a confusiones durante las pruebas de protocolos concurrentes (*think-aloud*). |
-
----
-
-**EC-07**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q07 |
-| **Question** | ¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones? |
-| **Measure** | Tasa de retención de uso voluntario y porcentaje de abandono ante solicitudes de registro manual durante un periodo de prueba de dos semanas. |
-
----
-
-**EC-08**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q08 |
-| **Question** | ¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas? |
-| **Measure** | Tiempo medio de evaluación inicial en minutos y puntuación de calidad de las conclusiones en casos simulados con y sin acceso al historial. |
-
----
-
-**EC-09**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q09 |
-| **Question** | ¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención? |
-| **Measure** | Porcentaje de preferencias asignadas a cada componente de información (cronología de fallas, gráficos globales, bitácoras) en pruebas de priorización (*card sorting*). |
-
----
-
-**EC-10**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q10 |
-| **Question** | ¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican? |
-| **Measure** | Porcentaje de satisfacción y valoración de utilidad con la vista consolidada en administradores con dos o más locales comerciales. |
-
----
-
-**EC-11**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q11 |
-| **Question** | ¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variación inusual en el comportamiento eléctrico de su instalación? |
-| **Measure** | Frecuencia y porcentaje de usuarios que ejecutan cada paso secuencial (auto-revisión física vs. contacto con técnico) mapeados mediante entrevistas retrospectivas. |
-
----
-
-**EC-12**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q12 |
-| **Question** | ¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario? |
-| **Measure** | Tasa de conversión (porcentaje de usuarios expuestos a la alerta que hacen clic e inician el flujo de solicitud de servicio profesional). |
-
----
-
-**EC-13**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q13 |
-| **Question** | ¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones? |
-| **Measure** | Porcentaje de comprensión y claridad reportada por los usuarios evaluando diferentes agrupaciones temporales (diaria, semanal, mensual). |
-
----
-
-**EC-14**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q14 |
-| **Question** | ¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada? |
-| **Measure** | Porcentaje de usuarios que manifiestan ansiedad, confusión o desconfianza ante escenarios simulados de alertas por fluctuaciones menores o estacionales. |
-
-### 8.2.3. Conditions
-
-**EC-01**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q01 |
-| **Question** | ¿De qué manera la presentación de un historial de consumo mediante gráficos comparativos influye en la capacidad de los propietarios para identificar variaciones relevantes frente a una presentación convencional de lecturas? |
-| **Condición experimental** | Los usuarios evalúan el historial de consumo mediante una interfaz basada en gráficos comparativos interactivos con desglose temporal. |
-| **Condición de control** | Los usuarios evalúan el mismo conjunto de datos e historial de consumo mediante una presentación convencional de tablas numéricas estáticas. |
-
----
-
-**EC-02**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q02 |
-| **Question** | ¿Cuáles son los principales motivos que llevan a un propietario de vivienda o responsable de una PYME a consultar periódicamente el comportamiento eléctrico de sus instalaciones? |
-| **Condición experimental** | Los usuarios interactúan durante un ciclo completo de dos semanas con un prototipo funcional de seguimiento y alertas de consumo energético. |
-| **Condición de control** | Los usuarios responden a cuestionarios retrospectivos basados en sus experiencias pasadas de consumo sin haber interactuado con el prototipo preventivo. |
-
----
-
-**EC-03**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q03 |
-| **Question** | ¿Qué características y condiciones diferencian al segmento de usuarios que percibe mayor necesidad de supervisar preventivamente el comportamiento eléctrico entre propietarios de viviendas y responsables de PYMES? |
-| **Condición experimental** | El segmento evaluado corresponde a administradores y responsables de PYMES con instalaciones comerciales e industriales de alta criticidad operativa. |
-| **Condición de control** | El segmento evaluado corresponde exclusivamente a propietarios de viviendas residenciales estándar con consumo doméstico básico. |
-
----
-
-**EC-04**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q04 |
-| **Question** | ¿En qué contextos operativos o tipos de instalación específicos resulta más útil disponer de información histórica sobre el comportamiento eléctrico? |
-| **Condición experimental** | Instalaciones clasificadas con alta sensibilidad operativa y de cargas eléctricas continuas (talleres artesanales y comercios minoristas). |
-| **Condición de control** | Instalaciones clasificadas con baja criticidad y cargas eléctricas estables (viviendas unifamiliares residenciales estándar). |
-
----
-
-**EC-05**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q05 |
-| **Question** | ¿En qué situaciones específicas los usuarios consideran útil o necesaria la recepción de una alerta ante una variación relevante respecto al comportamiento habitual de su instalación? |
-| **Condición experimental** | Los usuarios reciben notificaciones de alerta enriquecidas con contexto detallado, porcentaje de desviación y una recomendación de acción correctiva clara. |
-| **Condición de control** | Los usuarios reciben notificaciones de alerta genéricas que solo indican la ocurrencia de una anomalía numérica sin contexto ni acciones sugeridas. |
-
----
-
-**EC-06**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q06 |
-| **Question** | ¿Cómo describen y qué factores consideran los usuarios al interpretar las variaciones de consumo cuando disponen de información histórica y comparativa? |
-| **Condición experimental** | Los usuarios interpretan los escenarios de variación acompañados de guías contextuales breves y referencias comparativas directas (mes anterior / año previo). |
-| **Condición de control** | Los usuarios interpretan los escenarios de variación únicamente mediante datos métricos aislados sin ayudas visuales ni referencias comparativas guiadas. |
-
----
-
-**EC-07**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q07 |
-| **Question** | ¿Con qué frecuencia y bajo qué circunstancias estarían dispuestos los usuarios a registrar o consultar información sobre el comportamiento eléctrico de sus instalaciones? |
-| **Condición experimental** | El sistema exige a los usuarios un registro manual periódico y activo de las lecturas de medidores dentro de la plataforma durante el periodo de prueba. |
-| **Condición de control** | El sistema presenta la información de manera automatizada y pasiva sin requerir ninguna acción de registro manual por parte del usuario. |
-
----
-
-**EC-08**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q08 |
-| **Question** | ¿De qué manera específica la disponibilidad de un historial de consumo y eventos anteriores impacta en el proceso de evaluación inicial que realizan los técnicos electricistas? |
-| **Condición experimental** | Los técnicos electricistas disponen de acceso previo a un historial estructurado de consumo, picos y reportes de eventos anteriores de la instalación. |
-| **Condición de control** | Los técnicos electricistas realizan la evaluación inicial sin acceso a ningún antecedente histórico ni bitácora previa de la instalación. |
-
----
-
-**EC-09**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q09 |
-| **Question** | ¿Qué información y nivel de detalle exacto necesitan los técnicos electricistas para comprender los antecedentes de una instalación antes de realizar una intervención? |
-| **Condición experimental** | Los técnicos evalúan prototipos que organizan la información mediante una cronología detallada de reparaciones previas y alertas de sobrecarga recientes. |
-| **Condición de control** | Los técnicos evalúan prototipos que presentan la información únicamente mediante gráficos globales de consumo histórico general sin desglose cronológico. |
-
----
-
-**EC-10**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q10 |
-| **Question** | ¿Qué valor específico encuentran los responsables de PYMES con varias sedes al consultar el comportamiento eléctrico de todas sus instalaciones desde un mismo espacio y qué limitaciones identifican? |
-| **Condición experimental** | Los administradores con múltiples locales utilizan una vista centralizada y consolidada de todas sus sedes en un único panel de control. |
-| **Condición de control** | Los administradores con múltiples locales deben navegar de forma independiente y aislada por perfiles separados para cada una de sus sedes. |
-
----
-
-**EC-11**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q11 |
-| **Question** | ¿Qué acciones secuenciales realizan los propietarios desde el momento en que identifican una variación inusual en el comportamiento eléctrico de su instalación? |
-| **Condición experimental** | Los usuarios enfrentan una simulación de variación inusual con acceso inmediato a herramientas digitales de autodiagnóstico y contacto guiado. |
-| **Condición de control** | Los usuarios enfrentan la misma variación inusual en un entorno tradicional sin herramientas de soporte digital integradas. |
-
----
-
-**EC-12**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q12 |
-| **Question** | ¿De qué manera la posibilidad de solicitar una evaluación profesional directamente desde la información de una variación identificada influye en la toma de medidas oportunas por parte del usuario? |
-| **Condición experimental** | La notificación de alerta incluye un acceso directo (CTA) integrado que permite iniciar el flujo de contratación de un técnico con un solo clic. |
-| **Condición de control** | La notificación de alerta se presenta de manera informativa sin ningún enlace ni acceso directo para contratar servicios profesionales. |
-
----
-
-**EC-13**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q13 |
-| **Question** | ¿Qué nivel de detalle y profundidad histórica necesitan los usuarios para lograr reconocer variaciones relevantes en sus instalaciones sin incurrir en confusiones? |
-| **Condición experimental** | Los usuarios interactúan con una interfaz que ofrece agregación temporal flexible basada en vistas semanales con opción de desglose mensual. |
-| **Condición de control** | Los usuarios interactúan con una interfaz rígida que presenta datos diarios detallados y continuos sin opciones de agrupación temporal resumida. |
-
----
-
-**EC-14**
-
-| Campo | Detalle |
-| :--- | :--- |
-| **ID** | Q14 |
-| **Question** | ¿Bajo qué circunstancias operativas o de diseño una alerta sobre el comportamiento eléctrico resulta contraproducente, innecesaria o genera preocupación injustificada? |
-| **Condición experimental** | Los usuarios reciben alertas generadas por fluctuaciones menores o estacionales acompañadas de explicaciones sobre el clima o uso estacional. |
-| **Condición de control** | Los usuarios reciben las mismas alertas por fluctuaciones menores o estacionales presentadas de forma abrupta y sin ninguna contextualización explicativa. |
-
-### 8.2.4. Scale Calculations and Decisions
-
-La siguiente matriz permitirá evaluar el cumplimiento de las hipótesis relacionadas con las funcionalidades propuestas para la extensión preventiva de ElectroLink. Para ello, se establece una escala de cuatro niveles: **Desfavorable, Aceptable, Ideal y Excelente**, tomando como referencia el valor mínimo y el valor ideal definido para cada experimento.
-
-El nivel **Ideal** comienza en la meta de cada métrica. El umbral **Excelente** equivale a la meta más un 25 %. Los límites de **Aceptable** y **Desfavorable** se indican en la matriz para cada experimento. Para decidir si una variante puede avanzar, se revisarán también sus métricas secundarias.
-
-Los valores establecidos representan criterios de decisión propuestos para la experimentación.
-
-| Scale Calculation | Decision | Desfavorable | Aceptable | Ideal | Excelente |
-| :--- | :--- | :---: | :---: | :---: | :---: |
-| **EC-01.** Reducción del tiempo medio para identificar una variación con gráficos. | Incorporar gráficos comparativos si se alcanza la meta y se mantiene la precisión. | < 7,5 % | ≥ 7,5 % y < 15 % | ≥ 15 % y < 18,75 % | ≥ 18,75 % |
-| **EC-05.** Valoración media de utilidad de la alerta contextualizada. | Incorporar alertas con contexto si superan al control, alcanzan la meta y mantienen la comprensión. | < 3,5/5 | ≥ 3,5/5 y < 4/5 | ≥ 4/5 y < 5/5 | 5/5 |
-| **EC-08.** Reducción del tiempo medio de evaluación técnica inicial. | Incorporar el historial si se alcanza la meta y se mantiene la calidad de la evaluación. | < 12,5 % | ≥ 12,5 % y < 25 % | ≥ 25 % y < 31,25 % | ≥ 31,25 % |
-| **EC-12.** Tasa de inicio de la solicitud en la variante con acceso directo. | Incorporar el acceso si se alcanza la meta, se supera la tasa del control y se mantiene la finalización. | < 30 % | ≥ 30 % y < 40 % | ≥ 40 % y < 50 % | ≥ 50 % |
-
-### 8.2.5. Methods Selection
+Las [tarjetas priorizadas](#experiment-card-of-priority) definen las hipótesis, las condiciones y los criterios de decisión de cada experimento.
 
 **Método experimental y ejecución prevista**
 
@@ -5093,7 +4670,7 @@ De acuerdo con la matriz de evaluación, Matomo obtiene la mayor puntuación pon
 
 Por consiguiente, se selecciona **Matomo como herramienta propuesta para el seguimiento analítico de los experimentos de ElectroLink**, considerando su capacidad para registrar eventos personalizados, distinguir variantes experimentales y recopilar información tanto en entornos web como móviles.
 
-### 8.2.6. Data Analytics: Goals, KPIs and Metrics Selection
+### 8.2.2. Data Analytics: Goals, KPIs and Metrics Selection
 
 Las métricas primarias establecen la meta de cada experimento. Las métricas secundarias permiten comprobar efectos sobre la precisión, la comprensión o la finalización de las tareas.
 
@@ -5118,9 +4695,9 @@ La figura presenta el seguimiento individual de las interacciones realizadas dur
 
 La figura muestra el estado de procesamiento de los informes estadísticos durante la prueba técnica. Esta situación permite distinguir entre la recepción de eventos individuales y su posterior disponibilidad en los reportes agregados de Matomo. La ausencia temporal de información consolidada no impidió verificar la recepción del evento mediante el registro de visitas.
 
-### 8.2.7. Web and Mobile Tracking Plan
+### 8.2.3. Web and Mobile Tracking Plan
 
-Angular y Flutter compartirán los nombres de eventos y la definición de cada métrica. En web se prevé usar el cliente JavaScript de Matomo. En móvil se propone un adaptador de Flutter que envíe el mismo esquema a través de la API HTTP de seguimiento. El alcance ejecutado en el AV2 corresponde a la prueba de la landing documentada en 8.2.6. [Cliente JavaScript de Matomo](https://developer.matomo.org/guides/tracking-javascript-guide) · [API de seguimiento de Matomo](https://developer.matomo.org/api-reference/tracking-api)
+Angular y Flutter compartirán los nombres de eventos y la definición de cada métrica. En web se prevé usar el cliente JavaScript de Matomo. En móvil se propone un adaptador de Flutter que envíe el mismo esquema a través de la API HTTP de seguimiento. El alcance ejecutado en el AV2 corresponde a la prueba de la landing documentada en 8.2.2. [Cliente JavaScript de Matomo](https://developer.matomo.org/guides/tracking-javascript-guide) · [API de seguimiento de Matomo](https://developer.matomo.org/api-reference/tracking-api)
 
 Los eventos incluirán `experiment_id`, `variant` (`control` o `experimental`), `platform` (`web`, `android` o `ios`), `build_version` y un `attempt_id` aleatorio para unir los eventos de una tarea. Se enviarán datos ficticios a una propiedad de pruebas separada, con consentimiento de los participantes. El esquema excluye nombres, correos, tokens, direcciones, lecturas reales y respuestas de texto libre.
 
@@ -5154,7 +4731,7 @@ Las historias describen el comportamiento esperado en Angular y Flutter. Cada un
 | Asignación de variantes|Cada participante recibe una sola variante por experimento. El identificador de participante de la sesión piloto conserva esa asignación al recargar, reintentar o iniciar otra tarea del mismo experimento. |
 | Intentos y medición|Cada tarea tiene un `attempt_id`. Una recarga conserva el caso, la variante y el inicio del cronómetro del intento. La exposición y la finalización se contabilizan una vez por intento. |
 | Comparabilidad|Las condiciones comparten instrucciones, unidades, casos ficticios y criterios de corrección. Los resultados se comparan por variante y plataforma. |
-| Seguimiento|Los eventos utilizan el contrato de 8.2.7, con `experiment_id`, `variant`, `platform`, `build_version` y `attempt_id`. La propiedad de prueba de Matomo recibe los datos ficticios y los identificadores aleatorios de la tarea. |
+| Seguimiento|Los eventos utilizan el contrato de 8.2.3, con `experiment_id`, `variant`, `platform`, `build_version` y `attempt_id`. La propiedad de prueba de Matomo recibe los datos ficticios y los identificadores aleatorios de la tarea. |
 | Revisión de aceptación|El equipo verifica las funciones y la recepción de eventos con casos de prueba. Los KPIs de cada hipótesis se evaluarán con los datos obtenidos durante las sesiones experimentales. |
 
 **EXP-US-001. Visualización comparativa del consumo eléctrico**
@@ -5347,7 +4924,7 @@ EXP-T10 define el caso y los antecedentes que consumirán las vistas de EXP-T11 
 |---|---|
 | Aceptación funcional|Los escenarios Dado / Cuando / Entonces se verifican para control y experimental en las plataformas incluidas en la historia. |
 | Calidad del cambio|Se registran las pruebas afectadas, la revisión y el commit. Para los cambios del backend se comprueban los reportes del pipeline de Jenkins. |
-| Medición utilizable|Los eventos del caso de prueba llegan a Matomo y se exportan con los campos de 8.2.7. Se revisan recargas, envíos repetidos e intentos incompletos. |
+| Medición utilizable|Los eventos del caso de prueba llegan a Matomo y se exportan con los campos de 8.2.3. Se revisan recargas, envíos repetidos e intentos incompletos. |
 | Evidencia de entrega|Se conserva una captura de cada variante, la versión de aplicación y del caso, y el enlace a la tarjeta y a sus tareas verificadas. |
 | Revisión del incremento|El equipo demuestra el recorrido y registra defectos o ajustes antes de programar las sesiones experimentales. |
 
@@ -5367,7 +4944,7 @@ La Landing Page de ElectroLink ([https://g2-diseno-de-experimentos.github.io/Lan
 
 #### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
 
-En `Electrolink-Frontend` (Angular 19) se integró el cliente JavaScript de **Matomo Cloud** en `src/index.html`, junto con `MatomoTrackingService` (`src/app/experiments/matomo-tracking.service.ts`) y la vista `/experiments` (`ExperimentsLabComponent`), que implementa las variantes **Control** y **Experimental** para `EC-01` (`EXP-US-001`), `EC-05` (`EXP-US-002`), `EC-08` (`EXP-US-003`) y `EC-12` (`EXP-US-004`) respetando el contrato de eventos de la sección 8.2.7 (`experiment_exposed`, `variation_answer_submitted`, `alert_feedback_submitted`, `assessment_submitted`, `request_started` y `request_completed`).
+En `Electrolink-Frontend` (Angular 19) se integró el cliente JavaScript de **Matomo Cloud** en `src/index.html`, junto con `MatomoTrackingService` (`src/app/experiments/matomo-tracking.service.ts`) y la vista `/experiments` (`ExperimentsLabComponent`), que implementa las variantes **Control** y **Experimental** para `EC-01` (`EXP-US-001`), `EC-05` (`EXP-US-002`), `EC-08` (`EXP-US-003`) y `EC-12` (`EXP-US-004`) respetando el contrato de eventos de la sección 8.2.3 (`experiment_exposed`, `variation_answer_submitted`, `alert_feedback_submitted`, `assessment_submitted`, `request_started` y `request_completed`).
 
 | Repository|Branch|Commit Id|Commit Message|Commit Message Body|Committed on (Date) |
 |---|---|---|---|---|---|
@@ -5383,7 +4960,7 @@ En `Electrolink-Frontend` (Angular 19) se integró el cliente JavaScript de **Ma
 
 #### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
 
-En `ElectroLink-Mobile` (Flutter) se implementó el adaptador HTTP hacia la API de seguimiento de Matomo (`lib/features/experiments/matomo_tracking_service.dart`) y la pantalla `ExperimentsLabScreen` (`lib/features/experiments/experiments_lab_screen.dart`), replicando las variantes **Control** y **Experimental** de `EC-01`, `EC-05`, `EC-08` y `EC-12` con `platform: android` y el mismo contrato de `attempt_id` y nombres de eventos definido en la sección 8.2.7.
+En `ElectroLink-Mobile` (Flutter) se implementó el adaptador HTTP hacia la API de seguimiento de Matomo (`lib/features/experiments/matomo_tracking_service.dart`) y la pantalla `ExperimentsLabScreen` (`lib/features/experiments/experiments_lab_screen.dart`), replicando las variantes **Control** y **Experimental** de `EC-01`, `EC-05`, `EC-08` y `EC-12` con `platform: android` y el mismo contrato de `attempt_id` y nombres de eventos definido en la sección 8.2.3.
 
 | Repository|Branch|Commit Id|Commit Message|Commit Message Body|Committed on (Date) |
 |---|---|---|---|---|---|
@@ -5513,7 +5090,7 @@ El primer *shareback* reúne los [registros de tareas y capturas](assets/evidenc
 | Paso|Entrada|Artefacto de salida |
 | :---|:---|:--- |
 | **Reunir**|Capturas, cronometrajes manuales, respuestas verbales y eventos visibles en la interfaz.|Registros por experimento e [intento duplicado excluido](assets/evidence/cap8/intentos-excluidos.csv), sin datos personales. |
-| **Interpretar**|Metas de 8.2.4 y una observación por variante en cada comparación.|Matriz de 8.4.1 con resultados. |
+| **Interpretar**|Metas de [8.2.2](#822-data-analytics-goals-kpis-and-metrics-selection) y una observación por variante en cada comparación.|Matriz de 8.4.1 con resultados. |
 | **Compartir**|Matriz y comentarios de P01, P02 y P03.|Preferencia por cifras en la alerta; utilidad percibida del historial; confusión sobre el acceso a solicitudes. |
 | **Decidir**|Hallazgos y defectos de medición detectados.|Ajustes propuestos al selector, formulario, consigna, rúbrica e instrumentación antes de otra ronda. |
 | **Aprender**|Evidencia de una nueva ronda comparable y eventos recibidos por Matomo.|Revisión de hipótesis y puntajes del backlog con una muestra ampliada. |
