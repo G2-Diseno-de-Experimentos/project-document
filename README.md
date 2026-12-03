@@ -586,7 +586,101 @@ La solución considera tres grupos principales de usuarios:
 **Sabremos que** hemos tenido éxito cuando nuevas ciudades alcancen el 60% del volumen de transacciones de la región pionera en un plazo de 6 meses, con un crecimiento orgánico del 20% mensual.
 
 #### 1.2.2.4. Lean UX Canvas
-<img src="https://i.imgur.com/OD3PmHm.png"/>
+
+<table style="width: 100%; border-collapse: collapse; border: 1px solid #ccc; table-layout: fixed;">
+  <tbody>
+    <tr>
+      <td style="width: 33.33%; border: 1px solid #ccc; padding: 10px; vertical-align: top;">
+        <h5 style="margin-top: 0;">BUSINESS PROBLEM</h5>
+        <p>Nuestra plataforma busca conectar a dueños de hogares urbanos con proveedores técnicos eléctricos certificados, garantizando servicios seguros y eficientes dentro de los parámetros legales.</p>
+        <p>Hemos identificado que los dueños de hogares urbanos enfrentan dificultades para encontrar proveedores confiables, lo que genera riesgos en sus instalaciones y retrasos en la solución de problemas críticos. Esta situación no solo pone en riesgo la seguridad de hogares y negocios, sino que también genera costos adicionales por reparaciones mal ejecutadas y pérdidas económicas por interrupciones prolongadas.</p>
+        <p>Ante este desafío, surge la pregunta: ¿Cómo podemos garantizar que los usuarios encuentren proveedores eléctricos certificados de manera rápida y confiable, reduciendo riesgos y mejorando la eficiencia en la solución de problemas?</p>
+        <p>Nuestra plataforma busca resolver la desconexión entre proveedores de componentes eléctricos y el mercado real, eliminando la dependencia de canales informales y recomendaciones causales que limitan su crecimiento.</p>
+        <p>Hemos identificado que los proveedores de componentes eléctricos enfrentan dificultades para encontrar clientes de forma constante, lo que genera un aumento considerable de informalidad en el sector eléctrico. Esta situación los obliga a operar con márgenes reducidos debido a la competencia desleal de productos pirata o de baja calidad. Muchos dependen exclusivamente de ventas por recomendación o redes sociales, sin acceso a herramientas profesionales de gestión comercial.</p>
+        <p style="margin-bottom: 0;">Ante este desafío, surge la pregunta clave: ¿Cómo podemos crear un puente digital que permita a los proveedores de componentes eléctricos ampliar su mercado, garantizar ventas recurrentes y competir en igualdad de condiciones, rompiendo así el ciclo de informalidad en el sector?</p>
+      </td>
+      <td style="width: 33.33%; border: 1px solid #ccc; padding: 10px; vertical-align: top;">
+        <h5 style="margin-top: 0;">SOLUTION IDEAS</h5>
+        <ul>
+          <li>Plataforma digital integral (disponible en web y aplicación móvil) que conecta de manera rápida y confiable a usuarios con proveedores eléctricos certificados.</li>
+          <li>Búsqueda simplificada por ubicación, tipo de servicio y urgencia, para que los usuarios encuentren la mejor opción en el menor tiempo posible.</li>
+          <li>Perfiles verificables de técnicos, que incluyen certificaciones oficiales y evaluaciones públicas, para garantizar la seguridad y calidad del servicio.</li>
+          <li>Sistema de reservas flexible, con opción de agendar citas en tiempo real y realizar pagos seguros directamente desde la plataforma.</li>
+        </ul>
+        <p><strong>Extras:</strong></p>
+        <ul style="margin-bottom: 0;">
+          <li>Sistema predictivo de mantenimiento, que analiza patrones de consumo energético y prevé fallas antes de que ocurran, optimizando la seguridad de las instalaciones eléctricas.</li>
+          <li>Seguimiento en tiempo real de la instalación eléctrica, permitiendo a los proveedores monitorear el progreso de las reparaciones o instalaciones directamente desde la plataforma.</li>
+          <li>Suscripción Premium para proveedores, que les otorga acceso a herramientas avanzadas de gestión, desde la programación de citas hasta la capacitación continua para mejorar sus habilidades y servicio.</li>
+          <li>Sello digital de confianza, otorgado a técnicos con alta calificación y buenas reseñas, para que los usuarios se sientan más seguros al contratar.</li>
+        </ul>
+      </td>
+      <td style="width: 33.33%; border: 1px solid #ccc; padding: 10px; vertical-align: top;">
+        <h5 style="margin-top: 0;">BUSINESS OUTCOMES</h5>
+        <ul style="margin-bottom: 0;">
+          <li><strong>Incremento en la Adopción del Producto:</strong> Aumentar la adopción de las plataformas entre los usuarios objetivos, especialmente propietarios de viviendas, PYMES y centros educativos que buscan soluciones confiables para instalaciones y mantenimiento eléctrico.</li>
+          <li><strong>Satisfacción del Usuario:</strong> Lograr un alto nivel de satisfacción del usuario mediante una experiencia de uso fluida, soporte técnico inmediato y resultados efectivos en la contratación de proveedores certificados.</li>
+          <li><strong>Retención de Usuarios:</strong> Aumentar la retención de usuarios a través de funciones como la programación de servicios preventivos, seguimiento en tiempo real y calificaciones post-servicio.</li>
+          <li><strong>Confianza y Seguridad:</strong> Posicionar la plataforma como un referente confiable en la contratación de servicios eléctricos seguros mediante validación de certificaciones y mecanismos de evaluación pública.</li>
+          <li><strong>Expansión de Mercado:</strong> Expandir la presencia de la plataforma en nuevos sectores y regiones con alta informalidad en servicios eléctricos, incorporando alianzas estratégicas con gobiernos locales y empresas.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 33.33%; border: 1px solid #ccc; padding: 10px; vertical-align: top;">
+        <h5 style="margin-top: 0;">USER AND CUSTOMER (RANGO DE EDAD 21-65 AÑOS)</h5>
+        <ul style="margin-bottom: 0;">
+          <li>Propietarios de hogares urbanos</li>
+          <li>Dueños PYMES u oficinas</li>
+          <li>Proveedores de componentes o servicios eléctricos certificados</li>
+        </ul>
+      </td>
+      <td style="width: 33.33%; border: 1px solid #ccc; padding: 10px; text-align: center; vertical-align: middle;">
+        <h4 style="margin: 0 0 6px 0;">Lean UX Canvas</h4>
+        <p style="margin: 0;"><strong>ELECTROLINK</strong></p>
+      </td>
+      <td style="width: 33.33%; border: 1px solid #ccc; padding: 10px; vertical-align: top;">
+        <h5 style="margin-top: 0;">USER BENEFITS</h5>
+        <ul style="margin-bottom: 0;">
+          <li><strong>Oportunidad de Crecimiento Profesional (para proveedores):</strong> Los técnicos y electricistas pueden aumentar su visibilidad, obtener más clientes calificados y gestionar sus servicios desde una sola plataforma.</li>
+          <li><strong>Acceso Rápido a Profesionales Certificados:</strong> Los usuarios pueden encontrar y contratar fácilmente técnicos eléctricos verificados, evitando riesgos asociados con proveedores informales.</li>
+          <li><strong>Ahorro de Tiempo y Esfuerzo:</strong> Gracias al sistema de búsqueda optimizada, agendamiento online y seguimiento en tiempo real, los usuarios evitan llamadas innecesarias y demoras.</li>
+          <li><strong>Mayor Seguridad en el Servicio Contratado:</strong> La validación de certificaciones y las calificaciones de otros clientes generan confianza y reducen la probabilidad de incidentes eléctricos o fraudes.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 33.33%; border: 1px solid #ccc; padding: 10px; vertical-align: top;">
+        <h5 style="margin-top: 0;">HYPOTHESES</h5>
+        <p>Creemos que al ofrecer una plataforma digital que verifique rigurosamente a técnicos eléctricos, los propietarios de hogares urbanos y dueños de PYMES u oficinas confiarán en nuestro servicio para resolver sus problemas eléctricos de manera rápida y segura.<br>Sabremos que hemos tenido éxito cuando el 70% de los usuarios que contratan un servicio a través de la plataforma lo califican con 4 o 5 estrellas, demostrando satisfacción con la calidad y confiabilidad de los proveedores.</p>
+        <p>Creemos que los proveedores de servicios eléctricos se suscribirán a nuestra plataforma si les garantizamos acceso a clientes recurrentes y herramientas profesionales de gestión (agenda, pagos, historial).<br>Sabremos que hemos tenido éxito cuando el 60% de los proveedores en prueba gratuita se conviertan en suscriptores pagos y mantengan una tasa de renovación superior al 80% después de 3 meses.</p>
+        <p>Creemos que al conectar usuarios con técnicos certificados, disminuirán los problemas eléctricos recurrentes en sus hogares o negocios.<br>Sabremos que hemos tenido éxito cuando los usuarios reportan una "mejoría notable" en sus instalaciones y prevenciones eléctricas después de usar servicios de la plataforma. Los casos de "reparaciones mal hechas" mencionados por usuarios disminuyen significativamente en los comentarios.</p>
+        <p>Creemos que los usuarios encontrarán más conveniente usar nuestra plataforma que buscar recomendaciones personales o técnicos por redes sociales.<br>Sabremos que hemos tenido éxito cuando los usuarios expresan que la plataforma les "ahorra tiempo" en comparación con buscar técnicos por su cuenta. Más de la mitad de los usuarios activos prefieren la plataforma para futuras necesidades eléctricas.</p>
+        <p style="margin-bottom: 0;">Creemos que la plataforma puede expandirse a regiones con altos índices de informalidad en servicios eléctricos, replicando el éxito del mercado inicial.<br>Sabremos que hemos tenido éxito cuando nuevas ciudades alcancen el 60% del volumen de transacciones de la región pionera en un plazo de 6 meses, con un crecimiento orgánico del 20% mensual.</p>
+      </td>
+      <td style="width: 33.33%; border: 1px solid #ccc; padding: 10px; vertical-align: top;">
+        <h5 style="margin-top: 0;">WHAT'S THE MOST IMPORTANT THING WE NEED TO LEARN FIRST</h5>
+        <ul style="margin-bottom: 0;">
+          <li><strong>Identificar las necesidades del usuario:</strong> Comprender las dificultades y expectativas de los usuarios con respecto a los servicios eléctricos.</li>
+          <li><strong>Validación de proveedores:</strong> Establecer un sistema de verificación riguroso para garantizar la calidad y la certificación de los técnicos.</li>
+          <li><strong>Conectar usuarios y proveedores eficientemente:</strong> Asegurarse de que la plataforma ofrezca una interfaz intuitiva y fácil de usar para ambos grupos.</li>
+          <li><strong>Garantizar la seguridad:</strong> Implementar sistemas de monitoreo y retroalimentación para mantener la calidad de los servicios ofrecidos.</li>
+          <li><strong>Desarrollar un modelo de negocio sostenible:</strong> Definir cómo generar ingresos a través de suscripciones y cómo atraer a los proveedores.</li>
+        </ul>
+      </td>
+      <td style="width: 33.33%; border: 1px solid #ccc; padding: 10px; vertical-align: top;">
+        <h5 style="margin-top: 0;">WHAT'S THE LEAST AMOUNT OF WORK WE NEED TO DO TO LEARN THE NEXT MOST IMPORTANT THING</h5>
+        <ul style="margin-bottom: 0;">
+          <li><strong>Investigación de usuarios:</strong> Realizar encuestas o entrevistas rápidas a un pequeño grupo de usuarios para identificar sus principales problemas con los servicios eléctricos actuales.</li>
+          <li><strong>Establecer relaciones con proveedores:</strong> Contactar a algunos proveedores locales para entender sus necesidades y evaluar si estarían dispuestos a unirse a la plataforma.</li>
+          <li><strong>Validación mínima del concepto:</strong> Crear un prototipo básico de la plataforma para probar la interacción entre usuarios y proveedores.</li>
+          <li><strong>Test de funcionalidad básica:</strong> Asegurarse de que el sistema de verificación de proveedores funcione en su nivel más básico (por ejemplo, permitir que los proveedores carguen su certificación).</li>
+          <li><strong>Crear un sistema de retroalimentación simple:</strong> Implementar una función básica de calificación de servicios para que los usuarios puedan dejar comentarios.</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
