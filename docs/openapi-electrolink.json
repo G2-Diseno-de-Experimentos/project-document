@@ -1,0 +1,3653 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "ElectroLink API",
+    "description": "Documentación de la API REST de ElectroLink para la gestión de servicios eléctricos.",
+    "license": {
+      "name": "Apache 2.0",
+      "url": "https://springdoc.org"
+    },
+    "version": "v1.0.0"
+  },
+  "externalDocs": {
+    "description": "Documentación de ElectroLink",
+    "url": "https://github.com/G2-Diseno-de-Experimentos/project-document/blob/develop/README.md#527-restful-api-documentation"
+  },
+  "servers": [
+    {
+      "url": "https://electrolink-backend-9u9l.onrender.com",
+      "description": "Destino de despliegue en Render"
+    },
+    {
+      "url": "http://localhost:8091",
+      "description": "Backend local"
+    }
+  ],
+  "security": [
+    {
+      "bearerAuth": []
+    }
+  ],
+  "tags": [
+    {
+      "name": "Authentication",
+      "description": "Authentication Endpoints"
+    },
+    {
+      "name": "Ratings",
+      "description": "Rating Management Endpoints"
+    },
+    {
+      "name": "Property Management",
+      "description": "Endpoints for managing properties"
+    },
+    {
+      "name": "Profiles",
+      "description": "Profile Management Endpoints"
+    },
+    {
+      "name": "Component Types",
+      "description": "API for managing component types"
+    },
+    {
+      "name": "Component Management",
+      "description": "API for managing components"
+    },
+    {
+      "name": "Roles",
+      "description": "Role Management Endpoints"
+    },
+    {
+      "name": "Users",
+      "description": "User Management Endpoints"
+    }
+  ],
+  "paths": {
+    "/api/v1/technician-inventories/technician/{technicianId}/stocks/{componentId}": {
+      "get": {
+        "tags": [
+          "technician-inventory-controller"
+        ],
+        "operationId": "getStockItemDetails",
+        "parameters": [
+          {
+            "name": "technicianId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          },
+          {
+            "name": "componentId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComponentStockResource"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "technician-inventory-controller"
+        ],
+        "operationId": "updateComponentStock",
+        "parameters": [
+          {
+            "name": "technicianId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          },
+          {
+            "name": "componentId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateComponentStockResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "newQuantity": 5,
+                    "newAlertThreshold": 2
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TechnicianInventoryResource"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "technician-inventory-controller"
+        ],
+        "operationId": "deleteComponentFromInventory",
+        "parameters": [
+          {
+            "name": "technicianId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          },
+          {
+            "name": "componentId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v1/services/{serviceId}": {
+      "get": {
+        "tags": [
+          "service-controller"
+        ],
+        "operationId": "getById",
+        "parameters": [
+          {
+            "name": "serviceId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServiceEntity"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "service-controller"
+        ],
+        "operationId": "update",
+        "parameters": [
+          {
+            "name": "serviceId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateServiceResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "name": "Inspección eléctrica",
+                    "description": "Inspección de tablero",
+                    "basePrice": 90.0,
+                    "estimatedTime": "60 min",
+                    "category": "Mantenimiento",
+                    "isVisible": true,
+                    "createdBy": "1",
+                    "policy": {
+                      "cancellationPolicy": "24 horas",
+                      "termsAndConditions": "Servicio de prueba"
+                    },
+                    "restriction": {
+                      "unavailableDistricts": [],
+                      "forbiddenDays": [],
+                      "requiresSpecialCertification": false
+                    },
+                    "tags": [
+                      {
+                        "name": "Revisión"
+                      }
+                    ],
+                    "components": [
+                      {
+                        "componentId": "1",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "service-controller"
+        ],
+        "operationId": "delete",
+        "parameters": [
+          {
+            "name": "serviceId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/service-operations/status": {
+      "put": {
+        "tags": [
+          "service-operations-controller"
+        ],
+        "summary": "Update service operation status",
+        "operationId": "updateStatus",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateServiceStatusResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "requestId": 1,
+                    "newStatus": "COMPLETED"
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v1/schedules/{scheduleId}": {
+      "put": {
+        "tags": [
+          "schedule-controller"
+        ],
+        "operationId": "update_1",
+        "parameters": [
+          {
+            "name": "scheduleId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateScheduleResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "technicianId": "1",
+                    "day": "MONDAY",
+                    "startTime": "09:00",
+                    "endTime": "13:00"
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "schedule-controller"
+        ],
+        "operationId": "delete_1",
+        "parameters": [
+          {
+            "name": "scheduleId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/requests/{id}": {
+      "get": {
+        "tags": [
+          "request-controller"
+        ],
+        "operationId": "getRequestById",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/Request"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "request-controller"
+        ],
+        "operationId": "updateRequest",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateRequestResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "clientId": "1",
+                    "technicianId": "1",
+                    "propertyId": "11111111-1111-4111-8111-111111111111",
+                    "serviceId": "1",
+                    "problemDescription": "Revisión de un tablero",
+                    "scheduledDate": "2026-12-10",
+                    "bill": {
+                      "billingPeriod": "2026-11",
+                      "energyConsumed": 145.0,
+                      "amountPaid": 110.5,
+                      "billImageUrl": "https://example.test/recibo.jpg"
+                    },
+                    "photos": [
+                      {
+                        "photoId": "foto-01",
+                        "url": "https://example.test/tablero.jpg"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/MessageResource"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "request-controller"
+        ],
+        "operationId": "deleteRequest",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/MessageResource"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/ratings": {
+      "get": {
+        "tags": [
+          "Ratings"
+        ],
+        "summary": "Get all ratings",
+        "operationId": "getAllRatings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RatingResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Ratings"
+        ],
+        "summary": "Update a rating",
+        "operationId": "updateRating",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateRatingResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "ratingId": 1,
+                    "score": 4,
+                    "comment": "Comentario actualizado"
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Rating updated successfully"
+          },
+          "404": {
+            "description": "Rating not found"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Ratings"
+        ],
+        "summary": "Create a new rating",
+        "operationId": "createRating",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateRatingResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "requestId": 1,
+                    "score": 5,
+                    "comment": "Atención puntual",
+                    "raterId": "1",
+                    "technicianId": 1
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Rating created successfully",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "integer",
+                  "format": "int64"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input"
+          }
+        }
+      }
+    },
+    "/api/v1/properties/{propertyId}": {
+      "get": {
+        "tags": [
+          "Property Management"
+        ],
+        "summary": "Retrieve a property by ID",
+        "description": "Fetches details of a specific property using its ID.",
+        "operationId": "getPropertyById",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "description": "UUID of the property",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "example": "11111111-1111-4111-8111-111111111111"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved the property details",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PropertyResource"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Property not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PropertyResource"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Property Management"
+        ],
+        "summary": "Update an existing property",
+        "description": "Updates the details of an existing property.",
+        "operationId": "updateProperty",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "description": "UUID of the property to update",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "example": "11111111-1111-4111-8111-111111111111"
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdatePropertyResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "address": {
+                      "street": "Av. Ejemplo",
+                      "number": "124",
+                      "city": "Lima",
+                      "postalCode": "15001",
+                      "country": "Peru",
+                      "latitude": -12.04,
+                      "longitude": -77.04
+                    },
+                    "region": "Lima",
+                    "district": "Lima"
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successfully updated the property",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PropertyResource"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Property not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PropertyResource"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid property details",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PropertyResource"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Property Management"
+        ],
+        "summary": "Delete a property",
+        "description": "Deletes a property using its ID.",
+        "operationId": "deleteProperty",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "description": "UUID of the property to delete",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "example": "11111111-1111-4111-8111-111111111111"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successfully deleted the property"
+          },
+          "404": {
+            "description": "Property not found"
+          }
+        }
+      }
+    },
+    "/api/v1/profiles/{profileId}": {
+      "get": {
+        "tags": [
+          "Profiles"
+        ],
+        "operationId": "getProfileById",
+        "parameters": [
+          {
+            "name": "profileId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProfileResource"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Profiles"
+        ],
+        "operationId": "updateProfile",
+        "parameters": [
+          {
+            "name": "profileId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProfileResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "id": 1,
+                    "firstName": "Alex",
+                    "lastName": "Ejemplo",
+                    "email": "alex@example.test",
+                    "street": "Av. Ejemplo 123",
+                    "role": "HOMEOWNER",
+                    "additionalInfoOrCertification": "Perfil de prueba"
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProfileResource"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Profiles"
+        ],
+        "operationId": "deleteProfile",
+        "parameters": [
+          {
+            "name": "profileId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/components/{componentId}": {
+      "get": {
+        "tags": [
+          "Component Management"
+        ],
+        "summary": "Get a component by ID",
+        "description": "Retrieve a specific component using its unique identifier.",
+        "operationId": "getComponentById",
+        "parameters": [
+          {
+            "name": "componentId",
+            "in": "path",
+            "description": "Long of the component to retrieve",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Component found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComponentResource"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Component not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComponentResource"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Component Management"
+        ],
+        "summary": "Update an existing component",
+        "description": "Update the details of an existing component.",
+        "operationId": "updateComponent",
+        "parameters": [
+          {
+            "name": "componentId",
+            "in": "path",
+            "description": "Long of the component to update",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateComponentResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "name": "Interruptor termomagnético",
+                    "description": "Interruptor de tablero",
+                    "componentTypeId": 1,
+                    "isActive": true
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Component updated successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComponentResource"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Component not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComponentResource"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Component Management"
+        ],
+        "summary": "Delete a component",
+        "description": "Delete a specific component using its unique identifier.",
+        "operationId": "deleteComponent",
+        "parameters": [
+          {
+            "name": "componentId",
+            "in": "path",
+            "description": "Long of the component to delete",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Component deleted successfully"
+          },
+          "404": {
+            "description": "Component not found"
+          }
+        }
+      }
+    },
+    "/api/v1/technician-inventories": {
+      "post": {
+        "tags": [
+          "technician-inventory-controller"
+        ],
+        "operationId": "createTechnicianInventory",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TechnicianInventoryResource"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/technician-inventories/technician/{technicianId}/stocks": {
+      "post": {
+        "tags": [
+          "technician-inventory-controller"
+        ],
+        "operationId": "addComponentToStock",
+        "parameters": [
+          {
+            "name": "technicianId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddComponentStockResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "componentId": 1,
+                    "quantity": 6,
+                    "alertThreshold": 2
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TechnicianInventoryResource"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/services": {
+      "get": {
+        "tags": [
+          "service-controller"
+        ],
+        "operationId": "getAllServices",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CreateServiceResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "service-controller"
+        ],
+        "operationId": "create",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateServiceResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "name": "Inspección eléctrica",
+                    "description": "Inspección de tablero",
+                    "basePrice": 90.0,
+                    "estimatedTime": "60 min",
+                    "category": "Mantenimiento",
+                    "isVisible": true,
+                    "createdBy": "1",
+                    "policy": {
+                      "cancellationPolicy": "24 horas",
+                      "termsAndConditions": "Servicio de prueba"
+                    },
+                    "restriction": {
+                      "unavailableDistricts": [],
+                      "forbiddenDays": [],
+                      "requiresSpecialCertification": false
+                    },
+                    "tags": [
+                      {
+                        "name": "Revisión"
+                      }
+                    ],
+                    "components": [
+                      {
+                        "componentId": "1",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "integer",
+                  "format": "int64"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/service-operations": {
+      "get": {
+        "tags": [
+          "service-operations-controller"
+        ],
+        "summary": "Get all service operations",
+        "operationId": "getAll",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ServiceOperationResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "service-operations-controller"
+        ],
+        "summary": "Create a new service operation",
+        "operationId": "createServiceOperation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateServiceOperationResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "technicianId": 1
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "integer",
+                  "format": "int64"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/schedules": {
+      "post": {
+        "tags": [
+          "schedule-controller"
+        ],
+        "operationId": "create_1",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateScheduleResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "technicianId": "1",
+                    "day": "MONDAY",
+                    "startTime": "09:00",
+                    "endTime": "12:00"
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "integer",
+                  "format": "int64"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/requests": {
+      "post": {
+        "tags": [
+          "request-controller"
+        ],
+        "operationId": "createRequest",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateRequestResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "clientId": "1",
+                    "technicianId": "1",
+                    "propertyId": "11111111-1111-4111-8111-111111111111",
+                    "serviceId": "1",
+                    "problemDescription": "Revisión de un tablero",
+                    "scheduledDate": "2026-12-10",
+                    "bill": {
+                      "billingPeriod": "2026-11",
+                      "energyConsumed": 145.0,
+                      "amountPaid": 110.5,
+                      "billImageUrl": "https://example.test/recibo.jpg"
+                    },
+                    "photos": [
+                      {
+                        "photoId": "foto-01",
+                        "url": "https://example.test/tablero.jpg"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/MessageResource"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/reports": {
+      "get": {
+        "tags": [
+          "reports-controller"
+        ],
+        "summary": "Get all reports",
+        "operationId": "getAllReports",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ReportResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "reports-controller"
+        ],
+        "summary": "Create a report",
+        "operationId": "createReport",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateReportResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "requestId": 1,
+                    "reportType": "OBSERVATION",
+                    "description": "Revisión del tablero completada"
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "integer",
+                  "format": "int64"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/properties": {
+      "get": {
+        "tags": [
+          "Property Management"
+        ],
+        "summary": "Retrieve all properties",
+        "description": "Fetches a list of all properties.",
+        "operationId": "getAllProperties",
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved the list of properties",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PropertyResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Property Management"
+        ],
+        "summary": "Create a new property",
+        "description": "Creates a new property with the provided details.",
+        "operationId": "createProperty",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreatePropertyResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "ownerId": "1",
+                    "address": {
+                      "street": "Av. Ejemplo",
+                      "number": "123",
+                      "city": "Lima",
+                      "postalCode": "15001",
+                      "country": "Peru",
+                      "latitude": -12.04,
+                      "longitude": -77.04
+                    },
+                    "region": "Lima",
+                    "district": "Lima"
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successfully created the property",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PropertyResource"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid property details",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PropertyResource"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal server error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PropertyResource"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/profiles": {
+      "get": {
+        "tags": [
+          "Profiles"
+        ],
+        "operationId": "getAllProfiles",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProfileResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Profiles"
+        ],
+        "operationId": "createProfile",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateProfileResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "firstName": "Alex",
+                    "lastName": "Ejemplo",
+                    "email": "alex@example.test",
+                    "street": "Av. Ejemplo 123",
+                    "role": "HOMEOWNER",
+                    "additionalInfoOrCertification": "Perfil de prueba"
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProfileResource"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/photos": {
+      "post": {
+        "tags": [
+          "report-photo-controller"
+        ],
+        "operationId": "addPhoto",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateReportPhotoResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "reportId": 1,
+                    "url": "https://example.test/reporte.jpg"
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/components": {
+      "get": {
+        "tags": [
+          "Component Management"
+        ],
+        "summary": "Get all components",
+        "description": "Retrieve a list of all components.",
+        "operationId": "getAllComponents",
+        "responses": {
+          "200": {
+            "description": "List of components retrieved successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ComponentResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Component Management"
+        ],
+        "summary": "Create a new component",
+        "description": "Create a new component with the provided details.",
+        "operationId": "createComponent",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateComponentResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "name": "Interruptor termomagnético",
+                    "description": "Interruptor de prueba",
+                    "componentTypeId": 1,
+                    "isActive": true
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Component created successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComponentResource"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input data",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComponentResource"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal server error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComponentResource"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/component-types": {
+      "get": {
+        "tags": [
+          "Component Types"
+        ],
+        "summary": "Get all component types",
+        "description": "Retrieve a list of all available component types.",
+        "operationId": "getAllComponentTypes",
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved the list of component types",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComponentTypeResource"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Component Types"
+        ],
+        "summary": "Create a new component type",
+        "description": "Create a new component type and return its details.",
+        "operationId": "createComponentType",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateComponentTypeResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "name": "Interruptores",
+                    "description": "Elementos de protección"
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successfully created the component type",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComponentTypeResource"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input data",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComponentTypeResource"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal server error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComponentTypeResource"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/authentication/sign-up": {
+      "post": {
+        "tags": [
+          "Authentication"
+        ],
+        "operationId": "signUp",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SignUpResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "username": "alex@example.test",
+                    "password": "CLAVE_FICTICIA_DEMO",
+                    "roles": [
+                      "ROLE_HOMEOWNER"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserResource"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/authentication/sign-in": {
+      "post": {
+        "tags": [
+          "Authentication"
+        ],
+        "operationId": "signIn",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SignInResource"
+              },
+              "examples": {
+                "demo": {
+                  "summary": "Solicitud de ejemplo con datos ficticios",
+                  "value": {
+                    "username": "alex@example.test",
+                    "password": "CLAVE_FICTICIA_DEMO"
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AuthenticatedUserResource"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/users": {
+      "get": {
+        "tags": [
+          "Users"
+        ],
+        "operationId": "getAllUsers",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/UserResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/users/{userId}": {
+      "get": {
+        "tags": [
+          "Users"
+        ],
+        "operationId": "getUserById",
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserResource"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/users/me": {
+      "get": {
+        "tags": [
+          "Users"
+        ],
+        "operationId": "getCurrentUser",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserResource"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/technicians/{technicianId}/schedules": {
+      "get": {
+        "tags": [
+          "schedule-controller"
+        ],
+        "operationId": "getByTechnician",
+        "parameters": [
+          {
+            "name": "technicianId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "1"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ScheduleAggregate"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/technician-inventories/technician/{technicianId}": {
+      "get": {
+        "tags": [
+          "technician-inventory-controller"
+        ],
+        "operationId": "getInventoryByTechnicianId",
+        "parameters": [
+          {
+            "name": "technicianId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TechnicianInventoryResource"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/technician-inventories/low-stock": {
+      "get": {
+        "tags": [
+          "technician-inventory-controller"
+        ],
+        "operationId": "getInventoriesWithLowStock",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/TechnicianInventoryResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/service-operations/{serviceOperationId}": {
+      "get": {
+        "tags": [
+          "service-operations-controller"
+        ],
+        "summary": "Get a service operation by ID",
+        "operationId": "getById_1",
+        "parameters": [
+          {
+            "name": "serviceOperationId",
+            "in": "path",
+            "description": "Id of the service operation",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Found successfully",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServiceOperationResource"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServiceOperationResource"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/service-operations/technicians/{technicianId}": {
+      "get": {
+        "tags": [
+          "service-operations-controller"
+        ],
+        "summary": "Get service operations by technician ID",
+        "operationId": "getServiceOperationsByTechnicianId",
+        "parameters": [
+          {
+            "name": "technicianId",
+            "in": "path",
+            "description": "Id of the technician",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ServiceOperationResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/roles": {
+      "get": {
+        "tags": [
+          "Roles"
+        ],
+        "operationId": "getAllRoles",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RoleResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/ap/v1/roles": {
+      "get": {
+        "tags": [
+          "Roles"
+        ],
+        "operationId": "getAllRoles_1",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RoleResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/requests/clients/{clientId}/requests": {
+      "get": {
+        "tags": [
+          "request-controller"
+        ],
+        "operationId": "getRequestsByClient",
+        "parameters": [
+          {
+            "name": "clientId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "1"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Request"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/reports/{reportId}": {
+      "get": {
+        "tags": [
+          "reports-controller"
+        ],
+        "summary": "Get report by ID",
+        "operationId": "getReportById",
+        "parameters": [
+          {
+            "name": "reportId",
+            "in": "path",
+            "description": "Id of the report",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReportResource"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "reports-controller"
+        ],
+        "summary": "Delete a report",
+        "operationId": "deleteReport",
+        "parameters": [
+          {
+            "name": "reportId",
+            "in": "path",
+            "description": "Id of the report",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v1/reports/requests/{requestId}": {
+      "get": {
+        "tags": [
+          "reports-controller"
+        ],
+        "summary": "Get reports by request ID",
+        "operationId": "getReportsByRequestId",
+        "parameters": [
+          {
+            "name": "requestId",
+            "in": "path",
+            "description": "Request ID",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ReportResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/ratings/{ratingId}": {
+      "get": {
+        "tags": [
+          "Ratings"
+        ],
+        "summary": "Get rating by ID",
+        "operationId": "getRatingById",
+        "parameters": [
+          {
+            "name": "ratingId",
+            "in": "path",
+            "description": "Id of the rating",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Found rating",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/RatingResource"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Rating not found"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Ratings"
+        ],
+        "summary": "Delete a rating",
+        "operationId": "deleteRating",
+        "parameters": [
+          {
+            "name": "ratingId",
+            "in": "path",
+            "description": "Id of the rating",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Rating deleted successfully"
+          },
+          "404": {
+            "description": "Rating not found"
+          }
+        }
+      }
+    },
+    "/api/v1/ratings/technicians/{technicianId}": {
+      "get": {
+        "tags": [
+          "Ratings"
+        ],
+        "summary": "Get ratings by technician ID",
+        "operationId": "getRatingsByTechnicianId",
+        "parameters": [
+          {
+            "name": "technicianId",
+            "in": "path",
+            "description": "Technician ID",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RatingResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/ratings/requests/{requestId}": {
+      "get": {
+        "tags": [
+          "Ratings"
+        ],
+        "summary": "Get ratings by request ID",
+        "operationId": "getRatingsByRequestId",
+        "parameters": [
+          {
+            "name": "requestId",
+            "in": "path",
+            "description": "Request ID",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RatingResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/properties/owner/{ownerId}": {
+      "get": {
+        "tags": [
+          "Property Management"
+        ],
+        "summary": "Retrieve properties by owner ID",
+        "description": "Fetches a list of properties associated with a specific owner.",
+        "operationId": "getAllPropertiesByOwnerId",
+        "parameters": [
+          {
+            "name": "ownerId",
+            "in": "path",
+            "description": "UUID of the owner",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "example": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved the list of properties",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PropertyResource"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid owner ID format",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PropertyResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/profiles/search": {
+      "get": {
+        "tags": [
+          "Profiles"
+        ],
+        "operationId": "searchProfiles",
+        "parameters": [
+          {
+            "name": "email",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "example": "alex@example.test"
+          },
+          {
+            "name": "role",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "HOMEOWNER",
+                "TECHNICIAN"
+              ]
+            },
+            "example": "HOMEOWNER"
+          },
+          {
+            "name": "firstName",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "example": "Alex"
+          },
+          {
+            "name": "lastName",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "example": "Ejemplo"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProfileResource"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/profiles/me": {
+      "get": {
+        "tags": [
+          "Profiles"
+        ],
+        "operationId": "getCurrentProfile",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProfileResource"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "UpdateComponentStockResource": {
+        "type": "object",
+        "properties": {
+          "newQuantity": {
+            "type": "integer",
+            "format": "int32",
+            "minimum": 0
+          },
+          "newAlertThreshold": {
+            "type": "integer",
+            "format": "int32",
+            "minimum": 0
+          }
+        }
+      },
+      "ComponentStockResource": {
+        "type": "object",
+        "properties": {
+          "componentStockId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "componentId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "componentName": {
+            "type": "string"
+          },
+          "quantityAvailable": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "alertThreshold": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "lastUpdated": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "TechnicianInventoryResource": {
+        "type": "object",
+        "properties": {
+          "inventoryId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "technicianId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "stock": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ComponentStockResource"
+            }
+          }
+        }
+      },
+      "ComponentQuantityResource": {
+        "type": "object",
+        "properties": {
+          "componentId": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "integer",
+            "format": "int32"
+          }
+        }
+      },
+      "CreateServiceResource": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "basePrice": {
+            "type": "number",
+            "format": "double"
+          },
+          "estimatedTime": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "isVisible": {
+            "type": "boolean"
+          },
+          "createdBy": {
+            "type": "string"
+          },
+          "policy": {
+            "$ref": "#/components/schemas/PolicyResource"
+          },
+          "restriction": {
+            "$ref": "#/components/schemas/RestrictionResource"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TagResource"
+            }
+          },
+          "components": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ComponentQuantityResource"
+            }
+          }
+        }
+      },
+      "PolicyResource": {
+        "type": "object",
+        "properties": {
+          "cancellationPolicy": {
+            "type": "string"
+          },
+          "termsAndConditions": {
+            "type": "string"
+          }
+        }
+      },
+      "RestrictionResource": {
+        "type": "object",
+        "properties": {
+          "unavailableDistricts": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "forbiddenDays": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "requiresSpecialCertification": {
+            "type": "boolean"
+          }
+        }
+      },
+      "TagResource": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          }
+        }
+      },
+      "UpdateServiceStatusResource": {
+        "type": "object",
+        "properties": {
+          "requestId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "newStatus": {
+            "type": "string"
+          }
+        }
+      },
+      "UpdateScheduleResource": {
+        "type": "object",
+        "properties": {
+          "technicianId": {
+            "type": "string"
+          },
+          "day": {
+            "type": "string"
+          },
+          "startTime": {
+            "type": "string"
+          },
+          "endTime": {
+            "type": "string"
+          }
+        }
+      },
+      "BillResource": {
+        "type": "object",
+        "properties": {
+          "billingPeriod": {
+            "type": "string"
+          },
+          "energyConsumed": {
+            "type": "number",
+            "format": "double"
+          },
+          "amountPaid": {
+            "type": "number",
+            "format": "double"
+          },
+          "billImageUrl": {
+            "type": "string"
+          }
+        }
+      },
+      "CreateRequestResource": {
+        "type": "object",
+        "properties": {
+          "clientId": {
+            "type": "string"
+          },
+          "technicianId": {
+            "type": "string"
+          },
+          "propertyId": {
+            "type": "string"
+          },
+          "serviceId": {
+            "type": "string"
+          },
+          "problemDescription": {
+            "type": "string"
+          },
+          "scheduledDate": {
+            "type": "string",
+            "format": "date"
+          },
+          "bill": {
+            "$ref": "#/components/schemas/BillResource"
+          },
+          "photos": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PhotoResource"
+            }
+          }
+        }
+      },
+      "PhotoResource": {
+        "type": "object",
+        "properties": {
+          "photoId": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          }
+        }
+      },
+      "MessageResource": {
+        "type": "object",
+        "properties": {
+          "message": {
+            "type": "string"
+          }
+        }
+      },
+      "UpdateRatingResource": {
+        "type": "object",
+        "properties": {
+          "ratingId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "score": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "comment": {
+            "type": "string"
+          }
+        }
+      },
+      "AddressResource": {
+        "type": "object",
+        "properties": {
+          "street": {
+            "type": "string"
+          },
+          "number": {
+            "type": "string"
+          },
+          "city": {
+            "type": "string"
+          },
+          "postalCode": {
+            "type": "string"
+          },
+          "country": {
+            "type": "string"
+          },
+          "latitude": {
+            "type": "number",
+            "format": "float"
+          },
+          "longitude": {
+            "type": "number",
+            "format": "float"
+          }
+        }
+      },
+      "UpdatePropertyResource": {
+        "type": "object",
+        "description": "Updated details of the property",
+        "properties": {
+          "address": {
+            "$ref": "#/components/schemas/AddressResource"
+          },
+          "region": {
+            "type": "string",
+            "minLength": 1
+          },
+          "district": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "address",
+          "district",
+          "region"
+        ]
+      },
+      "DistrictResource": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          }
+        }
+      },
+      "PropertyResource": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "ownerId": {
+            "type": "string"
+          },
+          "address": {
+            "$ref": "#/components/schemas/AddressResource"
+          },
+          "region": {
+            "$ref": "#/components/schemas/RegionResource"
+          },
+          "district": {
+            "$ref": "#/components/schemas/DistrictResource"
+          }
+        }
+      },
+      "RegionResource": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          }
+        }
+      },
+      "ProfileResource": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "firstName": {
+            "type": "string"
+          },
+          "lastName": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "street": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "HOMEOWNER",
+              "TECHNICIAN"
+            ]
+          },
+          "additionalInfoOrCertification": {
+            "type": "string"
+          }
+        }
+      },
+      "UpdateComponentResource": {
+        "type": "object",
+        "description": "Updated details of the component",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string"
+          },
+          "componentTypeId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "isActive": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "name"
+        ]
+      },
+      "ComponentResource": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "isActive": {
+            "type": "boolean"
+          },
+          "componentTypeId": {
+            "type": "integer",
+            "format": "int64"
+          }
+        }
+      },
+      "AddComponentStockResource": {
+        "type": "object",
+        "properties": {
+          "componentId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "quantity": {
+            "type": "integer",
+            "format": "int32",
+            "minimum": 1
+          },
+          "alertThreshold": {
+            "type": "integer",
+            "format": "int32",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "componentId"
+        ]
+      },
+      "CreateServiceOperationResource": {
+        "type": "object",
+        "properties": {
+          "technicianId": {
+            "type": "integer",
+            "format": "int64"
+          }
+        }
+      },
+      "CreateScheduleResource": {
+        "type": "object",
+        "properties": {
+          "technicianId": {
+            "type": "string"
+          },
+          "day": {
+            "type": "string"
+          },
+          "startTime": {
+            "type": "string"
+          },
+          "endTime": {
+            "type": "string"
+          }
+        }
+      },
+      "CreateReportResource": {
+        "type": "object",
+        "properties": {
+          "requestId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "reportType": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      },
+      "CreateRatingResource": {
+        "type": "object",
+        "properties": {
+          "requestId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "score": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "comment": {
+            "type": "string"
+          },
+          "raterId": {
+            "type": "string"
+          },
+          "technicianId": {
+            "type": "integer",
+            "format": "int64"
+          }
+        }
+      },
+      "CreatePropertyResource": {
+        "type": "object",
+        "description": "Details of the property to create",
+        "properties": {
+          "ownerId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "address": {
+            "$ref": "#/components/schemas/AddressResource"
+          },
+          "region": {
+            "type": "string",
+            "minLength": 1
+          },
+          "district": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "address",
+          "district",
+          "ownerId",
+          "region"
+        ]
+      },
+      "CreateProfileResource": {
+        "type": "object",
+        "properties": {
+          "firstName": {
+            "type": "string"
+          },
+          "lastName": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "street": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "HOMEOWNER",
+              "TECHNICIAN"
+            ]
+          },
+          "additionalInfoOrCertification": {
+            "type": "string"
+          }
+        }
+      },
+      "CreateReportPhotoResource": {
+        "type": "object",
+        "properties": {
+          "reportId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "reportId",
+          "url"
+        ]
+      },
+      "CreateComponentResource": {
+        "type": "object",
+        "description": "Details of the component to create",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string"
+          },
+          "componentTypeId": {
+            "type": "integer",
+            "format": "int64",
+            "minimum": 1
+          },
+          "isActive": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "componentTypeId",
+          "name"
+        ]
+      },
+      "CreateComponentTypeResource": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      },
+      "ComponentTypeResource": {
+        "type": "object",
+        "properties": {
+          "componentTypeId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      },
+      "SignUpResource": {
+        "type": "object",
+        "properties": {
+          "username": {
+            "type": "string"
+          },
+          "password": {
+            "type": "string"
+          },
+          "roles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "UserResource": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "username": {
+            "type": "string"
+          },
+          "roles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "SignInResource": {
+        "type": "object",
+        "properties": {
+          "username": {
+            "type": "string"
+          },
+          "password": {
+            "type": "string"
+          }
+        }
+      },
+      "AuthenticatedUserResource": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "username": {
+            "type": "string"
+          },
+          "token": {
+            "type": "string"
+          }
+        }
+      },
+      "ScheduleAggregate": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updatedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "technicianId": {
+            "type": "string"
+          },
+          "day": {
+            "type": "string"
+          },
+          "startTime": {
+            "type": "string"
+          },
+          "endTime": {
+            "type": "string"
+          }
+        }
+      },
+      "ComponentQuantity": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "componentId": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "integer",
+            "format": "int32"
+          }
+        }
+      },
+      "Policy": {
+        "type": "object",
+        "properties": {
+          "cancellationPolicy": {
+            "type": "string"
+          },
+          "termsAndConditions": {
+            "type": "string"
+          }
+        }
+      },
+      "Restriction": {
+        "type": "object",
+        "properties": {
+          "unavailableDistricts": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "forbiddenDays": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "requiresSpecialCertification": {
+            "type": "boolean"
+          }
+        }
+      },
+      "ServiceEntity": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updatedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "basePrice": {
+            "type": "number",
+            "format": "double"
+          },
+          "estimatedTime": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "createdBy": {
+            "type": "string"
+          },
+          "policy": {
+            "$ref": "#/components/schemas/Policy"
+          },
+          "restriction": {
+            "$ref": "#/components/schemas/Restriction"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Tag"
+            }
+          },
+          "components": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ComponentQuantity"
+            }
+          },
+          "visible": {
+            "type": "boolean"
+          }
+        }
+      },
+      "Tag": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "name": {
+            "type": "string"
+          }
+        }
+      },
+      "ServiceOperationResource": {
+        "type": "object",
+        "properties": {
+          "requestId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "technicianId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "startedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "completedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "currentStatus": {
+            "type": "string"
+          }
+        }
+      },
+      "RoleResource": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "name": {
+            "type": "string"
+          }
+        }
+      },
+      "Bill": {
+        "type": "object",
+        "properties": {
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updatedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "billingPeriod": {
+            "type": "string"
+          },
+          "energyConsumed": {
+            "type": "number",
+            "format": "double"
+          },
+          "amountPaid": {
+            "type": "number",
+            "format": "double"
+          },
+          "billImageUrl": {
+            "type": "string"
+          }
+        }
+      },
+      "Photo": {
+        "type": "object",
+        "properties": {
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updatedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "photoId": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          }
+        }
+      },
+      "Request": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updatedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "clientId": {
+            "type": "string"
+          },
+          "technicianId": {
+            "type": "string"
+          },
+          "propertyId": {
+            "type": "string"
+          },
+          "serviceId": {
+            "type": "string"
+          },
+          "problemDescription": {
+            "type": "string"
+          },
+          "scheduledDate": {
+            "type": "string",
+            "format": "date"
+          },
+          "bill": {
+            "$ref": "#/components/schemas/Bill"
+          },
+          "photos": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Photo"
+            }
+          }
+        }
+      },
+      "ReportResource": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "requestId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "reportType": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      },
+      "RatingResource": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "requestId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "score": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "comment": {
+            "type": "string"
+          },
+          "raterId": {
+            "type": "string"
+          },
+          "technicianId": {
+            "type": "integer",
+            "format": "int64"
+          }
+        }
+      }
+    },
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "name": "bearerAuth",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
+    }
+  }
+}
