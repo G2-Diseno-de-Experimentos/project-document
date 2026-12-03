@@ -207,10 +207,10 @@ El panel **Contributors** muestra los commits acumulados por integrante: Wuux1 (
     - [8.1.4. Question Backlog](#814-question-backlog)
     - [8.1.5. Experiment Cards](#815-experiment-cards)
   - [8.2. Experiment Design](#82-experiment-design)
-    - [8.2.1. Hypotheses](#821-hypotheses)
-    - [8.2.2. Experiment Measures](#822-experiment-measures)
-    - [8.2.3. Conditions](#823-conditions)
-    - [8.2.4. Scale Calculations and Decisions](#824-scale-calculations-and-decisions)
+    - [8.2.1. Hypotheses](docs/8.2-diseno-experimental.md#821-hypotheses)
+    - [8.2.2. Experiment Measures](docs/8.2-diseno-experimental.md#822-experiment-measures)
+    - [8.2.3. Conditions](docs/8.2-diseno-experimental.md#823-conditions)
+    - [8.2.4. Scale Calculations and Decisions](docs/8.2-diseno-experimental.md#824-scale-calculations-and-decisions)
     - [8.2.5. Methods Selection](#825-methods-selection)
     - [8.2.6. Data Analytics: Goals, KPIs and Metrics Selection](#826-data-analytics-goals-kpis-and-metrics-selection)
     - [8.2.7. Web and Mobile Tracking Plan](#827-web-and-mobile-tracking-plan)
@@ -4511,6 +4511,10 @@ EC-12 — Q12: Solicitud de evaluación profesional desde una alerta
   - **Control de sesgos:** Asignación aleatoria, mismo contenido de alerta, acceso equivalente a las demás funcionalidades y registro separado de clic, inicio y finalización.
   - **Escala de decisión:** Desfavorable: tasa inferior al 30 %. Aceptable: desde 30 % hasta menos del 40 %. Ideal: desde 40 % hasta menos del 50 %. Excelente: 50 % o más. También debe superarse la tasa del control.
   - **Método:** Experimento A/B con prototipo interactivo, telemetría de eventos y análisis de tasas de inicio y finalización del flujo.
+
+## 8.2. Experiment Design
+
+[Hipótesis, medidas, condiciones y escalas de decisión](docs/8.2-diseno-experimental.md)
 
 ### 8.2.5. Methods Selection
 
