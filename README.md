@@ -1677,6 +1677,8 @@ El Product Backlog reúne y prioriza las historias de usuario identificadas para
 | 65|US-65|Visualización de calificaciones y reseñas|EP-07|Baja|3 |
 | 66|US-66|Retroalimentación directa del servicio|EP-07|Baja|3 |
 
+Los IDs US-01 a US-66 conservan el orden, las prioridades y los Story Points del backlog base. La cobertura por funcionalidad y la distinción entre capacidad prevista, implementación y prueba se detallan en la [matriz de trazabilidad y Sprint Backlogs](docs/trazabilidad-av1.md). Las historias experimentales usan sus propios IDs en [8.3.2](#832-to-be-product-backlog).
+
 El tablero de Product Backlog de ElectroLink en Trello: https://trello.com/b/vEA621A6/electrolink-product-backlog, refleja este mismo conjunto de historias y utiliza las columnas **Product Backlog**, **Sprint Backlog**, **En progreso**, **En revisión** y **Terminado**.
 
 ## 3.4. Impact Mapping
@@ -2247,16 +2249,19 @@ Este procedimiento permite mantener una versión publicada de la Landing Page al
 
 #### Sprint Planning 1
 
-| Sprint #|Sprint 1|||||| |
-|----------------|----------|---|------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|---------------------|-------------------|------------|
-| **User Story**|| **Work-Item/task**||||||
-| **ID**|**Title**|**Id**|**Title**|**Description**|**Estimation(Hrs)**|**Assigned To**|**Status** |
-| **US-08**|Ver Información del Startup|T001|Actualización de startup|Actualizar la información sobre los miembros de la startup pertenecientes al proyecto|1|Leonardo Prieto|Done |
-| **US-27**|Entrar a un dashboard Personalizado|T001|Mejorar la visualización del dashboard para el propietario|Mejorar el estilo y la estructura funcional del dashboard orientado para el tipo de usuario "Homeowner"|1|Ivo Machado|Done |
-||| T002|Mejorar la visualización del dashboard para el proveedor|Mejorar el estilo y la estructura funcional del dashboard orientado para el tipo de usuario "Provider/Technician"|2|Juan Wang|Done |
-| **US-13**|Registro de cuentas como Dueño de Hogar|T001|Mejorar la visualización del formulario|Actualizar la estructura y estilos del formulario de la sección 'Sign up'|1|Jorge Retuerto|Done |
-| **US-17**|Inicio de sesión de usuarios|T001|Mejorar la visualización del formulario|Actualizar la estructura y estilos del formulario de la sección 'Sign in'|1|Leonardo Prieto|Done |
-| **TS-13**|Conectar a Base de Datos|T001|Desplegar el Backend|Actualizar el despliegue de los servicios web (Backend)|1|Ivo Machado|Done |
+**Objetivo.** Preparar la presentación de la startup, el acceso y los paneles por rol, y dejar el backend conectado para la demostración inicial. La siguiente tabla descompone el trabajo en tareas de **4 a 8 horas**. Las horas son estimaciones retrospectivas de planificación. Los responsables consignados proceden del registro del sprint.
+
+| Historia | Tarea | Entregable verificable | Horas estimadas | Responsable |
+|---|---|---|---:|---|
+| US-08 | SP1-T01 · Actualizar la sección Startup | Incorporar perfiles y fotografías, revisar presentación y enlaces de la sección. | 4 | Leonardo Prieto |
+| US-27 | SP1-T02 · Ajustar el panel del propietario | Reorganizar navegación y accesos a propiedades y solicitudes en el panel. | 6 | Ivo Machado |
+| US-27 | SP1-T03 · Ajustar el panel del técnico | Reorganizar navegación y accesos a la agenda y al seguimiento de servicios. | 6 | Juan Wang |
+| US-13 | SP1-T04 · Ajustar el formulario de registro | Mejorar la estructura y los mensajes de validación del formulario del propietario. | 4 | Jorge Retuerto |
+| US-17 | SP1-T05 · Ajustar el inicio de sesión | Mejorar el formulario y comprobar la entrada al panel del rol autenticado. | 4 | Leonardo Prieto |
+| TS-13 | SP1-T06 · Configurar el despliegue de la API | Construir el contenedor, configurar la base en el entorno de despliegue y comprobar el arranque y Swagger. | 6 | Ivo Machado |
+| | | **Total estimado** | **30** | |
+
+[Ver trazabilidad desde las historias hasta las pruebas y evidencias](docs/trazabilidad-av1.md#sprint-1).
 
 #### Sprint Planning 2
 
@@ -2274,17 +2279,19 @@ El trabajo de 6.1.1 y 6.1.3 comparte los casos de negocio que se desean verifica
 
 **Sprint Backlog 2**
 
-Las tareas relacionadas con inventario se vinculan con US-37 y US-38 del Product Backlog. Los identificadores `SP2-Txx` identifican tareas del sprint y no nuevas historias de usuario. Las horas que no constan en el registro del equipo se dejan sin estimación; tampoco se atribuyen responsables individuales sin una asignación confirmada.
+Los identificadores SP2-T01 a SP2-T07 corresponden a tareas del sprint. Las horas se estimaron durante la revisión del informe. El registro de ejecución conserva el estado y el responsable de equipo documentados en la entrega original.
 
 | Historia / apartado|Work item|Título|Descripción y entregable|Estimación (horas)|Responsable|Estado |
 |---|---|---|---|---|---|---|
-| US-37 / US-38 · 6.1.1|SP2-T01|Verificar entidades y value objects|Comprobar la creación y modificación de componentes, la validez de identificadores y cantidades, y las operaciones de stock del inventario. Evidencia: `ComponentEntitiesTest`.|No registrada|Equipo de desarrollo|Done: evidencia incorporada |
-| US-37 / US-38 · 6.1.1|SP2-T02|Verificar servicios Command y Query|Probar creación, actualización, eliminación y consultas de componentes e inventarios, incluyendo duplicados y recursos inexistentes, con JUnit 5, Mockito y AssertJ.|No registrada|Equipo de desarrollo|Done: evidencia incorporada |
-| US-38 · 6.1.1|SP2-T03|Corregir defectos de actualización de stock|Corregir el valor de retorno de `updateStockItem` y conservar el umbral vigente cuando `newAlertThreshold` es `null`; comprobar los casos afectados con pruebas.|No registrada|Equipo de desarrollo|Done: correcciones documentadas |
-| 6.1.2|SP2-T04|Ejecutar pruebas de integración con Karate|Ejecutar los escenarios de la API y recoger los reportes de Karate con las respuestas y verificaciones de los casos evaluados.|No registrada|Equipo de desarrollo|Done: Assets partes 1 y 2 y SDP con reportes Karate ejecutados contra el backend real |
-| 6.1.3|SP2-T05|Documentar escenarios BDD|Presentar los archivos `.feature` con sus precondiciones, acciones y resultados esperados, manteniendo correspondencia con los comportamientos de la API verificados en 6.1.2.|No registrada|Equipo de desarrollo|Done: features Gherkin y evidencias Karate de Assets y SDP incorporados |
-| 6.1.1–6.1.3|SP2-T06|Consolidar evidencias de validación|Organizar resultados, capturas y archivos de pruebas en sus apartados, diferenciando las pruebas unitarias, los reportes de integración y los escenarios BDD.|No registrada|Equipo de desarrollo|Done: unitarias y evidencias Karate/Gherkin de Assets y SDP incorporadas |
-| 5.2.8|SP2-T07|Actualizar insights de colaboración|Incorporar la captura de contribuciones suministrada por el equipo y describir el alcance temporal de las métricas mostradas.|No registrada|Equipo de desarrollo|Done: evidencia incorporada |
+| US-37 / US-38 · 6.1.1|SP2-T01|Verificar entidades y value objects|Comprobar la creación y modificación de componentes, la validez de identificadores y cantidades, y las operaciones de stock del inventario. Evidencia: `ComponentEntitiesTest`.|6|Equipo de desarrollo|Done: evidencia incorporada |
+| US-37 / US-38 · 6.1.1|SP2-T02|Verificar servicios Command y Query|Probar creación, actualización, eliminación y consultas de componentes e inventarios, incluyendo duplicados y recursos inexistentes, con JUnit 5, Mockito y AssertJ.|8|Equipo de desarrollo|Done: evidencia incorporada |
+| US-38 · 6.1.1|SP2-T03|Corregir defectos de actualización de stock|Corregir el valor de retorno de `updateStockItem` y conservar el umbral vigente cuando `newAlertThreshold` es `null`; comprobar los casos afectados con pruebas.|4|Equipo de desarrollo|Done: correcciones documentadas |
+| 6.1.2|SP2-T04|Ejecutar pruebas de integración con Karate|Ejecutar los escenarios de la API y recoger los reportes de Karate con las respuestas y verificaciones de los casos evaluados.|8|Equipo de desarrollo|Done: Assets partes 1 y 2 y SDP con reportes Karate ejecutados contra el backend real |
+| 6.1.3|SP2-T05|Documentar escenarios BDD|Presentar los archivos `.feature` con sus precondiciones, acciones y resultados esperados, manteniendo correspondencia con los comportamientos de la API verificados en 6.1.2.|6|Equipo de desarrollo|Done: features Gherkin y evidencias Karate de Assets y SDP incorporados |
+| 6.1.1–6.1.3|SP2-T06|Consolidar evidencias de validación|Organizar resultados, capturas y archivos de pruebas en sus apartados, diferenciando las pruebas unitarias, los reportes de integración y los escenarios BDD.|6|Equipo de desarrollo|Done: unitarias y evidencias Karate/Gherkin de Assets y SDP incorporadas |
+| 5.2.8|SP2-T07|Actualizar insights de colaboración|Incorporar la captura de contribuciones suministrada por el equipo y describir el alcance temporal de las métricas mostradas.|4|Equipo de desarrollo|Done: evidencia incorporada |
+
+**Esfuerzo total estimado del Sprint 2.** 42 horas.
 
 **Tablero del Sprint 2 en Trello**
 
